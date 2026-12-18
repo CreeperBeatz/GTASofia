@@ -1,0 +1,18 @@
+{
+  "w752833411": {"style": "hotel", "wall_color": "#d6cbb0"},
+  "w155447775": {"arch": "brick", "wall_color": "#c99a80", "accent": "#e3ddca", "shops": true, "balcony": "glazed", "window": "white", "insulated": 0.4},
+  "w438196924": {"wall_color": "#e0cfa0", "shops": true, "balcony": "none", "roof": "flat", "window": "white"},
+  "w694039126": {"wall_color": "#e2c98a", "shops": true, "balcony": "none", "window": "brown"},
+  "w303660762": {"wall_color": "#ece6d6", "shops": true, "balcony": "none", "window": "white"},
+  "w303665477": {"wall_color": "#d8ad7e", "shops": true, "balcony": "mixed", "window": "white"},
+  "w303665478": {"wall_color": "#cfc9bc", "shops": true, "balcony": "none", "window": "brown"},
+  "w694039121": {"wall_color": "#e6dcc4", "shops": true, "balcony": "none", "window": "white"},
+  "w694039127": {"wall_color": "#ddb9a4", "shops": true, "balcony": "none", "window": "white"},
+  "w695503577": {"wall_color": "#e0cfa0", "shops": true, "balcony": "none", "window": "brown"},
+  "w155447784": {"wall_color": "#b57560", "shops": true, "balcony": "open", "roof": "flat", "window": "white"},
+  "w694039125": {"wall_color": "#aa6a52", "shops": true, "balcony": "none", "roof": "flat", "window": "white"},
+  "w303660761": {"wall_color": "#9c6350", "shops": true, "balcony": "none", "roof": "flat", "window": "white"},
+  "w694210623": {"wall_color": "#986450", "insulated": 0.5, "balcony": "none", "window": "white"},
+  "w303665476": {"wall_color": "#e6dcc4", "window": "white"},
+  "w166213516": {"wall_color": "#e0d6bd", "window": "white"}
+}

@@ -1,0 +1,7 @@
+{
+  "w167326369": {"style": "hall", "wall_color": "#bcb7aa"},
+  "w167326380": {"style": "hall", "wall_color": "#c4bda9", "doors": true},
+  "w167326595": {"style": "hall", "wall_color": "#c9c2b2", "doors": true},
+  "w221471865": {"style": "hall", "wall_color": "#cfc8b8", "doors": true},
+  "m2973719362": {"style": "guard", "wall_color": "#c9c2b2"}
+}

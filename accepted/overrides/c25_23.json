@@ -1,0 +1,268 @@
+{
+ "_comment": "c25_23 Centar/Oborishte NW: pre-war (1900-1934) low apartment blocks and villas along Rakovski / Slivnica / Panagurishte, 1960-80 co-op blocks, post-1995 infill, garage co-op NE, school W. Colours: sun-faded lime wash, ochre, cream, dusty grey; shops on the two boulevards and on Rakovski.",
+ "w377668003": {
+  "arch": "brick",
+  "wall_color": "#e3d9bd",
+  "roof": "gabled",
+  "balcony": "mixed",
+  "window": "brown",
+  "insulated": 0.0
+ },
+ "w377667774": {
+  "arch": "brick",
+  "wall_color": "#cfc3a6",
+  "roof": "flat",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w377668007": {
+  "arch": "brick",
+  "wall_color": "#d3b87f",
+  "roof": "hipped",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w377668008": {
+  "arch": "brick",
+  "wall_color": "#d7b6ad",
+  "roof": "flat",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.2
+ },
+ "w377668011": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "hipped",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w377668018": {
+  "arch": "brick",
+  "wall_color": "#c9b896",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w377668020": {
+  "arch": "brick",
+  "wall_color": "#c2bcae",
+  "roof": "flat",
+  "balcony": "none",
+  "shops": true,
+  "window": "brown",
+  "insulated": 0.3
+ },
+ "w377667776": {
+  "arch": "brick",
+  "wall_color": "#e4ded2",
+  "roof": "flat",
+  "balcony": "none",
+  "shops": true,
+  "window": "white"
+ },
+ "w377667778": {
+  "arch": "brick",
+  "wall_color": "#d8cdb4",
+  "roof": "gabled",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w377667756": {
+  "arch": "brick",
+  "wall_color": "#dcc98f",
+  "roof": "flat",
+  "balcony": "mixed",
+  "window": "brown",
+  "insulated": 0.2
+ },
+ "w725194335": {
+  "arch": "brick",
+  "wall_color": "#cbb08e",
+  "roof": "hipped",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w385177272": {
+  "arch": "brick",
+  "wall_color": "#d9c9a8",
+  "roof": "gabled",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white"
+ },
+ "w1348582021": {
+  "arch": "brick",
+  "wall_color": "#c2c3bd",
+  "roof": "flat",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.35
+ },
+ "w385177263": {
+  "arch": "brick",
+  "wall_color": "#d3b49c",
+  "roof": "hipped",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.2
+ },
+ "w385177270": {
+  "arch": "brick",
+  "wall_color": "#cfc6b1",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "brown",
+  "insulated": 0.2
+ },
+ "w385177266": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "brown"
+ },
+ "w385177274": {
+  "arch": "brick",
+  "wall_color": "#c8bca6",
+  "roof": "flat",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.3
+ },
+ "w385176849": {
+  "arch": "brick",
+  "wall_color": "#c9c2b2",
+  "roof": "flat",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w377667754": {
+  "arch": "brick",
+  "wall_color": "#a1735c",
+  "roof": "flat",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w377667770": {
+  "arch": "brick",
+  "wall_color": "#c2bcae",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "dark",
+  "insulated": 0.3
+ },
+ "m2338323095": {
+  "arch": "brick",
+  "wall_color": "#cfc9bc",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w377667766": {
+  "arch": "modern",
+  "wall_color": "#eceae4",
+  "accent": "#d08a4c",
+  "base": "clinker",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "dark"
+ },
+ "w1031409624": {
+  "arch": "modern",
+  "wall_color": "#e4d5b6",
+  "accent": "#8c8f92",
+  "balcony": "glazed",
+  "shops": true,
+  "window": "dark"
+ },
+ "w1082633384": {
+  "arch": "modern",
+  "wall_color": "#c9d4da",
+  "accent": "#565c61",
+  "balcony": "mixed",
+  "window": "dark"
+ },
+ "w1348713049": {
+  "arch": "modern",
+  "wall_color": "#e9dcc6",
+  "accent": "#7a6149",
+  "balcony": "glazed",
+  "shops": true,
+  "window": "dark"
+ },
+ "w385177262": {
+  "arch": "modern",
+  "wall_color": "#f2efe7",
+  "accent": "#9db28c",
+  "balcony": "glazed",
+  "window": "white"
+ },
+ "w377668012": {
+  "arch": "retail",
+  "wall_color": "#cbc9bc",
+  "shops": true
+ },
+ "w377668022": {
+  "arch": "retail",
+  "wall_color": "#d6c8ad",
+  "shops": true
+ },
+ "w385177256": {
+  "arch": "retail",
+  "wall_color": "#c3c9c2",
+  "shops": true
+ },
+ "w385177275": {
+  "arch": "retail",
+  "wall_color": "#d9d2c0",
+  "shops": true
+ },
+ "w377668026": {
+  "arch": "retail",
+  "wall_color": "#cbc9bc",
+  "shops": true
+ },
+ "w385177260": {
+  "arch": "retail",
+  "wall_color": "#d3d6cd",
+  "shops": true
+ },
+ "w377667771": {
+  "arch": "office",
+  "style": "ribbon",
+  "wall_color": "#c9c2ac",
+  "accent": "#8c8f92"
+ },
+ "w377668004": {
+  "arch": "house",
+  "wall_color": "#ece4d2",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w377668033": {
+  "arch": "house",
+  "wall_color": "#e0cfa0",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w377668021": {
+  "arch": "house",
+  "wall_color": "#e6dcc4",
+  "window": "white"
+ },
+ "w725592992": {
+  "arch": "house",
+  "wall_color": "#d8ad7e",
+  "window": "brown"
+ },
+ "w385177257": {
+  "arch": "house",
+  "wall_color": "#e2c98a",
+  "window": "white"
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "w166110840": {"arch": "tower", "style": "renovated", "wall_color": "#c7bda9", "wall_color2": "#b1a692", "balcony": "mixed", "window": "white", "insulated": 0.35, "roof_color": "#75736c"},
+  "w166109708": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8", "shops": true, "roof_color": "#8b8a86"},
+  "w166109740": {"arch": "utility", "style": "carport", "roof_color": "#ced2d3"},
+  "w519119490": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#c9c2b4", "roof_color": "#8b8a86"}
+}

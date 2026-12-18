@@ -1,0 +1,30 @@
+{
+  "w117065718": {
+    "balcony": "mixed",
+    "shops": true,
+    "insulated": 0.5,
+    "window": "white"
+  },
+  "w821515441": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#c9c2b2",
+    "roof_color": "#6f7a76"
+  },
+  "w392855196": {
+    "wall_color": "#c4bda9",
+    "roof_color": "#84705a"
+  },
+  "w392855202": {
+    "wall_color": "#cbc9bc"
+  },
+  "m237": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#b3aea2",
+    "roof_color": "#5f6a6e"
+  },
+  "m136": {
+    "arch": "utility"
+  }
+}

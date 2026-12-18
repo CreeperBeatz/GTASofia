@@ -1,0 +1,14 @@
+{
+  "r6658919": {"arch": "retail", "shops": true, "style": "super"},
+  "w269171442": {"window": "dark", "insulated": 0.3},
+  "w166920671": {"style": "hall"},
+  "w448738557": {"style": "sport_hall"},
+  "w1309476421": {"style": "stadium"},
+  "w315552554": {"arch": "modern", "insulated": 0.4},
+  "w426138990": {"arch": "retail", "shops": true, "style": "plain"},
+  "w315552563": {"roof": "gabled"},
+  "w315552547": {"roof": "gabled"},
+  "w315552570": {"roof": "gabled"},
+  "w315552576": {"roof": "gabled"},
+  "w464079881": {"style": "hotel", "window": "brown"}
+}

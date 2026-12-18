@@ -1,0 +1,10 @@
+{
+  "m2933319576": {
+    "arch": "utility",
+    "style": "hall",
+    "wall_color": "#b7b2a6",
+    "roof_color": "#7e8386",
+    "roof": "flat",
+    "doors": true
+  }
+}

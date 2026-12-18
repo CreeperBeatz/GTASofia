@@ -1,0 +1,6 @@
+{
+  "w166922671": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8", "wall_color2": "#b8b2a4", "accent": "#9aa0a4", "levels": 3},
+  "w166922392": {"arch": "retail", "style": "super", "shops": true, "wall_color": "#d8d5cb", "accent": "#3c6e46"},
+  "m2401523773": {"arch": "retail", "style": "eat", "wall_color": "#d6c8ad", "accent": "#8a4a3a"},
+  "w339374507": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#cbc9bc"}
+}

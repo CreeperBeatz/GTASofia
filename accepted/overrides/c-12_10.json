@@ -1,0 +1,25 @@
+{
+  "_comment": "c-12_10: villa and garden district on the south slope - 1970-90s single/double-storey houses with gardens behind the Nikolay Hrelkov / Edelvey service lanes, a garage colony, sheds, and one 4-storey apartment block from the 2000s at the SE corner.",
+
+  "w175071315": {"arch": "modern", "wall_color": "#e8e2d4", "wall_color2": "#b8b2a2", "accent": "#7c888c", "base": "#8f8a7c", "balcony": "mixed", "window": "dark"},
+
+  "w442131691": {"arch": "house", "wall_color": "#e9e3d3", "roof": "hipped", "roof_color": "#9a4f3a", "window": "white"},
+  "w442131698": {"arch": "house", "wall_color": "#ddd2b0", "roof": "gabled", "roof_color": "#6f7a76", "window": "brown"},
+  "w175071193": {"arch": "house", "wall_color": "#e3cfc2", "roof": "hipped", "roof_color": "#8a4436"},
+  "w175071232": {"arch": "house", "wall_color": "#cfd8c6", "roof": "gabled", "roof_color": "#5f6a6e"},
+  "w175071234": {"arch": "house", "wall_color": "#eae4d4", "roof": "hipped", "roof_color": "#7d7466"},
+  "w175071300": {"arch": "house", "wall_color": "#d9d9d2", "roof": "gabled", "roof_color": "#9a4f3a", "window": "brown"},
+  "w175071302": {"arch": "house", "wall_color": "#e0d0b8", "roof": "hipped", "roof_color": "#6f7a76"},
+  "w442131696": {"arch": "house", "wall_color": "#c8bfa8", "roof": "gabled", "roof_color": "#8a4436"},
+  "w175071306": {"arch": "house", "wall_color": "#e6e0d0", "roof": "hipped", "roof_color": "#5f6a6e", "window": "white"},
+  "w175071177": {"arch": "house", "wall_color": "#d6c8b8", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w175071278": {"arch": "house", "wall_color": "#e2dcc8", "roof": "hipped", "roof_color": "#7d7466", "window": "brown"},
+  "w175071207": {"arch": "house", "wall_color": "#cdd2c8", "roof": "gabled", "roof_color": "#6f7a76"},
+  "w442131704": {"arch": "house", "wall_color": "#e8ddc8", "roof": "hipped", "roof_color": "#8a4436"},
+  "w175071324": {"arch": "house", "wall_color": "#d8d2c0", "roof": "hipped", "roof_color": "#5f6a6e", "window": "white"},
+  "w175071298": {"arch": "house", "wall_color": "#e0c8bc", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w442505616": {"arch": "house", "wall_color": "#c9c2b2", "roof": "hipped", "roof_color": "#7d7466"},
+  "w175071217": {"arch": "house", "wall_color": "#e4ded0", "roof": "gabled", "roof_color": "#6f7a76", "window": "brown"},
+  "w399121058": {"arch": "house", "wall_color": "#ddd0a8", "roof": "hipped", "roof_color": "#8a4436"},
+  "w399121071": {"arch": "house", "wall_color": "#b0765a", "roof": "gabled", "roof_color": "#6f7a76"}
+}

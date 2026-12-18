@@ -1,0 +1,7 @@
+{
+  "w1565209543": { "style": "kiosk", "accent": "#c23b2e", "wall_color": "#b4b7b5" },
+  "w1565209539": { "style": "kiosk", "accent": "#2e6db4", "wall_color": "#adb1b2" },
+  "w1565209540": { "style": "kiosk", "accent": "#2f8f4e", "wall_color": "#bcbfb9" },
+  "w1565209541": { "style": "kiosk", "accent": "#d06a2c", "wall_color": "#b0b4b3" },
+  "m41":         { "arch": "utility", "style": "shed", "wall_color": "#b6b3a6", "roof_color": "#8b8a86" }
+}

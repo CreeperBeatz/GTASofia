@@ -1,0 +1,14 @@
+{
+  "m1879617579": {
+    "wall_color": "#e0d5bf",
+    "wall_color2": "#f1ede1",
+    "window": "white",
+    "roof": "gabled",
+    "roof_color": "#5a5e63"
+  },
+  "m1874917578": {
+    "style": "shed",
+    "wall_color": "#c6bfad",
+    "roof_color": "#8f8b81"
+  }
+}

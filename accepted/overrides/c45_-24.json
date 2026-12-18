@@ -1,0 +1,213 @@
+{
+ "w1518799653": {
+  "arch": "house",
+  "wall_color": "#e2c98a",
+  "roof": "gabled",
+  "roof_color": "#8f4a36",
+  "window": "brown"
+ },
+ "w1126168387": {
+  "arch": "house",
+  "wall_color": "#e6dcc4",
+  "roof": "hipped",
+  "roof_color": "#a75c42",
+  "window": "brown"
+ },
+ "w405202086": {
+  "arch": "house",
+  "wall_color": "#ece4d2",
+  "roof": "hipped",
+  "roof_color": "#8f4a36",
+  "window": "white",
+  "wall_color2": "#c0bcb2"
+ },
+ "m2724513701": {
+  "arch": "house",
+  "wall_color": "#e0cfa0",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "white"
+ },
+ "w171857175": {
+  "arch": "house",
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "roof_color": "#a75c42",
+  "window": "white"
+ },
+ "w1431501170": {
+  "arch": "house",
+  "wall_color": "#f0ebdc",
+  "roof": "hipped",
+  "roof_color": "#a75c42",
+  "window": "brown"
+ },
+ "w405200527": {
+  "arch": "house",
+  "wall_color": "#d9c9a8",
+  "roof": "gabled",
+  "roof_color": "#8f4a36",
+  "window": "dark"
+ },
+ "w171857160": {
+  "arch": "house",
+  "wall_color": "#e2c98a",
+  "roof": "hipped",
+  "roof_color": "#a75c42",
+  "window": "dark"
+ },
+ "w405206765": {
+  "arch": "house",
+  "wall_color": "#e6dcc4",
+  "roof": "gabled",
+  "roof_color": "#a75c42",
+  "window": "white"
+ },
+ "w171857185": {
+  "arch": "house",
+  "wall_color": "#e8d9b8",
+  "roof": "gabled",
+  "roof_color": "#a75c42",
+  "window": "white",
+  "wall_color2": "#b7b3ab"
+ },
+ "w405200545": {
+  "arch": "house",
+  "wall_color": "#d8cdb4",
+  "roof": "gabled",
+  "roof_color": "#a75c42",
+  "window": "white"
+ },
+ "w1431501171": {
+  "arch": "house",
+  "wall_color": "#e6dcc4",
+  "roof": "gabled",
+  "roof_color": "#9a4f3a",
+  "window": "brown",
+  "wall_color2": "#c0bcb2"
+ },
+ "w171857153": {
+  "arch": "house",
+  "wall_color": "#e8d9b8",
+  "roof": "hipped",
+  "roof_color": "#a05540",
+  "window": "white",
+  "wall_color2": "#aaa398"
+ },
+ "w405200501": {
+  "arch": "house",
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "roof_color": "#a75c42",
+  "window": "brown",
+  "wall_color2": "#c0bcb2"
+ },
+ "w171857158": {
+  "arch": "house",
+  "wall_color": "#e2c98a",
+  "roof": "gabled",
+  "roof_color": "#a05540",
+  "window": "dark"
+ },
+ "w1431501168": {
+  "arch": "house",
+  "wall_color": "#f0ebdc",
+  "roof": "gabled",
+  "roof_color": "#a05540",
+  "window": "white"
+ },
+ "w405200510": {
+  "arch": "house",
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "roof_color": "#8f4a36",
+  "window": "dark"
+ },
+ "w405200525": {
+  "arch": "house",
+  "wall_color": "#e8d9b8",
+  "roof": "gabled",
+  "roof_color": "#a75c42",
+  "window": "brown"
+ },
+ "w1518799652": {
+  "arch": "house",
+  "wall_color": "#f0ebdc",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "dark"
+ },
+ "w171857120": {
+  "arch": "house",
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "roof_color": "#a75c42",
+  "window": "white"
+ },
+ "w405200521": {
+  "arch": "house",
+  "wall_color": "#e2c98a",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "white",
+  "wall_color2": "#b7b3ab"
+ },
+ "w405200502": {
+  "arch": "house",
+  "wall_color": "#e6dcc4",
+  "roof": "gabled",
+  "roof_color": "#9a4f3a",
+  "window": "white"
+ },
+ "w405200503": {
+  "arch": "house",
+  "wall_color": "#e2c98a",
+  "roof": "hipped",
+  "roof_color": "#8f4a36",
+  "window": "dark",
+  "wall_color2": "#aaa398"
+ },
+ "w405200513": {
+  "arch": "house",
+  "wall_color": "#c9c4b8",
+  "roof": "hipped",
+  "roof_color": "#a05540",
+  "window": "white"
+ },
+ "w405200535": {
+  "arch": "utility",
+  "wall_color": "#c0bcb2",
+  "roof_color": "#8a5a44",
+  "window": "brown",
+  "style": "garage"
+ },
+ "w405200520": {
+  "arch": "utility",
+  "wall_color": "#a8946f",
+  "roof_color": "#8a5a44",
+  "style": "shed"
+ },
+ "w405200507": {
+  "arch": "utility",
+  "wall_color": "#c0bcb2",
+  "roof_color": "#6f7a80",
+  "window": "white",
+  "style": "garage"
+ },
+ "w405200544": {
+  "arch": "utility",
+  "wall_color": "#8d8a84",
+  "roof_color": "#6f7a80",
+  "style": "hall"
+ },
+ "w863131373": {
+  "arch": "office",
+  "style": "ribbon",
+  "sign": "\u041a\u0410\u041c\u0411\u0410\u041d\u0418\u0422\u0415",
+  "wall_color": "#cfc8b8",
+  "wall_color2": "#bdb9ae",
+  "accent": "#8a5a44",
+  "canopy": true,
+  "flags": true
+ }
+}

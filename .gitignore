@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.bak*
+node_modules/
+out/
+data/
+photos/
+gen/
+work/

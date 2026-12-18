@@ -1,0 +1,16 @@
+{
+  "w251478190": {"arch": "panel", "wall_color": "#c9c2b2", "accent": "#8d8578", "balcony": "glazed", "insulated": 0.3, "window": "white", "roof": "flat"},
+  "w251478191": {"arch": "brick", "wall_color": "#ad6a52", "wall_color2": "#e3ddca", "balcony": "open", "window": "white", "roof": "flat"},
+  "w251478189": {"arch": "modern", "wall_color": "#d8d5cb", "accent": "#9aa0a4", "balcony": "mixed", "shops": true, "window": "white", "roof": "flat"},
+  "w251613093": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof": "gable", "roof_color": "#84705a"},
+  "w251613094": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a", "roof": "gable"},
+  "w251613092": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof": "gable", "roof_color": "#7d7466"},
+  "w251615629": {"arch": "utility", "style": "shed", "roof": "mono"},
+  "w421882235": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof": "flat"},
+  "w1352957506": {"arch": "utility", "style": "garage", "roof": "flat"},
+  "w1352957504": {"arch": "utility", "style": "garage", "roof": "flat"},
+  "m2651321003": {"arch": "utility", "style": "shed", "roof": "mono"},
+  "m2647221026": {"arch": "utility", "style": "substation", "roof": "flat"},
+  "m2652021128": {"arch": "utility", "style": "shed", "roof": "mono"},
+  "m2653221106": {"arch": "utility", "style": "garage", "roof": "gable"}
+}

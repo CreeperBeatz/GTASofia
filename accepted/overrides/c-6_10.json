@@ -1,0 +1,8 @@
+{
+  "w167324384": {"arch": "retail", "style": "eat", "shops": true},
+  "w863281976": {"arch": "brick", "wall_color": "#ccb995", "roof": "flat"},
+  "w312789008": {"arch": "modern", "wall_color": "#e7dfca", "wall_color2": "#9fb0b8", "accent": "#b84a36", "balcony": "glazed", "window": "dark"},
+  "w312789006": {"arch": "modern", "wall_color": "#d9cdb4", "wall_color2": "#8c9aa0", "balcony": "mixed", "window": "brown"},
+  "w312789011": {"arch": "modern", "wall_color": "#eae4d4", "wall_color2": "#c98d5a", "balcony": "glazed", "window": "white"},
+  "w1214583438": {"arch": "modern", "wall_color": "#c9c2b0", "balcony": "open", "window": "brown"}
+}

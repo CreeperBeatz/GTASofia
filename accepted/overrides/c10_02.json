@@ -1,0 +1,34 @@
+{
+  "w1337246030": {
+    "arch": "tower",
+    "style": "renovated",
+    "wall_color": "#c9c4b8",
+    "balcony": "mixed",
+    "shops": true,
+    "insulated": 0.3
+  },
+  "w313389174": {
+    "shops": true,
+    "flags": false
+  },
+  "w313389169": {
+    "wall_color": "#ddd3bf",
+    "accent": "#84878a",
+    "shops": true
+  },
+  "w166216546": {
+    "wall_color": "#d9d2c3",
+    "accent": "#b5825a",
+    "shops": true
+  },
+  "w174749109": {
+    "wall_color": "#e2d8c8",
+    "accent": "#9c5348",
+    "shops": true
+  },
+  "w166214884": {
+    "wall_color": "#ece9e1",
+    "accent": "#5c6165",
+    "shops": true
+  }
+}

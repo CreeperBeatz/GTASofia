@@ -1,0 +1,22 @@
+{
+  "w519431609": {"roof": "gabled", "wall_color": "#e7dfcb", "roof_color": "#8a5040", "window": "white"},
+  "w519431706": {"roof": "hipped",  "wall_color": "#d3b98f", "roof_color": "#9a6a4a", "window": "white"},
+  "w519431710": {"roof": "gabled", "wall_color": "#c6c3b4", "roof_color": "#7d6a58", "window": "white"},
+  "w519431739": {"roof": "gabled", "wall_color": "#dcc9a4", "roof_color": "#8a5040", "window": "white"},
+  "w519431612": {"roof": "hipped",  "wall_color": "#e7dfcb", "roof_color": "#9a6a4a", "window": "white"},
+  "w519431737": {"roof": "gabled", "wall_color": "#d6bfa8", "roof_color": "#7d6a58", "window": "white"},
+  "w519431688": {"roof": "hipped",  "wall_color": "#cbb08e", "roof_color": "#8a5040", "window": "white"},
+  "w519431752": {"roof": "gabled", "wall_color": "#ddcfae", "roof_color": "#9a6a4a", "window": "white"},
+  "w519431566": {"roof": "gabled", "wall_color": "#e7dfcb", "roof_color": "#8a5040", "window": "brown"},
+  "w519431567": {"roof": "hipped",  "wall_color": "#c9b394", "roof_color": "#7d6a58", "window": "white"},
+  "w519431620": {"roof": "gabled", "wall_color": "#d3b98f", "roof_color": "#8a5040", "window": "white"},
+  "w519431563": {"roof": "gabled", "wall_color": "#e7dfcb", "roof_color": "#9a6a4a", "window": "white"},
+  "w519431572": {"roof": "hipped",  "wall_color": "#b9ad9b", "roof_color": "#8a5040", "window": "white"},
+  "w519431684": {"roof": "gabled", "wall_color": "#dcc9a4", "roof_color": "#7d6a58", "window": "white"},
+  "w519431587": {"roof": "gabled", "wall_color": "#ddcfae", "roof_color": "#8a5040", "window": "white"},
+  "w519431715": {"roof": "hipped",  "wall_color": "#e7dfcb", "roof_color": "#9a6a4a", "window": "white"},
+  "w519431575": {"roof": "gabled", "wall_color": "#d6bfa8", "roof_color": "#7d6a58", "window": "white"},
+  "w519431619": {"roof": "gabled", "wall_color": "#cbb08e", "roof_color": "#8a5040", "window": "white"},
+  "w519431591": {"roof": "hipped",  "wall_color": "#e7dfcb", "roof_color": "#9a6a4a", "window": "white"},
+  "w519431633": {"roof": "gabled", "wall_color": "#d3b98f", "roof_color": "#7d6a58", "window": "white"}
+}

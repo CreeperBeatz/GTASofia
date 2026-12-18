@@ -1,0 +1,23 @@
+{
+  "_comment": "c-4_36: junction Obelsko shose x bul. Slivnica. Auto-parts rows with shopfronts along the service roads, a village fringe of old houses to the SE, kindergarten SW. Muted commercial plaster, dark shop glazing.",
+  "w26666352": {"arch": "retail", "shops": true, "wall_color": "#c6c2b4", "window": "dark", "style": "block"},
+  "w26666638": {"arch": "retail", "shops": true, "wall_color": "#b8b6ab", "window": "dark", "style": "block"},
+  "w26666126": {"arch": "retail", "shops": true, "wall_color": "#d1cab8", "window": "dark", "style": "block"},
+  "w766427100": {"arch": "retail", "shops": true, "style": "eat", "wall_color": "#d8d0bd"},
+  "w766427104": {"arch": "retail", "shops": true, "wall_color": "#c8c1b1"},
+  "w766427099": {"arch": "utility", "style": "kiosk", "wall_color": "#ccd0d1", "roof": "flat"},
+  "w1249884832": {"arch": "retail", "shops": true, "wall_color": "#d5ccb5", "style": "pavilion"},
+  "w1338937425": {"arch": "house", "wall_color": "#e5dabd", "roof": "gabled", "window": "brown"},
+  "w26650610": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b6"},
+  "w26649624": {"arch": "public", "wall_color": "#dcc9a4", "accent": "#b06f58", "window": "white"},
+  "m1754525706": {"arch": "utility", "style": "garage", "wall_color": "#aca89c"},
+  "w26672981": {"arch": "house", "wall_color": "#e0d4b6", "window": "white"},
+  "w26672944": {"arch": "house", "wall_color": "#d6c7a8", "window": "brown"},
+  "w26670571": {"arch": "house", "wall_color": "#e8e0cc", "window": "white"},
+  "w26666700": {"arch": "house", "wall_color": "#dccdae", "window": "brown"},
+  "w26666189": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w26666636": {"arch": "house", "wall_color": "#d3c6ac", "window": "white"},
+  "w26650353": {"arch": "utility", "style": "shed", "wall_color": "#a5a196"},
+  "w26672613": {"arch": "utility", "style": "shed", "wall_color": "#b1ada1"},
+  "w26672198": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2"}
+}

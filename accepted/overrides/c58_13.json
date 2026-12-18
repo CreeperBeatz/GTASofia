@@ -1,0 +1,5 @@
+{
+  "w89114692": {"arch": "utility", "style": "hall", "roof": "flat", "height": 12.5, "wall_color": "#b9bdbe", "roof_color": "#878c8d"},
+  "w270619883": {"arch": "house", "levels": 2, "wall_color": "#d9c9a8", "roof_color": "#a2593f"},
+  "w270619885": {"style": "hall", "roof": "gable", "wall_color": "#b0aca0", "roof_color": "#71787a"}
+}

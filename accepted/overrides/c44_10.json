@@ -1,0 +1,26 @@
+{
+  "w166205045": {
+    "wall_color": "#b5ae9f",
+    "balcony": "mixed",
+    "window": "brown",
+    "insulated": 0.5
+  },
+  "w166205049": {
+    "wall_color": "#e5dfcf",
+    "accent": "#7a8894",
+    "balcony": "glazed",
+    "insulated": 0.9
+  },
+  "w166204934": {
+    "wall_color": "#9c958a",
+    "insulated": 0.15
+  },
+  "w166204980": {
+    "wall_color": "#aba294",
+    "insulated": 0.4
+  },
+  "w166204404": {
+    "style": "block",
+    "wall_color": "#c9c2b4"
+  }
+}

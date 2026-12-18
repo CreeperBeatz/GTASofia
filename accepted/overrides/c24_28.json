@@ -1,0 +1,32 @@
+{
+  "w1176297541": {
+    "arch": "brick",
+    "levels": 2,
+    "wall_color": "#cfc4b0",
+    "wall_color2": "#e4dccb",
+    "accent": "#e4dccb",
+    "roof": "flat",
+    "balcony": "none",
+    "window": "brown",
+    "shops": false,
+    "style": "plastered 1950s kuchan block"
+  },
+  "w1475317490": {
+    "arch": "brick",
+    "wall_color": "#d2b98c",
+    "wall_color2": "#e6ddc6",
+    "accent": "#e6ddc6",
+    "window": "brown",
+    "balcony": "open"
+  },
+  "m2318224145": {
+    "wall_color": "#d8c9a8",
+    "roof_color": "#8a5a40",
+    "window": "brown"
+  },
+  "w362482511": {
+    "wall_color": "#c8bfa9",
+    "accent": "#9a917d",
+    "roof_color": "#7d7466"
+  }
+}

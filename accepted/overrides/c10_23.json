@@ -1,0 +1,7 @@
+{
+  "w167325243": { "wall_color": "#c7bfab", "insulated": 0.3, "balcony": "mixed" },
+  "w167325244": { "wall_color": "#b6b1a4", "insulated": 0.15 },
+  "w167325247": { "wall_color": "#cfc6b0", "insulated": 0.2, "window": "white" },
+  "w23297546": { "arch": "panel", "wall_color": "#b3ac9e", "insulated": 0.25, "balcony": "mixed" },
+  "w208567386": { "wall_color": "#e7e3d8", "accent": "#7d8288", "shops": true }
+}

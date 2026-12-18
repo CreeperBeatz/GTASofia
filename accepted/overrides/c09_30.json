@@ -1,0 +1,9 @@
+{
+  "w109220640": {"arch": "panel", "wall_color": "#b0a696", "insulated": 0.45, "window": "brown"},
+  "w109380185": {"arch": "panel", "insulated": 1, "wall_color": "#d8d1c0", "wall_color2": "#9fb0ae", "window": "white"},
+  "w109209675": {"arch": "panel", "wall_color": "#a89e8c", "insulated": 0.3, "balcony": "mixed"},
+  "w109209481": {"arch": "panel", "wall_color": "#9d9382", "insulated": 0.35, "window": "white"},
+  "w109209412": {"roof": "flat"},
+  "w109209413": {"roof": "flat"},
+  "w316954470": {"roof": "flat"}
+}

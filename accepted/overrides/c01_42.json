@@ -1,0 +1,14 @@
+{
+  "_comment": "Former construction-brigade barracks (Бивша казарма на Строителни войски). The 4-5 storey blocks are barracks/dormitory living buildings, not garages: brick archetype, flat roof, no balconies, muted military plaster. The single-storey use=450 buildings stay utility but read as halls.",
+
+  "w166921662": {"arch": "brick", "roof": "flat", "balcony": "none", "wall_color": "#c3bcaa", "window": "white"},
+  "w166921207": {"arch": "brick", "roof": "flat", "balcony": "none", "wall_color": "#c3bcaa", "window": "white"},
+  "w166923459": {"arch": "brick", "roof": "flat", "balcony": "none", "wall_color": "#c6beac", "window": "white"},
+  "w546687443":  {"arch": "brick", "roof": "flat", "balcony": "none", "wall_color": "#b5a992", "window": "white"},
+
+  "w315381571": {"wall_color": "#c8bca4", "roof_color": "#7a6257", "window": "brown"},
+
+  "w166922940": {"style": "hall"},
+  "w546687480": {"style": "hall"},
+  "w546687419": {"style": "hall"}
+}

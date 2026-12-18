@@ -1,0 +1,45 @@
+{
+  "_comment": "c-14_07: edge of Gorna Banya - old village houses (lime-wash cream/ochre, tile roofs), 1990s-2000s self-built villas, garage coops, the school. Muted, sun-faded.",
+
+  "w176052587": {"arch": "public", "wall_color": "#ddd2b2", "wall_color2": "#c8bc9c", "accent": "#8a7f66", "roof": "flat", "roof_color": "#8f8d87", "window": "white"},
+  "w176052451": {"arch": "brick", "wall_color": "#d6c9ab", "wall_color2": "#bfb295", "accent": "#9a8f74", "roof": "hipped", "roof_color": "#8c4636", "window": "white", "balcony": "open"},
+
+  "w176052579": {"arch": "house", "wall_color": "#e8dfc8", "wall_color2": "#d9cca8", "roof": "gabled", "roof_color": "#9a4f3a", "window": "brown"},
+  "w176052537": {"arch": "house", "wall_color": "#e2d4b0", "roof": "gabled", "roof_color": "#8c4636", "window": "white"},
+  "w434627099": {"arch": "house", "wall_color": "#d9bd7c", "wall_color2": "#c8a869", "roof": "gabled", "roof_color": "#a65a41", "window": "brown"},
+  "w176052585": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"},
+  "w176052578": {"arch": "house", "wall_color": "#e0d2b2", "roof": "hipped", "roof_color": "#8c4636", "window": "white"},
+  "w176052531": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled", "roof_color": "#7f4a3c", "window": "brown"},
+  "w176052607": {"arch": "house", "wall_color": "#e8e0cc", "wall_color2": "#d8d0b8", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"},
+  "w176052435": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "roof_color": "#a65a41", "window": "white"},
+  "m1549719989": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "roof_color": "#8c4636", "window": "brown"},
+
+  "w176052573": {"arch": "house", "wall_color": "#c4c0b2", "roof": "gabled", "roof_color": "#8c4636", "window": "white"},
+  "w176052466": {"arch": "house", "wall_color": "#cfc8b8", "wall_color2": "#b8b2a2", "roof": "gabled", "roof_color": "#8c4636", "window": "white"},
+  "w176052567": {"arch": "house", "wall_color": "#b8ab97", "roof": "gabled", "roof_color": "#7f4a3c", "window": "white"},
+
+  "w176052617": {"arch": "house", "wall_color": "#ece6d6", "roof": "hipped", "roof_color": "#a65a41", "window": "white"},
+  "w176052560": {"arch": "house", "wall_color": "#d6c3b0", "roof": "hipped", "roof_color": "#9a4f3a", "window": "brown"},
+  "w176052473": {"arch": "house", "wall_color": "#e8e4d6", "wall_color2": "#c9c2b0", "roof": "hipped", "roof_color": "#8c4636", "window": "dark"},
+  "w176052591": {"arch": "house", "wall_color": "#c0bcb2", "wall_color2": "#a8a49c", "roof": "gabled", "roof_color": "#7f4a3c", "window": "white"},
+  "w399133219": {"arch": "house", "wall_color": "#ece6d6", "wall_color2": "#d9d2c0", "roof": "hipped", "roof_color": "#9a4f3a", "window": "dark"},
+  "w176052443": {"arch": "house", "wall_color": "#d8ad7e", "roof": "gabled", "roof_color": "#8c4636", "window": "white"},
+
+  "w176052469": {"arch": "house", "wall_color": "#e2c98a", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"},
+  "m1549919813": {"arch": "house", "wall_color": "#c3ccd2", "roof": "hipped", "roof_color": "#8c4636", "window": "white"},
+  "w176052514": {"arch": "house", "wall_color": "#b9c2b0", "roof": "gabled", "roof_color": "#7f4a3c", "window": "white"},
+  "w176052456": {"arch": "house", "wall_color": "#e6dcc4", "wall_color2": "#d3c7a8", "roof": "hipped", "roof_color": "#9a4f3a", "window": "white"},
+  "w176052447": {"arch": "house", "wall_color": "#cd9f7c", "roof": "gabled", "roof_color": "#9a4f3a", "window": "brown"},
+  "w176052518": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped", "roof_color": "#8c4636", "window": "white"},
+  "w441537205": {"arch": "house", "wall_color": "#ece6d6", "roof": "gabled", "roof_color": "#a65a41", "window": "dark"},
+  "w441537206": {"arch": "house", "wall_color": "#b7c7a8", "roof": "hipped", "roof_color": "#8c4636", "window": "white"},
+
+  "w434627101": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2", "roof": "flat", "roof_color": "#8b8a86"},
+  "w434627092": {"arch": "utility", "style": "garage", "wall_color": "#a8a49a", "roof": "flat", "roof_color": "#8b8a86"},
+  "w434627087": {"arch": "utility", "style": "garage", "wall_color": "#bcb7aa", "roof": "flat", "roof_color": "#8b8a86"},
+  "w176052491": {"arch": "utility", "style": "garage", "wall_color": "#a8a49a", "roof": "flat", "roof_color": "#8b8a86", "doors": true},
+
+  "w176052449": {"arch": "utility", "style": "shed", "wall_color": "#9d9a92", "roof": "mono", "roof_color": "#8b8a86"},
+  "w441537199": {"arch": "utility", "style": "shed", "wall_color": "#b0aca0", "roof": "gable", "roof_color": "#8b8a86"},
+  "w176052643": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa", "roof": "mono", "roof_color": "#8b8a86"}
+}

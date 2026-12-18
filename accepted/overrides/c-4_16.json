@@ -1,0 +1,147 @@
+{
+ "w424306001": {
+  "arch": "utility",
+  "style": "hall",
+  "roof": "gable"
+ },
+ "w424305977": {
+  "arch": "house",
+  "roof": "gabled"
+ },
+ "w424305991": {
+  "arch": "house",
+  "roof": "gabled"
+ },
+ "w424306002": {
+  "arch": "house",
+  "roof": "gabled"
+ },
+ "w424306020": {
+  "arch": "house",
+  "roof": "gabled"
+ },
+ "w424311222": {
+  "arch": "house",
+  "roof": "gabled"
+ },
+ "w424311251": {
+  "arch": "house",
+  "roof": "gabled"
+ },
+ "m1740821620": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "m1749021632": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424304328": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424304359": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424304360": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424305982": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424305984": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#7f5638",
+  "roof_color": "#71787a"
+ },
+ "w424305985": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424305986": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424305988": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#bcb7aa"
+ },
+ "w424305990": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#94897b"
+ },
+ "w424305993": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#8a5f43",
+  "roof_color": "#5f6a6e"
+ },
+ "w424305997": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#b0aca0"
+ },
+ "w424305998": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424305999": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#7c6a54"
+ },
+ "w424306000": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424306009": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#a8a49a",
+  "roof_color": "#84705a"
+ },
+ "w424306025": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424311238": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#94897b"
+ },
+ "w424311243": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#7c6a54"
+ },
+ "w424311254": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424311259": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#6f7a70"
+ },
+ "w424311288": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#6e7d84",
+  "roof_color": "#5f6a6e"
+ },
+ "w424311291": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w424417915": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#b3aea2"
+ }
+}

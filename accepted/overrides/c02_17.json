@@ -1,0 +1,192 @@
+{
+ "_comment": "c02_17 Fakulteta SE: old self-built village quarter. New 1998+ houses get clean light plaster + PVC windows (a few flat roofs); the 3-4 floor blocks get white windows; older 2-floor houses get a trim tone for their repaint patches; six prominent pre-1975 houses keep named lime-wash colours. Everything else stays on the archetype defaults (lime-wash / brick / half-finished variety).",
+ "w1196760128": {
+  "wall_color": "#e4ddcb",
+  "window": "white"
+ },
+ "w425206967": {
+  "wall_color": "#dfd8c8",
+  "window": "white"
+ },
+ "w425206898": {
+  "wall_color": "#e2cfc2",
+  "window": "white"
+ },
+ "w425206944": {
+  "wall_color": "#d9d3c3",
+  "window": "white"
+ },
+ "w425206851": {
+  "wall_color": "#e3d9c0",
+  "window": "white"
+ },
+ "w425206901": {
+  "wall_color": "#d6d2c6",
+  "window": "white"
+ },
+ "w425206916": {
+  "wall_color": "#e0d8c6",
+  "window": "white"
+ },
+ "w425206862": {
+  "wall_color": "#e6e0d2",
+  "window": "white",
+  "roof": "flat"
+ },
+ "w425206906": {
+  "wall_color": "#d3d7cb",
+  "window": "white"
+ },
+ "w425204457": {
+  "wall_color": "#e2dcc9",
+  "window": "white"
+ },
+ "w425203326": {
+  "wall_color": "#e8e2d4",
+  "wall_color2": "#c9b896",
+  "window": "white",
+  "roof": "flat"
+ },
+ "w425204459": {
+  "wall_color": "#e0d2b2",
+  "window": "white"
+ },
+ "w425203334": {
+  "wall_color": "#e0d6bd",
+  "window": "white"
+ },
+ "m1862321938": {
+  "wall_color": "#e6e1d3",
+  "window": "white"
+ },
+ "w425204089": {
+  "wall_color": "#cdd1d3",
+  "window": "white"
+ },
+ "w425204115": {
+  "wall_color": "#e4ded0",
+  "window": "white",
+  "roof": "flat"
+ },
+ "w425206952": {
+  "window": "white",
+  "wall_color2": "#f0ead9"
+ },
+ "w425206933": {
+  "window": "white"
+ },
+ "w425203288": {
+  "window": "white",
+  "wall_color2": "#efe8d6"
+ },
+ "w425206873": {
+  "window": "white",
+  "wall_color": "#d9d2c0"
+ },
+ "w425206879": {
+  "window": "white",
+  "wall_color": "#d6d0c2",
+  "roof": "flat"
+ },
+ "w425206853": {
+  "wall_color2": "#f2ecdb",
+  "window": "brown"
+ },
+ "w425203281": {
+  "wall_color2": "#e8e0cc"
+ },
+ "w425206864": {
+  "wall_color2": "#efe6d2",
+  "window": "white"
+ },
+ "w425204433": {
+  "wall_color2": "#f0e9d8"
+ },
+ "w425204452": {
+  "wall_color2": "#ece2ce",
+  "window": "brown"
+ },
+ "w425204453": {
+  "wall_color2": "#f2ecdb"
+ },
+ "w425203347": {
+  "wall_color2": "#e9e1cd"
+ },
+ "w425203235": {
+  "wall_color2": "#f0ead9",
+  "window": "white"
+ },
+ "w425206856": {
+  "wall_color2": "#ece4d0"
+ },
+ "w425206846": {
+  "window": "brown"
+ },
+ "w425203265": {
+  "wall_color2": "#efe7d4"
+ },
+ "w425206947": {
+  "wall_color2": "#f4eedd",
+  "window": "white"
+ },
+ "w425206867": {
+  "window": "brown"
+ },
+ "w425204437": {
+  "shops": true
+ },
+ "w425206959": {
+  "wall_color": "#e6dcc4"
+ },
+ "w425204432": {
+  "wall_color": "#e0cfa0"
+ },
+ "w425203339": {
+  "wall_color": "#ece4d2"
+ },
+ "w425203248": {
+  "wall_color": "#d8c9a0"
+ },
+ "w425203322": {
+  "wall_color": "#e6dcc4"
+ },
+ "w425204133": {
+  "wall_color": "#ece4d2"
+ },
+ "w425206945": {
+  "style": "shed",
+  "wall_color": "#cfc6b4",
+  "roof": "gable",
+  "roof_color": "#8a6a52"
+ },
+ "w425206915": {
+  "style": "shed",
+  "wall_color": "#c9c2b0",
+  "roof": "gable",
+  "roof_color": "#7d7466"
+ },
+ "w425206888": {
+  "style": "shed",
+  "wall_color": "#d3ccba",
+  "roof": "mono",
+  "roof_color": "#84705a"
+ },
+ "w425204438": {
+  "style": "shed",
+  "wall_color": "#c6bfae",
+  "roof": "gable",
+  "roof_color": "#6f7a70"
+ },
+ "w425204443": {
+  "style": "shed",
+  "wall_color": "#cec7b6",
+  "roof": "gable",
+  "roof_color": "#8a5f43"
+ },
+ "w425203295": {
+  "style": "shed",
+  "wall_color": "#c9c4b4",
+  "roof": "gable",
+  "roof_color": "#7d7466"
+ }
+}

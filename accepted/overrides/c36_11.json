@@ -1,0 +1,21 @@
+{
+  "w232003182": {"sign": "ГРАНД РЕНТ"},
+  "w111765959": {"window": "dark"},
+  "w166203803": {"window": "brown", "wall_color": "#c9c2b2"},
+  "w111765996": {"insulated": 0.5},
+  "w111765969": {"insulated": 0.2},
+  "w111765970": {"insulated": 0.65, "style": "painted"},
+  "w111765976": {"style": "cream plaster"},
+  "w353299304": {"balcony": "mixed"},
+  "w306180638": {"style": "yellow plaster"},
+  "w166204485": {"style": "pink plaster", "window": "brown"},
+  "w166205198": {"style": "grey plaster", "window": "dark"},
+  "w111765951": {"balcony": "glazed"},
+  "w111765964": {"style": "cream plaster"},
+  "w111765952": {"style": "yellow plaster", "window": "brown"},
+  "w111765984": {"balcony": "mixed", "window": "dark"},
+  "w306179402": {"style": "pink plaster"},
+  "w306180648": {"style": "kiosk"},
+  "w945158616": {"wall_color": "#b9c4ae"},
+  "w306179389": {"wall_color": "#c9c3b4"}
+}

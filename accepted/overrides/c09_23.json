@@ -1,0 +1,6 @@
+{
+  "w60807840": {"arch": "panel", "wall_color": "#b5b0a4", "wall_color2": "#c9c3b4", "balcony": "mixed", "window": "brown", "insulated": 0.35, "style": "bare"},
+  "w23297548": {"style": "ribbon", "wall_color": "#c8c2b4", "accent": "#8f9aa0", "roof_color": "#8b8a86"},
+  "w539916705": {"style": "pavilion", "shops": true, "wall_color": "#d9bd7c", "accent": "#a65a41"},
+  "w208565177": {"arch": "retail", "style": "eat", "wall_color": "#d8ad7e", "roof_color": "#8c4636"}
+}

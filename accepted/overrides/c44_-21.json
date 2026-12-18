@@ -1,0 +1,39 @@
+{
+ "w220577848": {
+  "arch": "office",
+  "style": "curtain",
+  "shops": true,
+  "wall_color": "#a9bcc4",
+  "window": "dark"
+ },
+ "w220575891": {
+  "arch": "office",
+  "style": "ribbon",
+  "wall_color": "#cfc6ae",
+  "window": "dark"
+ },
+ "w173773884": {
+  "arch": "office",
+  "style": "ribbon",
+  "wall_color": "#c3c1b4",
+  "window": "dark"
+ },
+ "w166109782": {
+  "arch": "utility",
+  "style": "hall",
+  "wall_color": "#a5a49b",
+  "roof_color": "#93989a"
+ },
+ "m2718614252": {
+  "wall_color": "#d9cdaa",
+  "roof": "gabled",
+  "roof_color": "#8a5140",
+  "window": "white"
+ },
+ "m2710614319": {
+  "wall_color": "#d3c5a4",
+  "roof": "gabled",
+  "roof_color": "#8a5140",
+  "window": "white"
+ }
+}

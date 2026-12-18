@@ -1,0 +1,19 @@
+{
+ "w249712680": {"arch": "retail", "shops": true},
+ "w246116832": {"shops": true},
+ "w249717793": {"shops": true},
+ "w246114899": {"shops": true},
+ "w246116024": {"style": "ochre", "insulated": 0.3},
+ "w246007856": {"style": "grey"},
+ "w246008437": {"insulated": 0.3},
+ "w246007764": {"style": "cream"},
+ "w246060577": {"accent": "#93a08e"},
+ "w245981085": {"balcony": "mixed"},
+ "w246060152": {"style": "pink"},
+ "w246007613": {},
+ "w249727645": {"style": "beige"},
+ "w249718747": {"style": "cream"},
+ "w249718746": {"accent": "#8c8f92"},
+ "w246117327": {"style": "yellow"},
+ "w245801303": {"accent": "#b5825a"}
+}

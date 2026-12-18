@@ -1,0 +1,17 @@
+{
+  "m2470919409": {
+    "arch": "brick",
+    "wall_color": "#d3c5a8",
+    "accent": "#ddd6c2",
+    "roof": "flat",
+    "balcony": "mixed",
+    "window": "white",
+    "insulated": 0.06
+  },
+  "w96660052": {
+    "arch": "public",
+    "wall_color": "#c8bfa9",
+    "wall_color2": "#b9b09a",
+    "roof_color": "#8d8579"
+  }
+}

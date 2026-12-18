@@ -1,0 +1,115 @@
+{
+  "w23054987": {
+    "arch": "panel",
+    "wall_color": "#b7afa0",
+    "wall_color2": "#9d968a",
+    "balcony": "mixed",
+    "insulated": 0.3,
+    "window": "white",
+    "style": "bare"
+  },
+  "w427893436": {
+    "arch": "tower",
+    "wall_color": "#b0aa9c",
+    "wall_color2": "#8e897c",
+    "balcony": "glazed",
+    "insulated": 0.15,
+    "style": "bare"
+  },
+  "w22992769": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "wall_color": "#c7c2b2",
+    "roof_color": "#7e7a70",
+    "doors": false
+  },
+  "w30137295": {
+    "arch": "retail",
+    "style": "pavilion",
+    "shops": true,
+    "wall_color": "#c9c0aa",
+    "roof_color": "#797367"
+  },
+  "w167324629": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "flat",
+    "wall_color": "#b6b1a3",
+    "roof_color": "#786f61"
+  },
+  "w1087067245": {
+    "arch": "utility",
+    "style": "carport",
+    "roof_color": "#84705a"
+  },
+  "w1463465877": {
+    "arch": "utility",
+    "style": "construction",
+    "levels": 3
+  },
+  "w427893423": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#b0a894",
+    "wall_color2": "#89836f",
+    "roof_color": "#767164"
+  },
+  "w745216242": {
+    "arch": "retail",
+    "style": "block",
+    "shops": true,
+    "wall_color": "#c6bfad",
+    "roof_color": "#7c766a"
+  },
+  "w427893425": {
+    "arch": "house",
+    "roof": "gabled",
+    "roof_color": "#9a4f3a",
+    "wall_color": "#d8cdb0"
+  },
+  "w427893429": {
+    "arch": "house",
+    "roof": "hipped",
+    "roof_color": "#8f4c39",
+    "wall_color": "#c9b896"
+  },
+  "w427893435": {
+    "arch": "house",
+    "roof": "hipped",
+    "roof_color": "#96503c",
+    "wall_color": "#e0d4b8",
+    "window": "brown"
+  },
+  "w427893420": {
+    "arch": "house",
+    "roof": "gabled",
+    "roof_color": "#93503b",
+    "wall_color": "#d3c8ae"
+  },
+  "w167323615": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#7d7466",
+    "wall_color": "#c2bbaa"
+  },
+  "w428088062": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#b3aea2",
+    "roof_color": "#6f7a76"
+  },
+  "w167324706": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#bcb7aa",
+    "roof_color": "#71787a"
+  },
+  "w428088059": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#aca89e",
+    "roof_color": "#5f6a6e"
+  }
+}

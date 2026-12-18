@@ -1,0 +1,7 @@
+{
+  "w1488406228": {"arch": "retail", "shops": true, "wall_color": "#c9c1b1", "wall_color2": "#b2a998", "roof": "flat", "roof_color": "#8a857b", "window": "brown", "style": "two-floor former warehouse turned small mall: bank, bar and shops facing the square"},
+  "w750002187": {"arch": "modern", "shops": true, "wall_color": "#d5d1c6", "wall_color2": "#bdb8ab", "roof": "flat", "roof_color": "#8a857b", "window": "dark", "style": "1990s office slab with shopfronts at street level"},
+  "w1137625213": {"arch": "brick", "shops": true, "wall_color": "#c9b39a", "wall_color2": "#b59f86", "roof": "flat", "roof_color": "#8a857b", "window": "white", "balcony": "open", "style": "three-floor brick block, minimart and shops at the ground floor"},
+  "w1245876286": {"arch": "brick", "wall_color": "#bb9070", "wall_color2": "#a67d5e", "roof": "flat", "roof_color": "#8a857b", "window": "white", "balcony": "open", "insulated": 0.2, "style": "four-floor brick block, patched plaster on the street side"},
+  "w1506032741": {"arch": "retail", "shops": true, "wall_color": "#cfc6b5", "wall_color2": "#b8af9e", "roof": "flat", "roof_color": "#7c786f", "window": "brown", "style": "two-floor retail box, faded render, shutters between the shops"}
+}

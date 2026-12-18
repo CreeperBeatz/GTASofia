@@ -1,0 +1,14 @@
+{
+  "w223667969": {"shops": true},
+  "w1457474419": {"style": "kiosk"},
+  "w1457474420": {"style": "kiosk"},
+  "w313025371": {"shops": true},
+  "w223673209": {"shops": true},
+  "w1221044883": {"arch": "retail", "style": "eat"},
+  "w313002227": {"arch": "retail", "shops": true, "wall_color": "#d8d2c4"},
+  "w364586623": {"shops": true},
+  "w432581247": {"shops": true},
+  "w312676967": {"wall_color": "#c4c0b2"},
+  "w313025354": {"wall_color": "#e0d6c2"},
+  "w312676968": {"wall_color": "#d6c3b0"}
+}

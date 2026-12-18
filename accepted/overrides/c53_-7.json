@@ -1,0 +1,14 @@
+{
+  "w1245879269": {
+    "arch": "brick",
+    "wall_color": "#c9b48c",
+    "accent": "#e2dbc6",
+    "roof": "flat",
+    "roof_color": "#8b8a86",
+    "balcony": "none",
+    "shops": true,
+    "window": "brown",
+    "insulated": 0.15,
+    "style": "1970s corner shop block, faded ochre plaster, stone plinth"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "w1001165626": {
+    "arch": "office", "style": "curtain",
+    "wall_color": "#454e55", "wall_color2": "#a8bcc6",
+    "roof_color": "#8e9391", "shops": true, "sign": "НОВА ТВ"
+  },
+  "w167326774": {
+    "arch": "utility", "style": "hall", "roof": "flat",
+    "wall_color": "#c9c3b1", "roof_color": "#9a9c96"
+  },
+  "m2962119705": {
+    "arch": "utility", "style": "hall", "roof": "mono",
+    "wall_color": "#b8b4a7", "roof_color": "#7d8488"
+  },
+  "w221458736": {
+    "arch": "utility", "style": "hall", "roof": "flat",
+    "wall_color": "#c2bdaf", "roof_color": "#93968f"
+  },
+  "w221458813": {
+    "arch": "utility", "style": "hall", "roof": "gable",
+    "wall_color": "#cbc5b4", "roof_color": "#8a9094"
+  },
+  "w221458732": {
+    "arch": "utility", "style": "hall", "roof": "flat",
+    "wall_color": "#bcb7a9", "roof_color": "#98948c"
+  }
+}

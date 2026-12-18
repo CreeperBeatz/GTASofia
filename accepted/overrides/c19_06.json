@@ -1,0 +1,16 @@
+{
+  "w157689961": {"arch": "retail"},
+  "w166215584": {"wall_color": "#d9bd7c", "window": "white"},
+  "w166216642": {"wall_color": "#e6dcc4", "window": "brown"},
+  "w166217018": {"wall_color": "#cfc9bc"},
+  "w166216432": {"wall_color": "#d8ad7e", "window": "white"},
+  "w166217100": {"wall_color": "#e0cfa0"},
+  "w362476007": {"wall_color": "#cd9f7c"},
+  "w302065964": {"wall_color": "#c3ccd2"},
+  "w166217029": {"insulated": 0.6, "window": "white"},
+  "w838226218": {"insulated": 1},
+  "w263633574": {"style": "cream"},
+  "w302065961": {"style": "box"},
+  "w302065966": {"style": "sage"},
+  "w302065967": {"style": "cream"}
+}

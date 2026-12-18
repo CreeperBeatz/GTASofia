@@ -1,0 +1,5 @@
+{
+  "w166929341": {"arch": "tower", "wall_color": "#e6e0d0", "insulated": 0.3, "balcony": "mixed", "window": "white"},
+  "w301553748": {"shops": true, "wall_color": "#c8bfae", "roof_color": "#8b8a86"},
+  "w312344297": {"accent": "#5e8a78"}
+}

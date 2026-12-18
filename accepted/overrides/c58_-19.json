@@ -1,0 +1,23 @@
+{
+  "w409627815": {"arch": "brick", "roof": "flat", "wall_color": "#d6c7ad", "window": "white"},
+  "w175982730": {"arch": "brick", "roof": "flat", "wall_color": "#c9c2b2", "window": "brown"},
+  "w219506592": {"arch": "brick", "roof": "flat", "wall_color": "#d3b493", "window": "white"},
+  "w440261619": {"arch": "brick", "roof": "flat", "wall_color": "#c4c0b2", "window": "white"},
+  "w1111167635": {"arch": "brick", "roof": "flat", "wall_color": "#d8c9b0", "window": "brown"},
+  "w1111167634": {"roof": "flat"},
+  "w440261609": {"arch": "brick", "roof": "flat", "wall_color": "#e0d5b8", "window": "white"},
+  "w176034993": {"arch": "brick", "roof": "flat", "wall_color": "#cbb08e", "window": "brown"},
+  "w176035004": {"window": "dark"},
+  "w175964237": {"roof": "flat", "wall_color": "#b3aea2"},
+  "w182623366": {"insulated": 0.2, "window": "white"},
+  "w219502558": {"insulated": 0.25, "window": "brown"},
+  "w440261611": {"insulated": 0.3, "window": "white"},
+  "w176035031": {"insulated": 0.2, "window": "brown"},
+  "w219502704": {"insulated": 0.2},
+  "w440261617": {"insulated": 0.25},
+  "w219502552": {"insulated": 0.2},
+  "w219502534": {"insulated": 0.15},
+  "w440261618": {"insulated": 0.2},
+  "w182623371": {"insulated": 0.2},
+  "w219502659": {"window": "dark"}
+}

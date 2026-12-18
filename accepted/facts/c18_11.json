@@ -1,0 +1,14 @@
+{
+"r3978018": {
+"wall_color": "#dacd9d",
+"wall_color2": "#989094",
+"window": "white",
+"shops": false
+},
+"w254953563": {
+"wall_color": "#77a6b6",
+"wall_color2": "#633a30",
+"window": "dark",
+"shops": true
+}
+}

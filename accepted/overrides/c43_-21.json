@@ -1,0 +1,4 @@
+{
+  "w592148562": {"arch": "office", "style": "curtain", "sign": "МЕРКУРИ ПЛАЗА", "shops": true, "wall_color": "#a7bcc6", "roof": "flat"},
+  "w1340720950": {"arch": "panel", "wall_color": "#b8b3a7", "balcony": "mixed", "window": "white", "insulated": 0.35, "roof": "flat"}
+}

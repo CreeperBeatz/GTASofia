@@ -1,0 +1,111 @@
+{
+ "w223523491": {
+  "arch": "panel",
+  "style": "bare",
+  "wall_color": "#b7b2a6",
+  "balcony": "mixed",
+  "insulated": 0.18,
+  "window": "brown",
+  "roof": "flat"
+ },
+ "w1242602329": {
+  "arch": "panel",
+  "style": "painted",
+  "wall_color": "#cfc8b8",
+  "balcony": "mixed",
+  "insulated": 0.12,
+  "window": "brown",
+  "roof": "flat"
+ },
+ "w166110415": {
+  "arch": "panel",
+  "style": "bare",
+  "wall_color": "#a9a79f",
+  "balcony": "glazed",
+  "insulated": 0.18,
+  "window": "dark",
+  "roof": "flat"
+ },
+ "w223531043": {
+  "arch": "modern",
+  "wall_color": "#ece7da",
+  "wall_color2": "#d08a4c",
+  "accent": "#a4543e",
+  "balcony": "glazed",
+  "window": "dark",
+  "base": "clinker",
+  "roof": "flat"
+ },
+ "w166111960": {
+  "arch": "modern",
+  "wall_color": "#dcd7ca",
+  "accent": "#565c61",
+  "balcony": "mixed",
+  "window": "white",
+  "roof": "flat"
+ },
+ "w166111962": {
+  "arch": "modern",
+  "wall_color": "#e6ddc8",
+  "accent": "#9db28c",
+  "balcony": "glazed",
+  "window": "white",
+  "roof": "flat"
+ },
+ "w166111964": {
+  "arch": "modern",
+  "wall_color": "#c9d4da",
+  "accent": "#b84a36",
+  "balcony": "mixed",
+  "window": "dark",
+  "roof": "flat"
+ },
+ "w166110240": {
+  "arch": "modern",
+  "wall_color": "#f0ece1",
+  "wall_color2": "#d08a4c",
+  "balcony": "glazed",
+  "window": "white",
+  "base": "clinker",
+  "roof": "flat"
+ },
+ "w223531206": {
+  "arch": "modern",
+  "wall_color": "#e9dcc6",
+  "accent": "#a8483a",
+  "balcony": "open",
+  "window": "white",
+  "roof": "flat"
+ },
+ "w166110161": {
+  "arch": "modern",
+  "wall_color": "#d8d2c4",
+  "accent": "#7a6149",
+  "balcony": "mixed",
+  "window": "brown",
+  "roof": "flat"
+ },
+ "w166110146": {
+  "arch": "modern",
+  "wall_color": "#e4d5b6",
+  "base": "stone",
+  "balcony": "glazed",
+  "window": "white",
+  "roof": "flat"
+ },
+ "m2787517135": {
+  "arch": "utility",
+  "style": "garage",
+  "wall_color": "#b3aea2",
+  "roof": "gable",
+  "doors": true
+ },
+ "w363480409": {
+  "arch": "office",
+  "style": "ribbon",
+  "wall_color": "#c6c0b2",
+  "shops": true,
+  "canopy": true,
+  "roof": "flat"
+ }
+}

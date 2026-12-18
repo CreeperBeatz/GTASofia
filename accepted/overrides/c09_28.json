@@ -1,0 +1,9 @@
+{
+  "w109214853": {"arch": "brick", "wall_color": "#b57560", "insulated": 0.3},
+  "w109214728": {"wall_color": "#aa6a52", "insulated": 0.3},
+  "w109215471": {"shops": true},
+  "w166925495": {"style": "hall"},
+  "w605881808": {"style": "shed"},
+  "m2019824046": {"style": "shed"},
+  "w1032017349": {"style": "shed"}
+}

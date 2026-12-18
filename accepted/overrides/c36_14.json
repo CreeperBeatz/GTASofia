@@ -1,0 +1,21 @@
+{
+  "w166204865": {"arch": "brick", "wall_color": "#b57560", "insulated": 0.25},
+  "w166204831": {"arch": "brick", "wall_color": "#c08a72"},
+  "w166205064": {"arch": "brick", "wall_color": "#d3b87f"},
+  "w166205257": {"arch": "tower", "balcony": "mixed", "window": "white"},
+  "w166205764": {"arch": "brick", "wall_color": "#cfc9bc"},
+  "w166205869": {"arch": "brick", "wall_color": "#d8ad7e", "insulated": 0.3},
+  "w166205954": {"arch": "brick", "wall_color": "#e0d5b8"},
+  "w246140134": {"arch": "modern", "shops": true, "wall_color": "#c9d4da", "accent": "#565c61"},
+  "w249915871": {"arch": "modern", "wall_color": "#f2efe7", "accent": "#9db28c"},
+  "w306179891": {"arch": "modern", "wall_color": "#e4d5b6"},
+  "w249915872": {"arch": "modern", "wall_color": "#e9dcc6", "window": "dark"},
+  "w251640229": {"arch": "modern", "wall_color": "#f2efe7"},
+  "w251640225": {"arch": "brick", "wall_color": "#aa6a52"},
+  "w166203885": {"arch": "brick", "wall_color": "#c2c3bd"},
+  "w246123608": {"arch": "brick", "wall_color": "#b87e66"},
+  "w251640234": {"arch": "house", "wall_color": "#e6dcc4"},
+  "w246124542": {"arch": "house", "wall_color": "#d7b6ad"},
+  "w246123600": {"arch": "house", "wall_color": "#e0cfa0"},
+  "w451878341": {"arch": "utility", "style": "garage"}
+}

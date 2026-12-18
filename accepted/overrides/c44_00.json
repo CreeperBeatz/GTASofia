@@ -1,0 +1,29 @@
+{
+  "w166110893": {
+    "wall_color": "#ddd2b2",
+    "wall_color2": "#e6e0d0",
+    "roof_color": "#8a4638",
+    "window": "white",
+    "balcony": "none",
+    "insulated": 0.15,
+    "shops": false
+  },
+  "w224202529": {
+    "wall_color": "#d9c79c",
+    "wall_color2": "#e4dcc6",
+    "roof": "flat",
+    "roof_color": "#8a4638",
+    "window": "brown",
+    "balcony": "open",
+    "insulated": 0.2,
+    "shops": true
+  },
+  "w166110879": {
+    "wall_color": "#d2c4a4",
+    "wall_color2": "#e2dcca",
+    "roof_color": "#8a4638",
+    "window": "white",
+    "balcony": "mixed",
+    "insulated": 0.25
+  }
+}

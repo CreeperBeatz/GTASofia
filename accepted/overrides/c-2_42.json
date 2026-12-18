@@ -1,0 +1,10 @@
+{
+  "w26670629": {"arch": "utility", "style": "hall"},
+  "w26671232": {"wall_color": "#aca89c"},
+  "w26670889": {"roof": "gable"},
+  "w26670701": {"roof": "gable"},
+  "w363233947": {"wall_color": "#8a6f52"},
+  "w546441732": {"arch": "brick", "wall_color": "#d9c9a8", "roof": "flat", "window": "white"},
+  "w1271514676": {"arch": "house", "roof": "gabled", "window": "white"},
+  "w26671474": {"roof": "gabled"}
+}

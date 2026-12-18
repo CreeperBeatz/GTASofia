@@ -1,0 +1,9 @@
+{
+  "w672363511": {"arch": "utility", "style": "carport", "wall_color": "#ced1d1"},
+  "w385182067": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a"},
+  "w166204769": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2"},
+  "w166204281": {"arch": "utility", "style": "shed"},
+  "m2754619798": {"arch": "utility", "style": "guard"},
+  "w385182064": {"arch": "house", "wall_color": "#d8cdb4"},
+  "m2759419607": {"arch": "retail", "style": "plain", "shops": true, "wall_color": "#c9c2b4"}
+}

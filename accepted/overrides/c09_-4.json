@@ -1,0 +1,5 @@
+{
+  "w638703844": {"arch": "panel", "shops": true, "wall_color": "#d6cbb2", "accent": "#77828a", "insulated": 0.35, "balcony": "mixed"},
+  "w638703841": {"arch": "panel", "shops": true, "wall_color": "#d9cfb8", "accent": "#7c868e", "insulated": 0.3, "balcony": "mixed"},
+  "w1126054755": {"shops": true}
+}

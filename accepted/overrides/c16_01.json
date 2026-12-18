@@ -1,0 +1,19 @@
+{
+  "w313638791": {
+    "arch": "retail",
+    "shops": true,
+    "wall_color": "#c9c0ae"
+  },
+  "w1315106553": {
+    "arch": "utility",
+    "style": "substation",
+    "wall_color": "#a9ab9f",
+    "roof_color": "#84827c"
+  },
+  "m2147218762": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#8e968c",
+    "roof_color": "#7d7466"
+  }
+}

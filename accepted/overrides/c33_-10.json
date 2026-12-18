@@ -1,0 +1,4 @@
+{
+  "r2264019": {"arch": "public", "wall_color": "#d8cdb4", "wall_color2": "#cfc7b5", "accent": "#b9b0a0", "roof": "flat"},
+  "w170128781": {"arch": "brick", "wall_color": "#c8bca6", "accent": "#e3ddca", "roof": "flat", "window": "brown", "balcony": "open", "shops": false}
+}

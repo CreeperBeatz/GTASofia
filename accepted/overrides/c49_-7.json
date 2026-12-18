@@ -1,0 +1,7 @@
+{
+  "w166109737": {"arch": "office", "style": "ribbon", "wall_color": "#d3cdc0"},
+  "w166110647": {"arch": "retail", "style": "eat", "shops": true},
+  "w166110132": {"arch": "retail", "style": "super", "shops": true},
+  "w363477735": {"arch": "office", "style": "ribbon", "wall_color": "#cfc9bc"},
+  "w363477737": {"arch": "office", "style": "ribbon", "wall_color": "#d6d0c2"}
+}

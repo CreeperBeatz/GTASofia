@@ -1,0 +1,18 @@
+{
+"w117070910": {
+"wall_color": "#918a79",
+"balcony": "open",
+"window": "white",
+"shops": false
+},
+"w117070908": {
+"wall_color": "#d2c8b8",
+"window": "white",
+"shops": false
+},
+"w117070907": {
+"wall_color": "#c8b4a5",
+"window": "white",
+"shops": false
+}
+}

@@ -1,0 +1,7 @@
+{
+  "w596620665": {"arch": "retail", "style": "eat", "height": 4.5},
+  "w166923024": {"arch": "retail", "style": "pavilion", "height": 4.2},
+  "w1380428121": {"arch": "house", "levels": 1, "height": 8.5, "roof": "gabled", "wall_color": "#e8e0cc", "roof_color": "#8a4a3a", "window": "white"},
+  "m1976424450": {"arch": "utility", "style": "hall", "levels": 1},
+  "w1380428122": {"arch": "utility", "style": "hall", "levels": 1}
+}

@@ -1,0 +1,26 @@
+{
+  "_comment": "c-7_03 Karpuzitsa villa quarter: fix archetypes of small blocks drawn as houses (1952-1995 flats), give the 1995+ apartment buildings their own 2000s colours, shops on Korenyatsite, muted plaster for the big white house.",
+
+  "w176540885": {"arch": "modern", "wall_color": "#ddd3bd", "wall_color2": "#9a8f7a", "balcony": "mixed", "window": "brown"},
+  "w416596092": {"arch": "brick", "wall_color": "#c9b18d", "roof": "hipped", "balcony": "open", "window": "white", "insulated": 0.25},
+  "w176540850": {"arch": "brick", "wall_color": "#d8c8a6", "balcony": "open", "window": "white", "insulated": 0.3},
+  "w176540866": {"arch": "brick", "wall_color": "#c2b6a0", "balcony": "mixed", "window": "white", "insulated": 0.35},
+  "w176540933": {"arch": "brick", "wall_color": "#d4b49b", "balcony": "open", "window": "white", "insulated": 0.2},
+  "w176540913": {"arch": "brick", "wall_color": "#c7ad86", "roof": "flat", "balcony": "open", "window": "white", "insulated": 0.25},
+  "w176540879": {"arch": "modern", "wall_color": "#e2d8c4", "wall_color2": "#b06a48", "balcony": "mixed", "window": "dark"},
+
+  "w176540863": {"wall_color": "#cfc9ba", "wall_color2": "#8f9a9c", "balcony": "glazed", "window": "brown", "insulated": 0.1},
+  "w231306743": {"wall_color": "#e8dfca", "wall_color2": "#bf7a52", "base": "clinker", "balcony": "mixed", "window": "dark"},
+  "w176540874": {"wall_color": "#d9d3c2", "wall_color2": "#76828c", "balcony": "glazed", "window": "white"},
+  "w176540952": {"wall_color": "#e6ddcc", "wall_color2": "#a3ac9c", "balcony": "mixed", "window": "white"},
+  "w416595462": {"wall_color": "#c9c3b2", "wall_color2": "#6f7a80", "balcony": "open", "window": "brown"},
+  "w1552587260": {"wall_color": "#ded4be", "wall_color2": "#a85638", "base": "stone", "balcony": "mixed", "window": "dark"},
+
+  "w416595466": {"shops": true, "wall_color": "#d8d2c2"},
+  "w416595479": {"shops": true, "wall_color": "#cfc9ba", "style": "pavilion"},
+
+  "w416595506": {"wall_color": "#cfc0a2", "wall_color2": "#b9a486", "window": "brown"},
+  "w176540862": {"wall_color": "#e0d8c6", "wall_color2": "#b3562f", "window": "dark"},
+
+  "w416596989": {"style": "hall", "roof": "gable"}
+}

@@ -1,0 +1,9 @@
+{
+  "w147119718": {"arch": "retail", "style": "mall", "wall_color": "#ddd6c7", "wall_color2": "#b9b2a4", "accent": "#a8452f", "roof_color": "#9aa0a2", "shops": true},
+  "w259852207": {"arch": "retail", "style": "block", "wall_color": "#cfc9ba", "accent": "#5f7488", "roof_color": "#8f9496", "shops": true},
+  "w166923481": {"arch": "tower", "wall_color": "#d9d4c9", "wall_color2": "#93a0ab", "accent": "#5c6873", "balcony": "glazed", "window": "dark", "style": "renovated", "insulated": 0.5},
+  "w395683668": {"arch": "office", "style": "stone", "wall_color": "#cfc8b8", "wall_color2": "#8f9aa4", "accent": "#6b737c", "sign": "КАУФЛАНД", "canopy": true},
+  "r7737162": {"arch": "office", "style": "stone", "wall_color": "#d6cfc0", "wall_color2": "#9b948a", "accent": "#7a746b"},
+  "w1227302741": {"arch": "utility", "roof_color": "#8e9496"},
+  "w1227302742": {"arch": "utility", "roof_color": "#98908a"}
+}

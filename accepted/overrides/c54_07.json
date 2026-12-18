@@ -1,0 +1,21 @@
+{
+  "w160217642": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#c9c4b8",
+    "roof_color": "#8b8a86"
+  },
+  "w221456322": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "wall_color": "#b0aca0",
+    "roof_color": "#7d7466"
+  },
+  "m2913519881": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#cfc8b8",
+    "roof_color": "#8b8a86"
+  }
+}

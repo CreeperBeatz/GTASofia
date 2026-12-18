@@ -1,0 +1,10 @@
+{
+  "w106567500": {"arch": "tower", "wall_color": "#a79d8e", "balcony": "mixed", "insulated": 0.35, "window": "brown"},
+  "w106454214": {"arch": "office", "style": "ribbon", "wall_color": "#d3ccb8"},
+  "w106454215": {"arch": "office", "style": "ribbon", "wall_color": "#cdc6b2", "sign": "Europark Business Center"},
+  "w477671118": {"arch": "retail", "style": "pavilion", "wall_color": "#c3c9c2"},
+  "w106567473": {"arch": "public", "wall_color": "#d8d4c8"},
+  "w393289786": {"arch": "brick", "wall_color": "#c8bda6", "roof": "flat"},
+  "w393289791": {"arch": "brick", "wall_color": "#d0c2a8", "roof": "flat"},
+  "w393289787": {"arch": "retail", "style": "pavilion", "wall_color": "#c9c2b4"}
+}

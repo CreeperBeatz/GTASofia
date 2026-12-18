@@ -1,0 +1,29 @@
+{
+  "w166927932": {
+    "arch": "panel",
+    "wall_color": "#c9c1b0",
+    "balcony": "mixed",
+    "window": "white",
+    "insulated": 0.55,
+    "shops": true
+  },
+  "w548625789": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable"
+  },
+  "w424260564": {
+    "arch": "retail",
+    "style": "plain",
+    "shops": true
+  },
+  "m1873226542": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#b9b2a2"
+  },
+  "m1870826553": {
+    "arch": "utility",
+    "style": "shed"
+  }
+}

@@ -1,0 +1,159 @@
+{
+ "w301560816": {
+  "arch": "brick",
+  "wall_color": "#d9c9a2",
+  "balcony": "none",
+  "window": "white",
+  "insulated": 0.15
+ },
+ "w438649063": {
+  "arch": "brick",
+  "wall_color": "#c9c2b0",
+  "balcony": "none",
+  "shops": true,
+  "window": "white"
+ },
+ "w438649058": {
+  "arch": "brick",
+  "wall_color": "#c8bfa8",
+  "balcony": "mixed",
+  "insulated": 0.25,
+  "window": "brown"
+ },
+ "w301560815": {
+  "arch": "brick",
+  "wall_color": "#d6c8a6",
+  "balcony": "mixed",
+  "shops": true,
+  "insulated": 0.2,
+  "window": "white"
+ },
+ "w696004377": {
+  "arch": "brick",
+  "wall_color": "#cfc6b2",
+  "balcony": "none",
+  "window": "brown",
+  "insulated": 0.1
+ },
+ "w696004376": {
+  "arch": "brick",
+  "wall_color": "#d8c49b",
+  "balcony": "none",
+  "window": "white"
+ },
+ "w696004371": {
+  "arch": "brick",
+  "wall_color": "#c6bda9",
+  "balcony": "none",
+  "window": "brown"
+ },
+ "w696004375": {
+  "arch": "brick",
+  "wall_color": "#d3bfa4",
+  "balcony": "none",
+  "shops": true,
+  "window": "white",
+  "insulated": 0.3
+ },
+ "w301560814": {
+  "arch": "brick",
+  "wall_color": "#dccfa9",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "brown",
+  "insulated": 0.2
+ },
+ "w695911229": {
+  "arch": "brick",
+  "wall_color": "#d2c5a4",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w696004379": {
+  "arch": "brick",
+  "wall_color": "#d8c9a8",
+  "balcony": "none",
+  "shops": true,
+  "window": "white"
+ },
+ "w315392736": {
+  "arch": "brick",
+  "wall_color": "#c9c0ab",
+  "balcony": "open",
+  "shops": true,
+  "window": "brown"
+ },
+ "w696004380": {
+  "arch": "brick",
+  "wall_color": "#d6c3a0",
+  "balcony": "none",
+  "window": "white"
+ },
+ "w696004373": {
+  "arch": "brick",
+  "wall_color": "#cfc39f",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white",
+  "insulated": 0.35
+ },
+ "w262635182": {
+  "arch": "brick",
+  "wall_color": "#d9cbaa",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w438649065": {
+  "arch": "brick",
+  "wall_color": "#c7bda6",
+  "balcony": "none",
+  "window": "white"
+ },
+ "w262635187": {
+  "arch": "brick",
+  "wall_color": "#d5c7a5",
+  "balcony": "none",
+  "window": "white",
+  "roof": "hipped"
+ },
+ "w301560813": {
+  "arch": "brick",
+  "wall_color": "#d9c9a4",
+  "balcony": "none",
+  "shops": true,
+  "window": "brown"
+ },
+ "w301561241": {
+  "shops": true,
+  "wall_color": "#c9c2b4",
+  "style": "pavilion"
+ },
+ "w897462910": {
+  "arch": "retail",
+  "shops": true,
+  "style": "eat"
+ },
+ "w301561238": {
+  "sign": "FIBANK",
+  "wall_color": "#d8d4c8"
+ },
+ "w438659373": {
+  "shops": true
+ },
+ "w303662978": {
+  "shops": true
+ },
+ "w1378850441": {
+  "style": "kiosk"
+ },
+ "w1380273469": {
+  "arch": "retail",
+  "style": "kiosk",
+  "shops": true
+ },
+ "m2476222142": {
+  "style": "substation"
+ }
+}

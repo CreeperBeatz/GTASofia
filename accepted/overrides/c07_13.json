@@ -1,0 +1,14 @@
+{
+  "m92": {"arch": "utility", "style": "shed", "wall_color": "#7c6a54", "roof_color": "#6f7a76"},
+  "m153": {"style": "shed", "wall_color": "#6f7a76", "roof_color": "#71787a"},
+  "m177": {"style": "shed", "wall_color": "#6e7d84", "roof_color": "#71787a"},
+  "m179": {"style": "shed", "wall_color": "#7c6a54", "roof_color": "#6f7a76"},
+  "m197": {"style": "shed", "wall_color": "#6f7a76", "roof_color": "#84705a"},
+  "m37": {"style": "shed", "wall_color": "#7c6a54", "roof_color": "#5f6a6e"},
+  "m6": {"style": "shed", "wall_color": "#6e7d84", "roof_color": "#6f7a76"},
+  "w167325016": {"arch": "office", "style": "ribbon", "wall_color": "#c2c0b6", "roof_color": "#8b8a86"},
+  "w312242760": {"style": "ribbon", "wall_color": "#cfc8b8"},
+  "w312242763": {"style": "ribbon", "wall_color": "#bdb9ae"},
+  "w312242769": {"style": "ribbon", "wall_color": "#d3ccb8"},
+  "w312245595": {"style": "hall", "wall_color": "#b3aea2", "roof_color": "#7d7466", "roof": "gable"}
+}

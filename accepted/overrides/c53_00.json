@@ -1,0 +1,13 @@
+{
+  "w16298915": {"arch": "brick", "wall_color": "#cd9f7c", "wall_color2": "#e8e2d2", "roof": "hipped", "roof_color": "#8c4636", "balcony": "mixed", "window": "white", "style": "cream and salmon plaster, early Druzhba"},
+  "w16298916": {"arch": "brick", "wall_color": "#e0d5b8", "wall_color2": "#c9b896", "roof": "hipped", "roof_color": "#9a4f3a", "balcony": "glazed", "window": "white", "style": "pale plaster, glazed loggias"},
+  "w16298923": {"arch": "brick", "wall_color": "#b9c2b0", "wall_color2": "#e4ded2", "roof": "hipped", "roof_color": "#8c4636", "balcony": "mixed", "window": "brown", "style": "grey-green plaster"},
+  "w16298927": {"arch": "brick", "wall_color": "#d8ad7e", "wall_color2": "#ece6d6", "roof": "hipped", "roof_color": "#a65a41", "balcony": "open", "window": "white", "style": "ochre plaster"},
+  "w16298940": {"arch": "brick", "wall_color": "#ddb9a4", "wall_color2": "#e8e2d2", "roof": "hipped", "roof_color": "#8c4636", "balcony": "mixed", "window": "white", "style": "pale pink plaster"},
+  "w16298942": {"arch": "brick", "wall_color": "#cfc9bc", "wall_color2": "#e4ded2", "roof": "hipped", "roof_color": "#7f4a3c", "balcony": "open", "window": "brown", "style": "grey plaster, oldest block"},
+  "w16298961": {"arch": "brick", "wall_color": "#e6dcc4", "wall_color2": "#c9b896", "roof": "hipped", "roof_color": "#9a4f3a", "balcony": "mixed", "window": "white", "style": "cream plaster"},
+  "w16298879": {"arch": "panel", "wall_color": "#c2bcae", "wall_color2": "#a9a79f", "accent": "#8fb3cf", "roof": "flat", "balcony": "mixed", "window": "brown", "insulated": 0.3, "style": "painted"},
+  "r6904832": {"arch": "public", "wall_color": "#d9c7a0", "roof": "flat", "window": "white", "style": "kindergarten"},
+  "w167327026": {"arch": "office", "wall_color": "#c9c4b8", "roof": "flat", "window": "dark"},
+  "w468145569": {"arch": "utility", "wall_color": "#b0aca0", "roof": "flat"}
+}

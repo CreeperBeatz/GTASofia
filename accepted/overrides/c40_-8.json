@@ -1,0 +1,23 @@
+{
+  "w226071815": {
+    "arch": "brick",
+    "wall_color": "#c9b48d",
+    "wall_color2": "#e6dfcc",
+    "shops": true,
+    "balcony": "mixed",
+    "window": "brown",
+    "roof": "flat"
+  },
+  "w362863766": {
+    "arch": "house",
+    "wall_color": "#d6cebc",
+    "roof": "hipped",
+    "window": "white"
+  },
+  "w362863765": {
+    "arch": "house",
+    "wall_color": "#c9c2b0",
+    "roof": "gabled",
+    "window": "white"
+  }
+}

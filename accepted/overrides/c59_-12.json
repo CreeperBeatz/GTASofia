@@ -1,0 +1,7 @@
+{
+  "w167327216": {"arch": "panel", "wall_color": "#d3cab5", "balcony": "mixed", "window": "brown", "insulated": 0.35},
+  "w167327274": {"arch": "public", "wall_color": "#e2dbc6", "roof_color": "#7d8480", "window": "white"},
+  "w208529493": {"arch": "retail", "style": "auto", "shops": true, "wall_color": "#c5beb0", "accent": "#5c666e"},
+  "w315075354": {"arch": "retail", "style": "eat", "shops": true},
+  "w364431950": {"arch": "utility", "style": "hall", "roof": "mono", "wall_color": "#a5a196", "roof_color": "#71787a", "doors": true}
+}

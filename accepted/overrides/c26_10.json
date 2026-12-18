@@ -1,0 +1,37 @@
+{
+  "w295014291": {"wall_color": "#e0d5b8", "roof": "hipped", "window": "brown", "balcony": "none"},
+  "w302803132": {"wall_color": "#d4b3a6", "roof": "hipped", "window": "white", "balcony": "none"},
+  "w302803147": {"wall_color": "#d3b87f", "roof": "hipped", "window": "brown", "balcony": "none"},
+  "w302803149": {"wall_color": "#b9c4ae", "roof": "hipped", "window": "white", "balcony": "none"},
+  "w302803169": {"wall_color": "#e0d5b8", "roof": "hipped", "window": "brown", "balcony": "none"},
+  "w302803172": {"wall_color": "#d8cdb4", "roof": "hipped", "window": "white", "balcony": "none"},
+  "w302803179": {"wall_color": "#d4b3a6", "roof": "hipped", "window": "white", "balcony": "none"},
+  "w302803183": {"wall_color": "#ddd2ae", "roof": "hipped", "window": "brown", "balcony": "none"},
+  "w302811624": {"wall_color": "#cfc4a8", "roof": "hipped", "window": "white", "balcony": "none"},
+
+  "w302803139": {"shops": true, "wall_color": "#d2b48c", "window": "brown"},
+  "w64714913": {"shops": true, "wall_color": "#cfa87d"},
+  "w302815482": {"shops": true},
+  "w302803174": {"wall_color": "#d6cdb6"},
+
+  "w274429799": {"shops": true, "wall_color": "#d8cdb4"},
+  "w293385241": {"shops": true, "wall_color": "#cfc8b8"},
+  "w302811619": {"shops": true},
+  "w302811625": {"wall_color": "#d6cdb6"},
+  "w302811629": {"wall_color": "#d8cdb4"},
+  "w1326440825": {"wall_color": "#d3ccb8"},
+  "w302815484": {"wall_color": "#cfc8b8"},
+  "w302803171": {"wall_color": "#d6cdb6"},
+
+  "w274429800": {"wall_color": "#cfc8b8"},
+  "w1326440826": {"wall_color": "#d8cdb4"},
+  "w302815464": {"wall_color": "#d3ccb8"},
+  "w1309474195": {"wall_color": "#d4cdb8", "roof": "hipped"},
+  "w302815459": {"wall_color": "#d8cdb4", "roof": "hipped"},
+  "w302803170": {"wall_color": "#ddd2ae", "roof": "hipped"},
+
+  "w1550836853": {"wall_color": "#c9c3b4", "insulated": 0.3, "balcony": "glazed"},
+  "w302811633": {"shops": true},
+  "w1514439830": {"shops": true},
+  "w1309474203": {"arch": "brick", "shops": true, "wall_color": "#d8cdb4"}
+}

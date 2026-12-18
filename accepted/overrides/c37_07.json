@@ -1,0 +1,18 @@
+{
+  "_comment": "c37_07 - Geo Milev south edge: 1960s 4-6 floor brick/co-op blocks (bl.126-128, Elitsa Bagryana), two 65 m six-floor panel slabs (bl.106/107), the corner block 109 with ground-floor shops on Tsarigradsko shose, small 1987 brick blocks on Kosta Lulchev. Muted ochre/cream plaster, patchy insulation on the slabs.",
+
+  "w166205647": {"arch": "brick", "wall_color": "#d9cba6", "wall_color2": "#b3a583", "roof": "gabled", "roof_color": "#9a4f3a", "balcony": "mixed", "shops": true, "window": "white"},
+  "w1431636349": {"arch": "brick", "wall_color": "#cbbb96", "wall_color2": "#a3946f", "accent": "#8f8468", "roof": "flat", "balcony": "mixed", "shops": true, "window": "brown"},
+  "w111605509": {"arch": "panel", "wall_color": "#b8b0a0", "wall_color2": "#9d968a", "style": "bare", "roof": "flat", "balcony": "mixed", "insulated": 0.25, "window": "white"},
+  "w111605474": {"arch": "panel", "wall_color": "#c2baa8", "wall_color2": "#a49c8c", "style": "painted", "roof": "flat", "balcony": "mixed", "insulated": 0.45, "window": "white"},
+  "w207971123": {"arch": "brick", "wall_color": "#d4c5a4", "wall_color2": "#ab9d7d", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w111605526": {"arch": "brick", "wall_color": "#c9c2b0", "wall_color2": "#a29b8b", "roof": "flat", "balcony": "none", "shops": true, "window": "white"},
+  "w166204899": {"arch": "brick", "wall_color": "#d7c9a4", "wall_color2": "#b0a381", "accent": "#94876a", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w166204898": {"arch": "brick", "wall_color": "#cebd98", "wall_color2": "#a79873", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w166204897": {"arch": "brick", "wall_color": "#c6c0ae", "wall_color2": "#9e988a", "roof": "flat", "balcony": "open", "window": "white"},
+  "w166204250": {"arch": "brick", "wall_color": "#d3c1a0", "wall_color2": "#aa9a79", "roof": "flat", "balcony": "glazed", "window": "white"},
+  "w207971129": {"arch": "retail", "wall_color": "#c8c2b2", "wall_color2": "#a49e90", "shops": true, "style": "block"},
+  "w211168592": {"arch": "modern", "wall_color": "#e0d8c4", "wall_color2": "#b8b0a0", "roof": "flat", "balcony": "open", "window": "white"},
+  "w166204056": {"arch": "brick", "wall_color": "#c9bea8", "wall_color2": "#a1977f", "roof": "flat", "balcony": "mixed", "window": "brown"},
+  "w166203824": {"arch": "brick", "wall_color": "#d1c3a2", "wall_color2": "#a89a7a", "roof": "flat", "balcony": "open", "window": "brown"}
+}

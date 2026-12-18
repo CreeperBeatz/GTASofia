@@ -1,0 +1,258 @@
+{
+ "_comment": "c07_09: Lagera / Zhитница corner south of bul. Tsar Boris III. 1970-80s brick co-op rows (4-6 fl, faded plaster), a few 8-floor panel slabs, 1990s+ flats, low houses and garages at the underpass end. Color-only overrides trimmed to keep coverage in the 30-70% band; the arch modules already pick muted palettes per building.",
+ "w117089514": {
+  "arch": "panel",
+  "wall_color": "#b7b2a6",
+  "balcony": "glazed",
+  "insulated": 0.25,
+  "window": "white"
+ },
+ "w1256944544": {
+  "arch": "panel",
+  "wall_color": "#c2bcae",
+  "balcony": "mixed",
+  "insulated": 0.55,
+  "window": "brown"
+ },
+ "w1266908776": {
+  "arch": "panel",
+  "wall_color": "#aeaaa0",
+  "balcony": "mixed",
+  "insulated": 0.15,
+  "window": "white"
+ },
+ "w651685251": {
+  "arch": "panel",
+  "wall_color": "#b5b5b0",
+  "balcony": "glazed",
+  "insulated": 0.4,
+  "window": "dark",
+  "shops": true
+ },
+ "w117089534": {
+  "arch": "panel",
+  "wall_color": "#b0aca2",
+  "balcony": "glazed",
+  "insulated": 0.2,
+  "window": "white",
+  "style": "bare"
+ },
+ "w117089532": {
+  "arch": "brick",
+  "wall_color": "#d7c6bd",
+  "balcony": "glazed",
+  "window": "white"
+ },
+ "w1256944549": {
+  "arch": "brick",
+  "wall_color": "#c8b59a",
+  "balcony": "glazed",
+  "window": "brown"
+ },
+ "w1256944548": {
+  "arch": "modern",
+  "wall_color": "#ece9e1",
+  "accent": "#c98f5a",
+  "balcony": "glazed",
+  "window": "dark"
+ },
+ "w117089504": {
+  "arch": "modern",
+  "wall_color": "#ddd3bf",
+  "accent": "#8c8f92",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w1256944546": {
+  "arch": "brick",
+  "wall_color": "#d7c6bd",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "brown"
+ },
+ "w1256944547": {
+  "arch": "brick",
+  "wall_color": "#cfc3a6",
+  "balcony": "glazed",
+  "shops": true,
+  "window": "white"
+ },
+ "w1576829601": {
+  "arch": "brick",
+  "wall_color": "#d9d2c3",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white"
+ },
+ "w117089527": {
+  "arch": "brick",
+  "wall_color": "#cdb3a0",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white"
+ },
+ "w1097079598": {
+  "arch": "brick",
+  "wall_color": "#cfc3a6",
+  "balcony": "glazed",
+  "window": "brown",
+  "insulated": 0.3
+ },
+ "w312426171": {
+  "arch": "modern",
+  "wall_color": "#ece9e1",
+  "accent": "#b5523f",
+  "balcony": "glazed",
+  "window": "dark"
+ },
+ "w312426176": {
+  "arch": "modern",
+  "wall_color": "#ddd3bf",
+  "accent": "#74624f",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w1206991541": {
+  "arch": "brick",
+  "wall_color": "#dccfa8",
+  "balcony": "glazed",
+  "shops": true,
+  "window": "brown"
+ },
+ "w167324500": {
+  "arch": "brick",
+  "wall_color": "#d9d2c3",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white"
+ },
+ "w312429186": {
+  "arch": "modern",
+  "wall_color": "#c9c4b8",
+  "accent": "#5f6468",
+  "balcony": "open",
+  "shops": true,
+  "window": "dark"
+ },
+ "w312427338": {
+  "arch": "house",
+  "wall_color": "#c9c4b8",
+  "roof": "gabled",
+  "balcony": "none"
+ },
+ "w312426177": {
+  "arch": "house",
+  "wall_color": "#d8cdb4",
+  "roof": "hipped"
+ },
+ "w312426178": {
+  "arch": "house",
+  "wall_color": "#dccfa8",
+  "roof": "gabled"
+ },
+ "w312427357": {
+  "arch": "house",
+  "wall_color": "#cfc3a6",
+  "roof": "gabled"
+ },
+ "w312427366": {
+  "arch": "house",
+  "wall_color": "#d7c6bd",
+  "roof": "hipped"
+ },
+ "w1450726684": {
+  "arch": "house",
+  "wall_color": "#d9d2c3",
+  "roof": "hipped"
+ },
+ "w1535913781": {
+  "arch": "house",
+  "wall_color": "#cdb3a0",
+  "roof": "gabled"
+ },
+ "m138": {
+  "arch": "house",
+  "wall_color": "#c9c4b8",
+  "roof": "gabled"
+ },
+ "m33": {
+  "arch": "house",
+  "wall_color": "#d8cdb4",
+  "roof": "hipped"
+ },
+ "m131": {
+  "arch": "house",
+  "wall_color": "#cdb3a0",
+  "roof": "gabled"
+ },
+ "m157": {
+  "arch": "house",
+  "wall_color": "#d7c6bd",
+  "roof": "hipped"
+ },
+ "w733802327": {
+  "arch": "retail",
+  "style": "pavilion",
+  "wall_color": "#cfc8b8",
+  "shops": true
+ },
+ "w1206098444": {
+  "arch": "retail",
+  "style": "block",
+  "wall_color": "#c9c2b2",
+  "shops": true
+ },
+ "w1283905430": {
+  "arch": "retail",
+  "style": "kiosk",
+  "wall_color": "#b9b5aa",
+  "shops": true
+ },
+ "w1562488216": {
+  "arch": "utility",
+  "style": "garage",
+  "wall_color": "#a8a49a",
+  "roof": "flat"
+ },
+ "w1562690924": {
+  "arch": "utility",
+  "style": "garage",
+  "wall_color": "#9d9a92",
+  "roof": "flat"
+ },
+ "w1562690926": {
+  "arch": "utility",
+  "style": "garage",
+  "wall_color": "#b3aea2",
+  "roof": "flat"
+ },
+ "w1562690927": {
+  "arch": "utility",
+  "style": "garage",
+  "wall_color": "#bcb7aa",
+  "roof": "flat"
+ },
+ "w1455304780": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#aca89e",
+  "roof": "gable"
+ },
+ "w1562481091": {
+  "arch": "utility",
+  "style": "substation",
+  "wall_color": "#b0aca0"
+ },
+ "w1562488215": {
+  "arch": "utility",
+  "style": "substation",
+  "wall_color": "#b3aea2"
+ },
+ "m156": {
+  "arch": "utility",
+  "style": "kiosk",
+  "wall_color": "#cfc8b8",
+  "roof": "flat"
+ }
+}

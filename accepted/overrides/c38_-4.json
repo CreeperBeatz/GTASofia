@@ -1,0 +1,9 @@
+{
+  "w1427692135": {"wall_color": "#e6dcc4", "roof": "flat"},
+  "w439600357": {"wall_color": "#ece6d6", "window": "white"},
+  "w166110312": {"wall_color": "#d8ad7e", "shops": true, "window": "brown"},
+  "w166110290": {"wall_color": "#c3ccd2", "window": "white"},
+  "w166109904": {"wall_color": "#ddb9a4", "window": "brown"},
+  "w439600360": {"style": "kiosk"},
+  "w439600362": {"style": "pavilion", "wall_color": "#d6c8ad"}
+}

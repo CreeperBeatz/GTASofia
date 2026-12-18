@@ -1,0 +1,17 @@
+{
+  "w405380398": {
+    "arch": "retail",
+    "style": "block",
+    "shops": true,
+    "wall_color": "#c9c0aa",
+    "wall_color2": "#b8ae99",
+    "roof_color": "#8b8577"
+  },
+  "w166110191": {
+    "arch": "retail",
+    "style": "plain",
+    "shops": true,
+    "wall_color": "#c6bcac",
+    "roof_color": "#87816f"
+  }
+}

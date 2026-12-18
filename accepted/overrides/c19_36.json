@@ -1,0 +1,13 @@
+{
+  "w206387891": {"style": "hall", "roof": "flat", "wall_color": "#a8a49a"},
+  "w166920134": {"style": "hall", "roof": "flat", "wall_color": "#b3aea2"},
+  "w166924669": {"style": "hall", "roof": "gable", "roof_color": "#6f7a76"},
+  "w438211118": {"style": "shed", "roof": "gable"},
+  "m2203025708": {"style": "shed"},
+  "w166924692": {"style": "super"},
+  "w438211047": {"style": "pavilion"},
+  "w438211075": {"style": "kiosk"},
+  "w438211107": {"style": "eat"},
+  "w438211045": {"wall_color": "#ddd6c4", "window": "white"},
+  "w438211053": {"style": "ribbon"}
+}

@@ -1,0 +1,8 @@
+{
+  "w167325242": { "wall_color": "#c0b9a8", "insulated": 0.2, "balcony": "mixed" },
+  "w208567389": { "wall_color": "#b9b3a6", "insulated": 0.2 },
+  "w1454496703": { "arch": "office", "style": "ribbon", "shops": true, "wall_color": "#c9c4b8", "accent": "#77808a" },
+  "w208567397": { "wall_color": "#c8bda6", "shops": true },
+  "w243673205": { "wall_color": "#d3c8b2", "shops": true },
+  "w208567388": { "wall_color": "#ddd8cc", "accent": "#8a8f94" }
+}

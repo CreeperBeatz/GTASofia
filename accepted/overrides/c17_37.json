@@ -1,0 +1,7 @@
+{
+  "w70218699": {"arch": "brick", "wall_color": "#d8c9a6", "roof": "flat", "balcony": "open", "window": "white"},
+  "w70218696": {"wall_color": "#ded1b2", "roof": "hipped", "roof_color": "#96503c", "window": "white", "balcony": "none"},
+  "w70218374": {"wall_color": "#c9ba97", "style": "painted", "insulated": 0.25},
+  "w70219100": {"style": "bare", "insulated": 0.15, "balcony": "mixed", "wall_color": "#c8c1b0", "accent": "#7d8890", "window": "white"},
+  "w538550911": {"wall_color": "#c7b9a3", "wall_color2": "#9a8f7d"}
+}

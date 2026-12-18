@@ -1,0 +1,4 @@
+{
+  "m2721018510": {"arch": "modern", "wall_color": "#d8d2c4", "wall_color2": "#b3aa9c", "accent": "#a8703c", "balcony": "mixed", "window": "brown", "insulated": 0.1, "roof": "flat"},
+  "m2721018543": {"arch": "office", "style": "stone", "wall_color": "#cfc9ba", "roof_color": "#8f9494"}
+}

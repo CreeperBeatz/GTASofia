@@ -1,0 +1,19 @@
+{
+  "w476034873": {
+    "arch": "retail",
+    "style": "super",
+    "wall_color": "#d8d5cb",
+    "accent": "#41618c"
+  },
+  "w709213104": {
+    "arch": "office",
+    "style": "stone",
+    "wall_color": "#c9bfa2"
+  },
+  "m2657916959": {
+    "arch": "modern",
+    "wall_color": "#d5cfc0",
+    "accent": "#7a8894",
+    "balcony": "mixed"
+  }
+}

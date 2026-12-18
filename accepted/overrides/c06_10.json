@@ -1,0 +1,9 @@
+{
+  "w117089497": {"arch": "panel", "wall_color": "#b5b0a4", "wall_color2": "#a6a196", "accent": "#918c82", "balcony": "mixed", "insulated": 0.25, "window": "white", "style": "painted"},
+  "w117089528": {"arch": "panel", "wall_color": "#a9a79f", "wall_color2": "#9b988f", "balcony": "glazed", "insulated": 0.2, "window": "white", "style": "bare"},
+  "w117089533": {"arch": "panel", "wall_color": "#c5beb3", "wall_color2": "#b4ada1", "balcony": "glazed", "insulated": 0.4, "window": "white", "style": "painted"},
+  "w392866460": {"arch": "brick", "wall_color": "#d9cfb8", "accent": "#e9e2d0", "roof": "flat", "roof_color": "#9a938a", "window": "white"},
+  "w651688789": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2", "roof": "flat", "roof_color": "#6f7a76", "doors": true},
+  "w117089491": {"arch": "modern", "wall_color": "#c8c2b4", "wall_color2": "#b0a898", "accent": "#7c766c", "balcony": "glazed", "window": "white"},
+  "m23": {"arch": "brick", "wall_color": "#c8bca6", "accent": "#e2dac6", "window": "white", "style": "painted"}
+}

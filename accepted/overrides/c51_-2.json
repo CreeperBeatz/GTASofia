@@ -1,0 +1,36 @@
+{
+  "w315356805": {
+    "arch": "office",
+    "style": "curtain",
+    "shops": true,
+    "sign": "ЕНИКОМ М",
+    "wall_color": "#aab3b7",
+    "roof_color": "#87898a"
+  },
+  "w1506032740": {
+    "arch": "retail",
+    "style": "block",
+    "shops": true,
+    "wall_color": "#c8c0b0",
+    "roof_color": "#8a8474"
+  },
+  "w167327001": {
+    "arch": "public",
+    "wall_color": "#d2c8b2",
+    "accent": "#9a8f74",
+    "roof_color": "#8f887a"
+  },
+  "w345561915": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#b2aea2",
+    "roof_color": "#7f7a6e"
+  },
+  "w405384022": {
+    "arch": "utility",
+    "style": "shed",
+    "roof": "mono",
+    "wall_color": "#b8b4a8",
+    "roof_color": "#77807c"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "w166218530": {"shops": true, "insulated": 0.4, "balcony": "mixed"},
+  "w166218543": {"insulated": 0.25},
+  "w258957993": {"wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w445820912": {"arch": "utility", "style": "substation"},
+  "w1352373502": {"shops": true, "wall_color": "#e4d5b6", "base": "clinker"},
+  "w1584158708": {"arch": "office", "style": "ribbon", "shops": true}
+}

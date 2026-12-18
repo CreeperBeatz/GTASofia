@@ -1,0 +1,6 @@
+{
+  "w1135959768": {"wall_color": "#cfc6b2", "window": "brown", "balcony": "mixed", "insulated": 0.25},
+  "w406678446": {"arch": "utility", "style": "shed", "wall_color": "#96805f", "roof_color": "#6f7a76"},
+  "w231914934": {"arch": "utility", "style": "shed", "wall_color": "#8d7a5c", "roof_color": "#5f6a6e"},
+  "w1344783911": {"arch": "utility", "style": "shed", "wall_color": "#9a8663", "roof_color": "#6f7a76"}
+}

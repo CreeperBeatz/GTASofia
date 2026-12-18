@@ -1,0 +1,34 @@
+{
+  "w166219059": {
+    "wall_color": "#d6c39a",
+    "accent": "#e8e2d2",
+    "roof_color": "#9a4f3a",
+    "window": "white",
+    "balcony": "mixed",
+    "insulated": 0.25,
+    "style": "ochre 1959 co-op block"
+  },
+  "w166219129": {
+    "wall_color": "#d9b3a4",
+    "accent": "#e8e2d2",
+    "roof_color": "#93503c",
+    "window": "brown",
+    "balcony": "open",
+    "insulated": 0.1,
+    "style": "pink co-op block"
+  },
+  "w166204161": {
+    "wall_color": "#b5ae9e",
+    "window": "dark",
+    "balcony": "none",
+    "insulated": 0.0,
+    "style": "worn grey abandoned block"
+  },
+  "w166205892": {
+    "style": "renovated",
+    "wall_color": "#d8cdb2",
+    "window": "white",
+    "balcony": "mixed",
+    "insulated": 0.3
+  }
+}

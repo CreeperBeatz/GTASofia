@@ -1,0 +1,1022 @@
+{
+"asphalt": {
+"color": "#ffffff",
+"rough": 0.93,
+"metal": 0,
+"tex": "asphalt.webp",
+"size": [
+3.0,
+3.0
+],
+"normal": "asphalt_n.webp",
+"normalScale": 0.8
+},
+"asphalt_old": {
+"color": "#ffffff",
+"rough": 0.95,
+"metal": 0,
+"tex": "asphalt_old.webp",
+"size": [
+6.0,
+6.0
+],
+"normal": "asphalt_old_n.webp",
+"normalScale": 0.8
+},
+"ballast": {
+"color": "#ffffff",
+"rough": 0.97,
+"metal": 0,
+"tex": "ballast.webp",
+"size": [
+1.2,
+1.2
+],
+"normal": "ballast_n.webp",
+"normalScale": 0.8
+},
+"bark": {
+"color": "#ffffff",
+"rough": 0.97,
+"metal": 0,
+"tex": "bark.webp",
+"size": [
+1.2,
+1.2
+],
+"normal": "bark_n.webp",
+"normalScale": 0.8
+},
+"brick": {
+"color": "#ffffff",
+"rough": 0.93,
+"metal": 0,
+"tex": "brick.webp",
+"size": [
+1.3,
+0.65
+],
+"normal": "brick_n.webp",
+"normalScale": 0.8
+},
+"car_glass": {
+"color": "#ffffff",
+"rough": 0.05,
+"metal": 0.6,
+"env": 3
+},
+"car_paint": {
+"color": "#ffffff",
+"rough": 0.28,
+"metal": 0.3,
+"env": 2
+},
+"clinker": {
+"color": "#ffffff",
+"rough": 0.85,
+"metal": 0,
+"tex": "clinker.webp",
+"size": [
+2.0,
+1.0
+],
+"normal": "clinker_n.webp",
+"normalScale": 0.8
+},
+"cobble": {
+"color": "#ffffff",
+"rough": 0.8,
+"metal": 0,
+"tex": "cobble.webp",
+"size": [
+1.5,
+1.5
+],
+"normal": "cobble_n.webp",
+"normalScale": 0.8
+},
+"concrete": {
+"color": "#ffffff",
+"rough": 0.9,
+"metal": 0,
+"tex": "concrete.webp",
+"size": [
+2.2,
+1.1
+],
+"normal": "concrete_n.webp",
+"normalScale": 0.8
+},
+"concrete_panel": {
+"color": "#ffffff",
+"rough": 0.95,
+"metal": 0,
+"tex": "concrete_panel.webp",
+"size": [
+1.1,
+1.1
+],
+"normal": "concrete_panel_n.webp",
+"normalScale": 0.8
+},
+"door": {
+"color": "#ffffff",
+"rough": 0.6
+},
+"fabric": {
+"color": "#ffffff",
+"rough": 0.95,
+"double": true
+},
+"flat": {
+"color": "#ffffff",
+"rough": 0.9
+},
+"glass": {
+"color": "#ffffff",
+"rough": 0.08,
+"metal": 0.55,
+"lit": true,
+"env": 3
+},
+"glass_curtain": {
+"color": "#ffffff",
+"rough": 0.06,
+"metal": 0.75,
+"lit": true,
+"env": 3
+},
+"glass_shop": {
+"color": "#ffffff",
+"rough": 0.07,
+"metal": 0.45,
+"glow": 0.5,
+"env": 3
+},
+"grass": {
+"color": "#ffffff",
+"rough": 0.98,
+"metal": 0,
+"tex": "grass.webp",
+"size": [
+1.6,
+1.6
+],
+"normal": "grass_n.webp",
+"normalScale": 0.8
+},
+"grass_dry": {
+"color": "#ffffff",
+"rough": 0.98,
+"metal": 0,
+"tex": "grass_dry.webp",
+"size": [
+2.1,
+2.1
+],
+"normal": "grass_dry_n.webp",
+"normalScale": 0.8
+},
+"gravel": {
+"color": "#ffffff",
+"rough": 0.97,
+"metal": 0,
+"tex": "gravel.webp",
+"size": [
+1.5,
+1.5
+],
+"normal": "gravel_n.webp",
+"normalScale": 0.8
+},
+"hedge": {
+"color": "#ffffff",
+"rough": 0.9,
+"tex": "leaf_b.webp",
+"size": [
+1,
+1
+],
+"alphaTest": 0.2,
+"double": true
+},
+"kerb": {
+"color": "#d0cdc6",
+"rough": 0.9,
+"metal": 0,
+"tex": "concrete.webp",
+"size": [
+2.2,
+1.1
+],
+"normal": "concrete_n.webp",
+"normalScale": 0.8
+},
+"lamp": {
+"color": "#fff3d6",
+"rough": 0.4,
+"glow": 3
+},
+"leaf": {
+"color": "#ffffff",
+"rough": 0.85,
+"tex": "leaf_b.webp",
+"size": [
+1,
+1
+],
+"alphaTest": 0.4,
+"double": true
+},
+"leaf_conifer": {
+"color": "#ffffff",
+"rough": 0.9,
+"tex": "leaf_conifer_b.webp",
+"size": [
+1,
+1
+],
+"alphaTest": 0.45,
+"double": true
+},
+"leaves_ground": {
+"color": "#ffffff",
+"rough": 0.97,
+"metal": 0,
+"tex": "leaves_ground.webp",
+"size": [
+1.7,
+1.7
+],
+"normal": "leaves_ground_n.webp",
+"normalScale": 0.8
+},
+"light_green": {
+"color": "#38e070",
+"rough": 0.4,
+"glow": 2
+},
+"light_red": {
+"color": "#ff3b2a",
+"rough": 0.4,
+"glow": 2
+},
+"marking": {
+"color": "#ffffff",
+"rough": 0.8,
+"offset": 2
+},
+"metal": {
+"color": "#ffffff",
+"rough": 0.45,
+"metal": 0.35
+},
+"metal_dark": {
+"color": "#ffffff",
+"rough": 0.5,
+"metal": 0.4
+},
+"paving": {
+"color": "#ffffff",
+"rough": 0.9,
+"metal": 0,
+"tex": "paving.webp",
+"size": [
+1.4,
+1.4
+],
+"normal": "paving_n.webp",
+"normalScale": 0.8
+},
+"paving_slab": {
+"color": "#ffffff",
+"rough": 0.88,
+"metal": 0,
+"tex": "paving_slab.webp",
+"size": [
+2.0,
+2.0
+],
+"normal": "paving_slab_n.webp",
+"normalScale": 0.8
+},
+"plaster": {
+"color": "#ffffff",
+"rough": 0.93,
+"metal": 0,
+"tex": "plaster.webp",
+"size": [
+2.4,
+2.4
+],
+"normal": "plaster_n.webp",
+"normalScale": 0.8
+},
+"plaster_rough": {
+"color": "#ffffff",
+"rough": 0.96,
+"metal": 0,
+"tex": "plaster_rough.webp",
+"size": [
+1.6,
+1.6
+],
+"normal": "plaster_rough_n.webp",
+"normalScale": 0.8
+},
+"plastic": {
+"color": "#ffffff",
+"rough": 0.55
+},
+"pvc": {
+"color": "#ffffff",
+"rough": 0.5
+},
+"rail": {
+"color": "#ffffff",
+"rough": 0.35,
+"metal": 0.8
+},
+"roof_bitumen": {
+"color": "#ffffff",
+"rough": 0.96,
+"metal": 0,
+"tex": "roof_bitumen.webp",
+"size": [
+2.5,
+2.5
+],
+"normal": "roof_bitumen_n.webp",
+"normalScale": 0.8
+},
+"roof_metal": {
+"color": "#ffffff",
+"rough": 0.5,
+"metal": 0.4,
+"tex": "roof_metal.webp",
+"size": [
+1.6,
+1.6
+],
+"normal": "roof_metal_n.webp",
+"normalScale": 0.8
+},
+"roof_tile": {
+"color": "#ffffff",
+"rough": 0.85,
+"metal": 0,
+"tex": "roof_tile.webp",
+"size": [
+2.9,
+2.9
+],
+"normal": "roof_tile_n.webp",
+"normalScale": 0.8
+},
+"rubber": {
+"color": "#ffffff",
+"rough": 0.95
+},
+"sand": {
+"color": "#ffffff",
+"rough": 0.98,
+"metal": 0,
+"tex": "sand.webp",
+"size": [
+2.0,
+2.0
+],
+"normal": "sand_n.webp",
+"normalScale": 0.8
+},
+"sign": {
+"color": "#ffffff",
+"rough": 0.6,
+"glow": 0.9,
+"tex": "signs.webp"
+},
+"soil": {
+"color": "#ffffff",
+"rough": 0.98,
+"metal": 0,
+"tex": "soil.webp",
+"size": [
+2.5,
+2.5
+],
+"normal": "soil_n.webp",
+"normalScale": 0.8
+},
+"sport": {
+"color": "#ffffff",
+"rough": 0.9
+},
+"stone": {
+"color": "#ffffff",
+"rough": 0.9,
+"metal": 0,
+"tex": "stone.webp",
+"size": [
+1.8,
+1.8
+],
+"normal": "stone_n.webp",
+"normalScale": 0.8
+},
+"tiles": {
+"color": "#ffffff",
+"rough": 0.45,
+"metal": 0,
+"tex": "tiles.webp",
+"size": [
+1.0,
+1.0
+],
+"normal": "tiles_n.webp",
+"normalScale": 0.8
+},
+"water": {
+"color": "#ffffff",
+"rough": 0.06,
+"metal": 0.3,
+"env": 2
+},
+"wood": {
+"color": "#ffffff",
+"rough": 0.85,
+"metal": 0,
+"tex": "wood.webp",
+"size": [
+1.4,
+1.4
+],
+"normal": "wood_n.webp",
+"normalScale": 0.8
+},
+"kit_leaf": {
+"color": "#ffffff",
+"rough": 0.8,
+"size": [
+16,
+16
+],
+"alphaTest": 0.35,
+"double": true,
+"sway": 0.5,
+"kit": {
+"type": "leaf"
+},
+"tex": "kit_leaf.webp"
+},
+"kit_leaf2": {
+"color": "#ffffff",
+"rough": 0.8,
+"size": [
+16,
+16
+],
+"alphaTest": 0.35,
+"double": true,
+"sway": 0.5,
+"kit": {
+"type": "leaf"
+},
+"tex": "kit_leaf2.webp"
+},
+"kit_leaf3": {
+"color": "#ffffff",
+"rough": 0.8,
+"size": [
+16,
+16
+],
+"alphaTest": 0.35,
+"double": true,
+"sway": 0.5,
+"kit": {
+"type": "leaf"
+},
+"tex": "kit_leaf3.webp"
+},
+"kit_car_a": {
+"color": "#ffffff",
+"tex": "kit_car_a.webp",
+"size": [
+16,
+16
+],
+"rough": 0.35,
+"metal": 0.1,
+"kit": {
+"type": "car"
+},
+"palette": [
+[
+"#dcdcd8",
+20
+],
+[
+"#b3b6b9",
+17
+],
+[
+"#8a8e92",
+11
+],
+[
+"#5c6064",
+10
+],
+[
+"#1d1f22",
+15
+],
+[
+"#26324a",
+8
+],
+[
+"#34567f",
+5
+],
+[
+"#7c1f1b",
+6
+],
+[
+"#4d1719",
+2
+],
+[
+"#b9ad92",
+2
+],
+[
+"#23382f",
+2
+],
+[
+"#5a4636",
+1
+],
+[
+"#a9c0cc",
+1
+]
+]
+},
+"kit_car_b": {
+"color": "#ffffff",
+"tex": "kit_car_b.webp",
+"size": [
+16,
+16
+],
+"rough": 0.35,
+"metal": 0.1,
+"kit": {
+"type": "car"
+},
+"palette": [
+[
+"#dcdcd8",
+20
+],
+[
+"#b3b6b9",
+17
+],
+[
+"#8a8e92",
+11
+],
+[
+"#5c6064",
+10
+],
+[
+"#1d1f22",
+15
+],
+[
+"#26324a",
+8
+],
+[
+"#34567f",
+5
+],
+[
+"#7c1f1b",
+6
+],
+[
+"#4d1719",
+2
+],
+[
+"#b9ad92",
+2
+],
+[
+"#23382f",
+2
+],
+[
+"#5a4636",
+1
+],
+[
+"#a9c0cc",
+1
+]
+]
+},
+"kit_car_d": {
+"color": "#ffffff",
+"tex": "kit_car_d.webp",
+"size": [
+16,
+16
+],
+"rough": 0.35,
+"metal": 0.1,
+"kit": {
+"type": "car"
+},
+"palette": [
+[
+"#dcdcd8",
+20
+],
+[
+"#b3b6b9",
+17
+],
+[
+"#8a8e92",
+11
+],
+[
+"#5c6064",
+10
+],
+[
+"#1d1f22",
+15
+],
+[
+"#26324a",
+8
+],
+[
+"#34567f",
+5
+],
+[
+"#7c1f1b",
+6
+],
+[
+"#4d1719",
+2
+],
+[
+"#b9ad92",
+2
+],
+[
+"#23382f",
+2
+],
+[
+"#5a4636",
+1
+],
+[
+"#a9c0cc",
+1
+]
+]
+},
+"kit_prop": {
+"color": "#ffffff",
+"tex": "kit_prop.webp",
+"size": [
+16,
+16
+],
+"rough": 0.72
+},
+"kit_car_c": {
+"color": "#ffffff",
+"tex": "kit_car_c.webp",
+"size": [
+16,
+16
+],
+"rough": 0.35,
+"metal": 0.1,
+"kit": {
+"type": "car"
+},
+"palette": [
+[
+"#dcdcd8",
+20
+],
+[
+"#b3b6b9",
+17
+],
+[
+"#8a8e92",
+11
+],
+[
+"#5c6064",
+10
+],
+[
+"#1d1f22",
+15
+],
+[
+"#26324a",
+8
+],
+[
+"#34567f",
+5
+],
+[
+"#7c1f1b",
+6
+],
+[
+"#4d1719",
+2
+],
+[
+"#b9ad92",
+2
+],
+[
+"#23382f",
+2
+],
+[
+"#5a4636",
+1
+],
+[
+"#a9c0cc",
+1
+]
+]
+},
+"kit_car_e": {
+"color": "#ffffff",
+"tex": "kit_car_e.webp",
+"size": [
+16,
+16
+],
+"rough": 0.35,
+"metal": 0.1,
+"kit": {
+"type": "car"
+},
+"palette": [
+[
+"#dcdcd8",
+20
+],
+[
+"#b3b6b9",
+17
+],
+[
+"#8a8e92",
+11
+],
+[
+"#5c6064",
+10
+],
+[
+"#1d1f22",
+15
+],
+[
+"#26324a",
+8
+],
+[
+"#34567f",
+5
+],
+[
+"#7c1f1b",
+6
+],
+[
+"#4d1719",
+2
+],
+[
+"#b9ad92",
+2
+],
+[
+"#23382f",
+2
+],
+[
+"#5a4636",
+1
+],
+[
+"#a9c0cc",
+1
+]
+]
+},
+"kit_car_f": {
+"color": "#ffffff",
+"tex": "kit_car_f.webp",
+"size": [
+16,
+16
+],
+"rough": 0.35,
+"metal": 0.1,
+"kit": {
+"type": "car"
+},
+"palette": [
+[
+"#dcdcd8",
+20
+],
+[
+"#b3b6b9",
+17
+],
+[
+"#8a8e92",
+11
+],
+[
+"#5c6064",
+10
+],
+[
+"#1d1f22",
+15
+],
+[
+"#26324a",
+8
+],
+[
+"#34567f",
+5
+],
+[
+"#7c1f1b",
+6
+],
+[
+"#4d1719",
+2
+],
+[
+"#b9ad92",
+2
+],
+[
+"#23382f",
+2
+],
+[
+"#5a4636",
+1
+],
+[
+"#a9c0cc",
+1
+]
+]
+},
+"kit_car_g": {
+"color": "#ffffff",
+"tex": "kit_car_g.webp",
+"size": [
+16,
+16
+],
+"rough": 0.35,
+"metal": 0.1,
+"kit": {
+"type": "car"
+},
+"palette": [
+[
+"#e2e2de",
+60
+],
+[
+"#b3b6b9",
+12
+],
+[
+"#5c6064",
+8
+],
+[
+"#26324a",
+6
+],
+[
+"#1d1f22",
+6
+],
+[
+"#7c1f1b",
+4
+],
+[
+"#34567f",
+4
+]
+]
+},
+"kit_car_bus": {
+"color": "#ffffff",
+"tex": "kit_car_bus.webp",
+"size": [
+16,
+16
+],
+"rough": 0.35,
+"metal": 0.1,
+"kit": {
+"type": "car"
+},
+"palette": [
+[
+"#e9e7df",
+1
+],
+[
+"#e3b53a",
+1
+],
+[
+"#e9e7df",
+1
+],
+[
+"#d9a92f",
+1
+]
+]
+},
+"kit_car_tram": {
+"color": "#ffffff",
+"tex": "kit_car_tram.webp",
+"size": [
+16,
+16
+],
+"rough": 0.35,
+"metal": 0.1,
+"kit": {
+"type": "car"
+},
+"palette": [
+[
+"#e0ab2b",
+1
+],
+[
+"#e6b63c",
+1
+],
+[
+"#d9a020",
+1
+]
+]
+},
+"kit_hedge": {
+"color": "#ffffff",
+"tex": "kit_hedge.webp",
+"size": [
+1.5,
+1.5
+],
+"rough": 0.9
+}
+}

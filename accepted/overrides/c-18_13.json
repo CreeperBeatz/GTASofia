@@ -1,0 +1,15 @@
+{
+ "m1461421114": {
+  "arch": "house",
+  "wall_color": "#d8c6b2",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "m1463721104": {
+  "arch": "utility",
+  "style": "hall",
+  "roof": "gable",
+  "wall_color": "#9d9a92",
+  "roof_color": "#5f6a6e"
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "w341964811": {"arch": "public", "wall_color": "#c9c3b2", "roof_color": "#8b9094", "window": "brown"},
+  "w341964812": {"arch": "public", "wall_color": "#c6c6ba", "roof_color": "#84898c", "window": "white"},
+  "w341981054": {"arch": "public", "wall_color": "#c2c7c1", "roof_color": "#7f868a", "window": "dark"},
+  "m2384520855": {"arch": "brick", "wall_color": "#a89a86", "accent": "#d9d2c0", "balcony": "none", "window": "brown", "roof": "flat", "roof_color": "#8a8781"}
+}

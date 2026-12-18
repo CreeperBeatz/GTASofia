@@ -1,0 +1,73 @@
+{
+  "_comment": "c15_24 Centre/Vazrazhdane: villa quarter of 1900-1975 houses with gardens, garages and sheds, four 5-6 floor blocks (1980-2008) on Vrania/Pere Toshev/Aldomirovska, small shops. Muted lime-wash and ochre for the old houses, greyer for later ones.",
+
+  "w396617938": {"arch": "panel", "style": "painted", "wall_color": "#cfc6b2", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w493387437": {"arch": "brick", "wall_color": "#dcc9a0", "balcony": "open", "window": "white"},
+  "w493387676": {"arch": "modern", "wall_color": "#d8d3c6", "wall_color2": "#c4b89e", "balcony": "mixed", "window": "white"},
+  "w493387793": {"arch": "retail", "wall_color": "#c9bda6", "shops": true, "window": "white"},
+
+  "w396617651": {"arch": "retail", "style": "eat", "shops": true},
+  "w396617672": {"arch": "retail", "shops": true},
+  "w493508746": {"arch": "retail", "shops": true},
+  "w1245308427": {"arch": "retail", "style": "super", "shops": true},
+  "w396617652": {"arch": "utility", "style": "hall", "wall_color": "#b0aca0"},
+
+  "w396617641": {"arch": "brick", "wall_color": "#d9c9a8", "balcony": "open", "window": "white"},
+
+  "w396617616": {"wall_color": "#ece4d2", "roof": "gabled", "window": "white"},
+  "w396617698": {"wall_color": "#e2c98a", "roof": "hipped", "window": "brown"},
+  "w396617666": {"wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w396617695": {"wall_color": "#c4c0b2", "roof": "hipped", "window": "white"},
+  "w396617702": {"wall_color": "#d9c9a8", "roof": "gabled", "window": "brown"},
+  "w396617943": {"wall_color": "#c4c0b2", "roof": "flat", "window": "dark"},
+
+  "w396617626": {"wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w396617617": {"wall_color": "#d3b49c", "roof": "gabled", "window": "brown"},
+  "w396617642": {"wall_color": "#d9c9a8", "roof": "hipped", "window": "white"},
+  "w396617613": {"wall_color": "#cbb08e", "roof": "gabled", "window": "white"},
+  "w396617621": {"wall_color": "#e6dcc4", "roof": "hipped", "window": "white"},
+  "w396617649": {"wall_color": "#ece4d2", "roof": "gabled", "window": "brown"},
+
+  "w396617614": {"wall_color": "#e2c98a", "roof": "gabled", "window": "white"},
+  "w396617677": {"wall_color": "#e6dcc4", "roof": "gabled", "window": "brown"},
+  "w396617673": {"wall_color": "#d9c0b0", "roof": "hipped", "window": "white"},
+  "w396617657": {"wall_color": "#d9c9a8", "roof": "gabled", "window": "white"},
+  "w396617620": {"wall_color": "#c4c0b2", "roof": "hipped", "window": "brown"},
+  "w396617704": {"wall_color": "#cbb08e", "roof": "gabled", "window": "white"},
+
+  "w396615864": {"wall_color": "#ece4d2", "roof": "gabled", "window": "white"},
+  "w396617937": {"wall_color": "#d9c9a8", "roof": "hipped", "window": "white"},
+  "w396617936": {"wall_color": "#e2c98a", "roof": "gabled", "window": "brown"},
+  "w396615869": {"wall_color": "#c4c0b2", "roof": "gabled", "window": "brown"},
+  "w493389618": {"wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w493389580": {"wall_color": "#d3b49c", "roof": "hipped", "window": "white"},
+  "w493389536": {"wall_color": "#ddd8ca", "roof": "flat", "window": "white"},
+  "w396615861": {"wall_color": "#cbb08e", "roof": "gabled", "window": "white"},
+  "w396615879": {"wall_color": "#b8ab97", "roof": "hipped", "window": "brown"},
+
+  "w396615873": {"wall_color": "#c9c5ba", "roof": "gabled", "window": "white"},
+  "w396615880": {"wall_color": "#e2c98a", "roof": "gabled", "window": "white"},
+  "w493395384": {"wall_color": "#e6dcc4", "roof": "hipped", "window": "white"},
+  "w396615871": {"wall_color": "#c4c0b2", "roof": "gabled", "window": "brown"},
+
+  "w605881823": {"wall_color": "#d9c9a8", "roof": "gabled", "window": "white"},
+  "w396617697": {"wall_color": "#ece4d2", "roof": "gabled", "window": "brown"},
+
+  "w396617645": {"wall_color": "#dcc98f", "roof": "gabled", "window": "white"},
+  "w396617658": {"wall_color": "#d9c0b0", "roof": "gabled", "window": "white"},
+  "w396617663": {"wall_color": "#e6dcc4", "roof": "hipped", "window": "brown"},
+  "w396617691": {"wall_color": "#e2c98a", "roof": "gabled", "window": "white"},
+  "w396617693": {"wall_color": "#d3b49c", "roof": "gabled", "window": "white"},
+  "w396617689": {"wall_color": "#c9c5ba", "roof": "hipped", "window": "white"},
+  "w1245308428": {"wall_color": "#c4c0b2", "roof": "gabled", "window": "brown"},
+  "w396617629": {"wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w396617640": {"wall_color": "#d9c9a8", "roof": "hipped", "window": "white"},
+  "w396617694": {"wall_color": "#cbb08e", "roof": "gabled", "window": "brown"},
+  "w396617696": {"wall_color": "#ece4d2", "roof": "gabled", "window": "white"},
+  "w396617711": {"wall_color": "#c4c0b2", "roof": "hipped", "window": "white"},
+  "w396617646": {"wall_color": "#b8ab97", "roof": "gabled", "window": "brown"},
+  "w396617681": {"wall_color": "#d9c9a8", "roof": "gabled", "window": "white"},
+  "w396617632": {"wall_color": "#e0d5b8", "roof": "gabled", "window": "white"},
+  "w396617628": {"wall_color": "#d3b49c", "roof": "hipped", "window": "white"},
+  "w493508748": {"wall_color": "#c9c5ba", "roof": "gabled", "window": "white"}
+}

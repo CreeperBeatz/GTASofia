@@ -1,0 +1,18 @@
+{
+  "w362848184": {"arch": "public", "wall_color": "#d9d0bc", "accent": "#c9bfa6", "roof": "flat", "roof_color": "#9a9c96", "levels": 1},
+  "w599470400": {"arch": "public", "wall_color": "#e0d8c2", "accent": "#cbb894", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w599470405": {"arch": "utility", "style": "carport", "wall_color": "#b8b2a4", "roof_color": "#7d7466"},
+  "w599047799": {"arch": "utility", "style": "guard", "wall_color": "#c9c2b2", "roof_color": "#6f7a76"},
+  "w726767847": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#c8bfae", "accent": "#5b6770"},
+  "w734361740": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#cbc9bc"},
+  "w599047794": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#d3d6cd", "accent": "#3c6e46"},
+  "w599047795": {"arch": "retail", "style": "kiosk", "wall_color": "#c3c9c2"},
+  "w726767846": {"arch": "retail", "style": "kiosk", "wall_color": "#bfc6cb"},
+  "w599470397": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#d6c8ad"},
+  "m2381823655": {"arch": "office", "style": "ribbon", "wall_color": "#d3ccb8", "accent": "#8a9296", "sign": "Метро туризъм"},
+  "w599470379": {"arch": "brick", "wall_color": "#9b6b52", "roof": "flat", "window": "brown"},
+  "w599470378": {"arch": "brick", "wall_color": "#b98a5e", "roof": "flat", "window": "white", "balcony": "none"},
+  "w599470380": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b0aca0", "roof_color": "#6f7a76"},
+  "w599470382": {"arch": "utility", "style": "substation"},
+  "m2391123653": {"arch": "utility", "style": "shed", "roof": "gable", "wall_color": "#aca89e"}
+}

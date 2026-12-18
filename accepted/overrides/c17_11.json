@@ -1,0 +1,7 @@
+{
+  "w157690133": {"arch": "public", "wall_color": "#d4d4ca", "window": "dark", "style": "diagnostics wing, PET and MRI, pale plaster"},
+  "w299262750": {"arch": "public", "wall_color": "#cacec8", "window": "dark", "style": "4-storey inpatient ward, grey-green"},
+  "w254946355": {"arch": "utility", "style": "hall", "wall_color": "#b7b5ac", "roof_color": "#98a1a8"},
+  "m2169020722": {"arch": "house", "wall_color": "#ded3b4", "roof": "gabled", "roof_color": "#9a4f3a", "window": "brown", "style": "old doctor's villa in the hospital garden"},
+  "w254913088": {"arch": "utility", "style": "shed", "wall_color": "#b3aea2", "roof_color": "#8d999f"}
+}

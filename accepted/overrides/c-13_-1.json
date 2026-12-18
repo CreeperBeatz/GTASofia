@@ -1,0 +1,4 @@
+{
+  "m1563918344": {"arch": "house", "wall_color": "#d8cdb2", "wall_color2": "#c8bda0", "roof": "hipped", "roof_color": "#9a5040", "window": "brown"},
+  "w226213969": {"arch": "retail", "style": "block", "wall_color": "#c9a988", "shops": true}
+}

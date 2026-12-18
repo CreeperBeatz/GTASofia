@@ -1,0 +1,10 @@
+{
+  "w166110272": {"arch": "utility", "style": "garage", "wall_color": "#b1ada1", "roof_color": "#8b9090"},
+  "w166110726": {"wall_color": "#d3cdc0", "accent": "#9aa18d"},
+  "w166109791": {"wall_color": "#c6bca8", "balcony": "none", "window": "white", "roof": "flat"},
+  "w166110213": {"arch": "brick", "wall_color": "#c9c0ab", "balcony": "mixed", "roof": "flat", "window": "white"},
+  "w166110327": {"wall_color": "#c3b285"},
+  "w166110355": {"wall_color": "#b08067"},
+  "m2745718876": {"arch": "utility", "style": "shed"},
+  "w438468743": {"arch": "utility", "style": "shed"}
+}

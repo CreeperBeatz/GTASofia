@@ -1,0 +1,19 @@
+{
+  "w1318314120": {"arch": "brick", "wall_color": "#d9bd7c", "wall_color2": "#e6dcc4", "balcony": "mixed", "shops": true, "window": "brown", "insulated": 0.15, "roof": "flat"},
+  "w477669452": {"arch": "brick", "wall_color": "#d8ad7e", "balcony": "open", "shops": false, "window": "white", "insulated": 0.1, "roof": "flat"},
+  "w362863716": {"arch": "brick", "wall_color": "#e6dcc4", "balcony": "mixed", "shops": true, "window": "brown", "roof": "flat"},
+  "w362863711": {"arch": "brick", "wall_color": "#c99a80", "balcony": "open", "shops": true, "window": "white", "roof": "flat"},
+  "w766217167": {"arch": "tower", "wall_color": "#b7b2a6", "balcony": "glazed", "shops": true, "window": "dark", "insulated": 0.3, "roof": "flat"},
+  "w1184854555": {"arch": "modern", "wall_color": "#e4d5b6", "accent": "#b84a36", "base": "clinker", "shops": true, "balcony": "mixed", "window": "dark"},
+  "w1184854554": {"arch": "modern", "wall_color": "#f2efe7", "wall_color2": "#8c8f92", "shops": true, "balcony": "open", "window": "brown"},
+  "w766217169": {"arch": "modern", "wall_color": "#e9dcc6", "accent": "#7a6149", "shops": true, "balcony": "mixed", "window": "white"},
+  "w1184854558": {"arch": "modern", "wall_color": "#c9d4da", "wall_color2": "#565c61", "balcony": "glazed", "window": "dark"},
+  "w1075693051": {"arch": "modern", "wall_color": "#9db28c", "accent": "#f2efe7", "balcony": "open", "window": "white"},
+  "w1199408986": {"arch": "modern", "wall_color": "#d08a4c", "wall_color2": "#7a6149", "shops": true, "balcony": "mixed", "window": "brown"},
+  "w166110100": {"arch": "office", "style": "ribbon", "wall_color": "#cfc9bc", "accent": "#8c8f92"},
+  "w166110275": {"arch": "office", "style": "ribbon", "wall_color": "#c3ccd2"},
+  "w1549616396": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#e6dcc4", "accent": "#b84a36"},
+  "w439814915": {"arch": "retail", "style": "kiosk", "shops": true, "wall_color": "#e4d5b6"},
+  "w166110692": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof": "gable", "roof_color": "#6f7a76"},
+  "w1214464164": {"arch": "utility", "style": "garage", "wall_color": "#b0aca0", "doors": true}
+}

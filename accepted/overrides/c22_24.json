@@ -1,0 +1,57 @@
+{
+  "_note": "c22_24 Vazrazhdane East: old mahala between Central Bus station and the centre. Pre-1950 lime-wash houses and 2-4 floor mixed blocks with shops on Knyaz Boris I / Tsar Samuil / Kozloduy; 1950-70s plastered blocks; three 12-14 floor towers on the wide corners; one 2009 block; school at the NW corner; small hotels on Knyaz Boris I.",
+
+  "w166930423": {"arch": "tower", "wall_color": "#b3ada1", "balcony": "glazed", "insulated": 0.15, "window": "white"},
+  "w362478983": {"arch": "tower", "wall_color": "#c8c2b4", "wall_color2": "#9fb2bd", "balcony": "mixed", "insulated": 0.5, "window": "white"},
+  "w389790035": {"arch": "tower", "wall_color": "#aba79d", "balcony": "glazed", "insulated": 0.25, "window": "dark"},
+
+  "w1357564177": {"arch": "modern", "wall_color": "#e8e1cf", "wall_color2": "#c07a45", "accent": "#8a8f92", "base": "clinker", "balcony": "glazed", "window": "brown", "shops": true},
+
+  "w389790028": {"arch": "brick", "wall_color": "#d9bd7c", "wall_color2": "#ece5d2", "roof": "flat", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w309094835": {"arch": "brick", "wall_color": "#c9c2b0", "wall_color2": "#e0d8c2", "roof": "flat", "balcony": "mixed", "shops": true, "insulated": 0.4, "window": "white"},
+  "w389303203": {"arch": "brick", "wall_color": "#d8ad7e", "wall_color2": "#efe8d6", "roof": "hipped", "shops": true, "window": "white"},
+  "w389790030": {"arch": "brick", "wall_color": "#e6dcc4", "wall_color2": "#f0ead8", "roof": "hipped", "balcony": "open", "window": "white"},
+  "w389790041": {"arch": "brick", "wall_color": "#d9c9a8", "wall_color2": "#ece5d2", "roof": "flat", "shops": true, "window": "white"},
+  "w1421363295": {"arch": "brick", "wall_color": "#e0cfa0", "wall_color2": "#efe8d6", "roof": "flat", "window": "brown"},
+  "w166930412": {"arch": "brick", "wall_color": "#cfc9bc", "wall_color2": "#e8e2d2", "roof": "flat", "shops": true, "window": "white"},
+
+  "w504603260": {"arch": "panel", "wall_color": "#b7b2a6", "balcony": "glazed", "shops": true, "insulated": 0.3, "window": "white"},
+
+  "w166930413": {"arch": "public", "wall_color": "#d8cdb4", "wall_color2": "#b08d5e", "roof": "hipped", "roof_color": "#9a5a42"},
+
+  "w1309297080": {"arch": "office", "style": "hotel", "wall_color": "#d9c9a8", "accent": "#7c5a3a", "shops": true, "window": "white"},
+  "w1421556512": {"arch": "office", "style": "hotel", "wall_color": "#e6e0d0", "accent": "#8a8f92", "window": "white"},
+  "w389790032": {"arch": "office", "style": "hotel", "wall_color": "#e0d5b8", "accent": "#9c7a4e", "window": "white"},
+  "w389303416": {"arch": "office", "style": "hotel", "wall_color": "#d3c8b0", "accent": "#8a6a4a", "window": "brown"},
+
+  "w389792380": {"arch": "retail", "wall_color": "#d9d2c0", "accent": "#b08d5e", "shops": true},
+  "w1358094287": {"arch": "retail", "wall_color": "#e0cfa0", "accent": "#8c5a3c", "shops": true},
+  "w389303417": {"arch": "retail", "wall_color": "#cbc9bc", "shops": true},
+  "w389303411": {"arch": "retail", "wall_color": "#d6c8ad", "shops": true},
+  "w309093371": {"arch": "retail", "wall_color": "#c8bfae", "shops": true},
+  "w1309297078": {"arch": "retail", "wall_color": "#d9d2c0", "shops": true},
+  "w389303422": {"arch": "retail", "style": "kiosk", "wall_color": "#b4b7b5", "shops": true},
+
+  "w389303200": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "window": "brown"},
+  "w1357564174": {"arch": "house", "wall_color": "#ece4d2", "roof": "hipped", "window": "white"},
+  "w1357564175": {"arch": "house", "wall_color": "#e2c98a", "roof": "hipped", "window": "brown"},
+  "w309094834": {"arch": "house", "wall_color": "#f0ebdc", "roof": "hipped", "window": "white"},
+  "w389303406": {"arch": "house", "wall_color": "#d9c9a8", "roof": "hipped", "window": "brown"},
+  "w389303415": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped", "window": "white"},
+  "w389302677": {"arch": "house", "wall_color": "#d8ad7e", "roof": "hipped", "window": "brown"},
+  "w389303423": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "window": "white"},
+  "w309094832": {"arch": "house", "wall_color": "#f0ebdc", "roof": "hipped", "window": "white"},
+
+  "w389792373": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped", "window": "white"},
+  "w389303404": {"arch": "house", "wall_color": "#ece6d6", "roof": "hipped", "window": "brown"},
+  "w389303426": {"arch": "house", "wall_color": "#d9bd7c", "roof": "hipped", "window": "white"},
+  "w389303410": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "window": "brown"},
+  "w389792382": {"arch": "house", "wall_color": "#d8ad7e", "roof": "hipped", "window": "white"},
+
+  "w389303428": {"arch": "house", "wall_color": "#e2c98a", "roof": "hipped", "window": "brown"},
+  "w389303409": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "window": "white"},
+  "w389790023": {"arch": "house", "wall_color": "#d9c9a8", "roof": "hipped", "window": "brown"},
+
+  "w389790016": {"arch": "house", "wall_color": "#ece4d2", "roof": "hipped", "window": "white"},
+  "w389790038": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped", "window": "brown"}
+}

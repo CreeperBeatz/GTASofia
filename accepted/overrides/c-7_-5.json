@@ -1,0 +1,14 @@
+{
+  "w493127465": {"style": "hotel", "sign": "БУТИК", "wall_color": "#e9e0cd", "roof_color": "#8a4a38"},
+  "w170845157": {"wall_color": "#d9cfb8", "roof_color": "#8b8a86"},
+  "w170844962": {"arch": "brick", "wall_color": "#c9b193", "roof": "flat", "window": "white", "balcony": "open"},
+  "w170845255": {"arch": "brick", "wall_color": "#d8c6a4", "roof": "flat", "window": "white"},
+  "w170845252": {"wall_color": "#e7dcc4", "accent": "#b0764a", "window": "brown", "balcony": "mixed", "insulated": 0.15},
+  "w170845159": {"wall_color": "#e2d5ba", "window": "brown", "balcony": "mixed"},
+  "w170845176": {"wall_color": "#d6c7ae", "window": "white"},
+  "w170845109": {"wall_color": "#e0d2b4"},
+  "w170845193": {"wall_color": "#e6d9be"},
+  "w170845148": {"wall_color": "#ded1b2"},
+  "w170845257": {"wall_color": "#e4d8bc"},
+  "w170845180": {"wall_color": "#dccfb2"}
+}

@@ -1,0 +1,12 @@
+{
+  "w166930669": {"wall_color": "#c2bcae", "balcony": "glazed", "window": "brown", "insulated": 0.2},
+  "w166930864": {"wall_color": "#b7b2a6", "balcony": "mixed", "window": "white", "insulated": 0.1},
+  "w166930866": {"wall_color": "#b5b5b0", "balcony": "glazed", "window": "dark", "insulated": 0.0},
+  "w166930893": {"wall_color": "#a9a79f", "balcony": "mixed", "window": "white", "insulated": 0.45},
+  "w253222331": {"arch": "brick", "wall_color": "#cfa98f", "window": "brown"},
+  "w253224951": {"wall_color": "#e6dcc4", "window": "white"},
+  "w253224946": {"wall_color": "#e0cfa0", "window": "brown"},
+  "w253222328": {"wall_color": "#d8ad7e", "window": "white"},
+  "w253222339": {"wall_color": "#ece6d6", "window": "white"},
+  "m2698722658": {"arch": "utility", "style": "shed"}
+}

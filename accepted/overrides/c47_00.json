@@ -1,0 +1,6 @@
+{
+  "w1235287462": {"arch": "modern", "wall_color": "#cfc9bc", "wall_color2": "#bdb6a6", "window": "white", "balcony": "glazed", "insulated": 0.45},
+  "w166112054": {"wall_color": "#d9bd7c", "wall_color2": "#cbb277", "accent": "#b09a68", "window": "white", "balcony": "mixed", "insulated": 0.3},
+  "w224214838": {"wall_color": "#b7b2a6", "wall_color2": "#a29d92", "window": "dark", "balcony": "mixed", "insulated": 0.1},
+  "w405016481": {"style": "hall", "roof": "gable", "wall_color": "#b8b6ab", "roof_color": "#7d8683"}
+}

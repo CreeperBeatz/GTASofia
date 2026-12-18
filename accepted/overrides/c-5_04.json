@@ -1,0 +1,15 @@
+{
+  "w167323603": {"arch": "brick", "wall_color": "#c9bfae"},
+  "w167324772": {"arch": "office", "style": "ribbon", "wall_color": "#c8c4b8", "shops": true, "window": "dark"},
+  "w167324669": {"arch": "office", "style": "hotel", "sign": "ЕЛЕНА", "wall_color": "#ddd3bf"},
+  "w437510370": {"arch": "office", "wall_color": "#d6cfc0", "window": "dark"},
+  "w437510367": {"arch": "office", "style": "ribbon", "wall_color": "#d9d2c0"},
+  "w167324065": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#d5cbb2"},
+  "w1498419722": {"arch": "retail", "style": "mall", "shops": true, "wall_color": "#cfd3cd"},
+  "w312686054": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled"},
+  "w312686057": {"arch": "house", "wall_color": "#e0cfa0"},
+  "w312686056": {"arch": "house", "wall_color": "#efe7d4"},
+  "w176770292": {"arch": "house", "wall_color": "#e0d5bd", "window": "dark"},
+  "w312686058": {"arch": "house", "wall_color": "#d8cdb4"},
+  "m1726219271": {"arch": "house", "wall_color": "#e2d8c0"}
+}

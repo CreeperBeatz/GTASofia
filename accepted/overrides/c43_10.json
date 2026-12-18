@@ -1,0 +1,22 @@
+{
+  "_comment": "c43_10: south end of Stara Slartitska village + Temenuga/Tsiklama new flats + bl.47B tower. 1966 Temenuga 4 is an 8-floor panel (was drawn as brick with red roof). Kiosks along the street are shops, not utility.",
+  "w412849650": {"arch": "panel", "wall_color": "#b0a696", "balcony": "mixed", "window": "brown", "insulated": 0.1},
+  "w412849643": {"wall_color": "#d3c7a8", "wall_color2": "#e9e5da", "window": "brown", "balcony": "mixed"},
+  "w1184596458": {"wall_color": "#c9cdd0", "accent": "#a4543e", "window": "dark", "balcony": "glazed"},
+  "w412849651": {"wall_color": "#cfc0a0", "balcony": "mixed", "window": "white"},
+  "w640332857": {"style": "mansard", "wall_color": "#ddd3bf", "wall_color2": "#b5825a"},
+  "w1184428390": {"wall_color": "#c6bdac", "insulated": 0.5, "window": "white"},
+  "w1184428389": {"wall_color": "#c8bda6", "balcony": "mixed", "window": "brown"},
+  "w412848375": {"wall_color": "#d8cdb6", "balcony": "glazed", "window": "white"},
+  "w166205615": {"wall_color": "#b5ad9e", "balcony": "mixed", "window": "dark", "insulated": 0.2},
+  "w287669526": {"wall_color": "#96897a", "balcony": "mixed", "window": "white"},
+  "w412848350": {"wall_color": "#e0d3b4", "roof_color": "#9a4f3a"},
+  "w1184595939": {"wall_color": "#d9ccae"},
+  "w412848353": {"wall_color": "#c9b795"},
+  "w251621438": {"wall_color": "#d5c8ad"},
+  "w251623388": {"arch": "retail"},
+  "w251623393": {"arch": "retail"},
+  "w251623386": {"arch": "retail"},
+  "w251623384": {"arch": "retail"},
+  "w251623381": {"arch": "retail"}
+}

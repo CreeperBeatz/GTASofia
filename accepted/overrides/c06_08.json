@@ -1,0 +1,114 @@
+{
+ "w116950275": {
+  "arch": "brick",
+  "wall_color": "#c19667",
+  "accent": "#e8e2d2",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "white",
+  "balcony": "open",
+  "shops": true
+ },
+ "w116950276": {
+  "arch": "brick",
+  "wall_color": "#c69c6c",
+  "accent": "#e8e2d2",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "white",
+  "balcony": "open",
+  "shops": true
+ },
+ "w116950277": {
+  "arch": "brick",
+  "wall_color": "#b7a184",
+  "accent": "#e3ddca",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "white",
+  "balcony": "open"
+ },
+ "w116950282": {
+  "arch": "brick",
+  "wall_color": "#bb9166",
+  "accent": "#e8e2d2",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "white",
+  "balcony": "open"
+ },
+ "w116950283": {
+  "arch": "public",
+  "wall_color": "#d8cdb4",
+  "accent": "#cbb894",
+  "roof": "flat",
+  "window": "white"
+ },
+ "w116950284": {
+  "arch": "public",
+  "wall_color": "#cfc3a6",
+  "accent": "#c9c4b4",
+  "roof": "flat",
+  "window": "white"
+ },
+ "w931816063": {
+  "arch": "panel",
+  "wall_color": "#b6ae9e",
+  "insulated": 0.3,
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w931816070": {
+  "arch": "panel",
+  "wall_color": "#c2bba8",
+  "insulated": 0.6,
+  "balcony": "mixed",
+  "window": "brown",
+  "style": "painted"
+ },
+ "w931816072": {
+  "arch": "modern",
+  "wall_color": "#d3cbb8",
+  "accent": "#8f6f52",
+  "shops": true,
+  "window": "white",
+  "balcony": "glazed"
+ },
+ "w931816073": {
+  "arch": "tower",
+  "wall_color": "#c9c2b2",
+  "balcony": "glazed",
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w931816074": {
+  "arch": "modern",
+  "wall_color": "#b9c4c9",
+  "accent": "#5d6f63",
+  "window": "dark",
+  "balcony": "mixed"
+ },
+ "w1110177792": {
+  "arch": "panel",
+  "wall_color": "#a8a294",
+  "insulated": 0.0,
+  "balcony": "mixed",
+  "window": "white",
+  "style": "bare"
+ },
+ "w312991416": {
+  "arch": "retail",
+  "style": "block",
+  "wall_color": "#ccd2cc",
+  "shops": true,
+  "accent": "#5b6770"
+ },
+ "w931816071": {
+  "arch": "brick",
+  "wall_color": "#b98d6a",
+  "accent": "#e3ddca",
+  "roof": "flat",
+  "window": "white",
+  "balcony": "open"
+ }
+}

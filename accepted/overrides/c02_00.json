@@ -1,0 +1,22 @@
+{
+  "w449769792": {"wall_color": "#cfc0a2", "wall_color2": "#c0a884", "window": "brown", "balcony": "open", "roof": "flat"},
+  "w1123184767": {"wall_color": "#d29a80", "wall_color2": "#c08868", "window": "brown", "balcony": "mixed", "roof": "flat"},
+  "w1123184764": {"wall_color": "#d9c9a4", "wall_color2": "#c4b088", "window": "brown", "balcony": "glazed", "roof": "flat"},
+  "w449769768": {"wall_color": "#c9b896", "wall_color2": "#b8a276", "window": "brown", "balcony": "open", "roof": "flat"},
+  "w313430911": {"wall_color": "#d8cbb2", "wall_color2": "#c2b494", "window": "brown", "balcony": "mixed", "roof": "flat"},
+  "w1123184765": {"wall_color": "#d9cbb0", "wall_color2": "#c6b490", "window": "brown", "balcony": "glazed", "roof": "flat"},
+  "w1123184766": {"wall_color": "#d3cec2", "wall_color2": "#b8b0a0", "window": "brown", "balcony": "open", "roof": "flat", "base": "stone"},
+  "w313430978": {"wall_color": "#c9b896", "wall_color2": "#b4a278", "window": "brown", "balcony": "glazed", "roof": "flat"},
+  "w313252090": {"wall_color": "#d4d6d2", "wall_color2": "#70787d", "window": "dark", "balcony": "glazed", "roof": "flat", "base": "stone", "shops": true},
+  "w313253554": {"style": "substation", "wall_color": "#c4beb0", "window": "none", "roof": "flat"},
+  "w535352714": {"style": "garage", "wall_color": "#b8b4a8", "window": "brown", "roof": "flat"},
+  "m1876518578": {"style": "garage", "wall_color": "#c0bcae", "window": "brown", "roof": "flat"},
+  "w535028773": {"style": "shed", "wall_color": "#c8be9e", "window": "brown", "roof": "flat"},
+  "w313020536": {"wall_color": "#e8dfc8", "roof": "gabled", "window": "brown"},
+  "w313430917": {"wall_color": "#dfd6bd", "roof": "hipped", "window": "brown"},
+  "w313430919": {"wall_color": "#cfc7b2", "roof": "flat", "window": "brown"},
+  "w313430908": {"wall_color": "#d9b87c", "roof": "gabled", "window": "white"},
+  "w313252107": {"wall_color": "#c8cbb4", "roof": "gabled", "window": "white"},
+  "w313004201": {"wall_color": "#e2d9c0", "roof": "hipped", "window": "brown"},
+  "w313430977": {"wall_color": "#d3b49c", "roof": "gabled", "window": "brown"}
+}

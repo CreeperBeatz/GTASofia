@@ -1,0 +1,10 @@
+{
+ "w166203832": {
+  "arch": "utility",
+  "style": "hall",
+  "roof": "sawtooth",
+  "wall_color": "#c0b9ab",
+  "roof_color": "#667075",
+  "doors": true
+ }
+}

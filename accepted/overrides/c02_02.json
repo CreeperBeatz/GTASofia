@@ -1,0 +1,22 @@
+{
+  "w166218402": {"arch": "panel", "wall_color": "#b3ad9f", "style": "bare", "insulated": 0.12, "balcony": "mixed", "window": "brown"},
+  "w166218490": {"arch": "panel", "wall_color": "#c0b9ab", "style": "painted", "insulated": 0.4, "balcony": "mixed", "window": "white"},
+  "w166218533": {"arch": "tower", "wall_color": "#a2968a", "style": "bare", "insulated": 0.15, "balcony": "mixed", "window": "brown"},
+  "w166218582": {"arch": "tower", "wall_color": "#c9c1b0", "style": "renovated", "insulated": 0.55, "balcony": "glazed", "window": "white", "accent": "#8fa8b5"},
+  "w166218607": {"arch": "tower", "wall_color": "#96897b", "style": "bare", "insulated": 0.08, "balcony": "mixed", "window": "dark"},
+  "w1123184770": {"arch": "panel", "wall_color": "#c7c0b2", "insulated": 0.3, "balcony": "glazed", "window": "white"},
+  "w166217677": {"arch": "retail", "wall_color": "#c9c2b2", "shops": true},
+  "w296634139": {"arch": "modern", "wall_color": "#e4d5b6", "accent": "#b84a36", "shops": true, "balcony": "none", "window": "brown"},
+  "w296634136": {"arch": "house", "roof": "hipped", "roof_color": "#9a4f3a", "wall_color": "#e6dcc4", "window": "brown"},
+  "w296634142": {"arch": "house", "roof": "gabled", "roof_color": "#8c4636", "wall_color": "#d9bd7c"},
+  "w296634148": {"arch": "house", "roof": "hipped", "roof_color": "#a65a41", "wall_color": "#e0cfa0"},
+  "w313222510": {"arch": "house", "roof": "hipped", "roof_color": "#9a4f3a", "wall_color": "#ece4d2"},
+  "w296634146": {"arch": "house", "roof": "gabled", "roof_color": "#a65a41", "wall_color": "#e2c98a"},
+  "w296634150": {"arch": "house", "roof": "hipped", "roof_color": "#8c4636", "wall_color": "#e6dcc4"},
+  "w296634152": {"arch": "house", "roof": "gabled", "roof_color": "#9a4f3a", "wall_color": "#d8ad7e"},
+  "w296634153": {"arch": "house", "roof": "hipped", "roof_color": "#a65a41", "wall_color": "#d9c9a8"},
+  "w296634134": {"arch": "house", "roof": "gabled", "roof_color": "#8c4636", "wall_color": "#e0cfa0"},
+  "w296634137": {"arch": "house", "roof": "gabled", "roof_color": "#9a4f3a", "wall_color": "#cfc9bc"},
+  "w1215473150": {"arch": "house", "roof": "hipped", "roof_color": "#9a4f3a", "wall_color": "#d9c9a8"},
+  "w166214974": {"arch": "house", "roof": "flat", "wall_color": "#cfc9bc", "window": "brown"}
+}

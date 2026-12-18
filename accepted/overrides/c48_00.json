@@ -1,0 +1,27 @@
+{
+  "w166110302": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "sawtooth",
+    "wall_color": "#b6b2a6",
+    "roof_color": "#8b8a86",
+    "doors": true
+  },
+  "w224204316": {
+    "style": "box",
+    "wall_color": "#e6dfcd",
+    "accent": "#9c5348",
+    "window": "dark"
+  },
+  "w224204339": {
+    "style": "sage",
+    "wall_color": "#d9d2c3",
+    "accent": "#93a08e",
+    "window": "white"
+  },
+  "w908987206": {
+    "style": "ribbon",
+    "wall_color": "#cfc8b8",
+    "accent": "#84878a"
+  }
+}

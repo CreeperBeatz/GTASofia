@@ -1,0 +1,12 @@
+{
+"w166218501": {
+"wall_color": "#d8d4d3",
+"window": "white"
+},
+"w166214896": {
+"balcony": "none",
+"window": "mixed",
+"shops": true,
+"insulated": 1.0
+}
+}

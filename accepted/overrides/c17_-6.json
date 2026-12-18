@@ -1,0 +1,8 @@
+{
+  "w407572227": {"arch": "brick", "roof": "flat", "window": "white"},
+  "w944599119": {"arch": "modern", "window": "white"},
+  "w174644357": {"arch": "modern", "window": "white"},
+  "w362860897": {"arch": "modern", "window": "white"},
+  "w1286910385": {"arch": "retail", "shops": true},
+  "w416791030": {"shops": true}
+}

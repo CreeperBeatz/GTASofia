@@ -1,0 +1,11 @@
+{
+"w423702876": {
+"wall_color": "#c39d7d",
+"roof": "gabled",
+"roof_color": "#525252",
+"balcony": "open",
+"window": "white",
+"shops": false,
+"insulated": 1.0
+}
+}

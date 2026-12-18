@@ -1,0 +1,19 @@
+{
+  "_comment": "c35_21: zh.k. Suhata reka north-west edge: 2009 towers and long slabs (208/209/214/214A), Yana Mall + Billa on the boulevard, 1992 panel at Todorini kutchi 1A, small commercial pavilions on bul. Vladimir Vazov.",
+  "w166929131": {"wall_color": "#d6cfbe", "wall_color2": "#b5ac9a", "accent": "#7d7466", "balcony": "glazed", "window": "dark"},
+  "w166929137": {"wall_color": "#cfc7b6", "balcony": "glazed", "window": "dark"},
+  "w166929245": {"wall_color": "#c9c2b0", "balcony": "glazed", "window": "dark"},
+  "w166929244": {"wall_color": "#c2bba8", "wall_color2": "#a89f8d", "balcony": "mixed", "window": "dark"},
+  "w464062271": {"wall_color": "#c8c0b0", "shops": true},
+  "w166921765": {"wall_color": "#cfc9ba", "shops": true},
+  "w259270831": {"wall_color": "#c9b896", "balcony": "mixed", "shops": true, "insulated": 0.25},
+  "w303511861": {"wall_color": "#d2c9b4", "wall_color2": "#a8a094", "balcony": "glazed", "window": "dark"},
+  "w547864244": {"shops": true, "wall_color": "#cbb9a0", "wall_color2": "#9d9488"},
+  "w464072972": {"arch": "retail", "style": "plain", "shops": true, "wall_color": "#c9c2b2"},
+  "w1274185962": {"wall_color": "#c2a078", "shops": true},
+  "w416478023": {"style": "eat", "shops": true},
+  "w1036544921": {"style": "kiosk", "wall_color": "#cfc6b2"},
+  "w1036544922": {"style": "kiosk", "wall_color": "#c6bda8"},
+  "w1486730799": {"style": "plain", "shops": true, "wall_color": "#c9c0ae"},
+  "w1486730798": {"wall_color": "#cfc8b8"}
+}

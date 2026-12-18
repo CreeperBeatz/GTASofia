@@ -1,0 +1,5 @@
+{
+  "r16731924": {"arch": "public", "wall_color": "#d3c8ac", "wall_color2": "#c2b699", "window": "white", "roof_color": "#8a8d8f", "height": 20.0, "levels": 5},
+  "w169383000": {"arch": "public", "wall_color": "#c7c3b7", "wall_color2": "#b1ada1", "window": "brown", "roof_color": "#7e8286", "height": 20.0, "levels": 5},
+  "w807041614": {"arch": "public", "wall_color": "#d9d4c5", "accent": "#a89f8c", "roof_color": "#84888b"}
+}

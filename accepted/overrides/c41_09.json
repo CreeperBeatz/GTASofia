@@ -1,0 +1,11 @@
+{
+  "w111605510": {"wall_color": "#d0cdc2", "wall_color2": "#b5b1a4", "accent": "#c2622a", "shops": true, "window": "white"},
+  "w424872947": {"style": "curtain", "wall_color": "#a9b2b4", "sign": "Б.С.Р."},
+  "w166203620": {"wall_color": "#c8b795", "roof": "flat", "balcony": "mixed", "window": "white", "insulated": 0.1},
+  "w119668662": {"wall_color": "#b3ad9f", "balcony": "mixed", "window": "white", "insulated": 0.2},
+  "w935372971": {"wall_color": "#c2beb1", "window": "dark"},
+  "w358640157": {"arch": "retail", "style": "eat", "wall_color": "#c9c2b2", "accent": "#5a6e52"},
+  "w1086486730": {"arch": "retail", "style": "kiosk", "wall_color": "#c6c0b0", "accent": "#3f6e3a"},
+  "w604547366": {"style": "pavilion", "wall_color": "#c9c4b6", "accent": "#7a4a3a"},
+  "w286872259": {"style": "plain", "wall_color": "#c2bdae"}
+}

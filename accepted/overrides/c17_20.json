@@ -1,0 +1,30 @@
+{
+  "w1184814307": {"arch": "office", "style": "curtain", "wall_color": "#9fb0b8", "wall_color2": "#b9c4c9"},
+  "w1184814309": {"arch": "office", "style": "curtain", "wall_color": "#93a7b0"},
+  "w1184814308": {"arch": "office", "style": "stone", "wall_color": "#c4bda9"},
+  "w1184814310": {"arch": "office", "style": "ribbon", "wall_color": "#c9c2b0"},
+  "w468725900": {"arch": "office", "style": "curtain", "wall_color": "#8fa5ad"},
+  "w311465953": {"arch": "office", "style": "curtain", "wall_color": "#a3b2b6", "sign": "ФИЛТО"},
+  "w311471493": {"arch": "office", "style": "hotel", "wall_color": "#cfc6b2", "sign": "СИТИ АВЕНЮ"},
+  "w311471508": {"arch": "office", "style": "ribbon", "wall_color": "#c6bfae"},
+  "w1184814304": {"arch": "office", "style": "ribbon", "wall_color": "#cdc5b0", "shops": true},
+
+  "w1184814295": {"arch": "modern", "wall_color": "#d9cdb2", "wall_color2": "#c9bda2", "balcony": "mixed", "shops": true, "window": "brown"},
+  "w1184814306": {"arch": "modern", "wall_color": "#cfc3ab", "wall_color2": "#bfb298", "balcony": "mixed", "shops": true},
+  "w311470305": {"arch": "modern", "wall_color": "#d6cdb6", "balcony": "mixed", "window": "brown"},
+  "w311470301": {"arch": "modern", "wall_color": "#c8bda6", "wall_color2": "#b8ab92", "balcony": "glazed", "shops": true},
+  "w546604428": {"arch": "modern", "wall_color": "#d2c6ae", "balcony": "mixed", "shops": true},
+
+  "w1184814303": {"arch": "house", "wall_color": "#e4d9c0", "roof": "gabled", "roof_color": "#9c503a", "window": "brown"},
+  "w311202063": {"arch": "house", "wall_color": "#ded2b6", "roof": "gabled", "roof_color": "#a2543c", "window": "brown"},
+  "w605860364": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2"},
+
+  "w311201776": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#c9c0aa"},
+  "w311470295": {"arch": "retail", "style": "eat", "shops": true},
+  "w605860365": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#c4bda9"},
+
+  "w1185687971": {"arch": "tower", "style": "renovated", "wall_color": "#d8d2c4", "balcony": "glazed"},
+  "w1415918946": {"arch": "public", "wall_color": "#c8bca2", "roof_color": "#8b8f8d"},
+  "w167324865": {"arch": "public", "wall_color": "#cfc7b2"},
+  "w275701522": {"arch": "public", "wall_color": "#c6bca6"}
+}

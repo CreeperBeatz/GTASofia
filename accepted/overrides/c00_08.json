@@ -1,0 +1,9 @@
+{
+  "w174920959": {"style": "ribbon", "sign": "АКВАФОРС", "wall_color": "#d3ccb8"},
+  "w174908902": {"style": "ribbon", "wall_color": "#c9c4b8"},
+  "w381834776": {"wall_color": "#cbc9bc", "accent": "#3c6e46", "shops": true},
+  "w742331375": {"wall_color": "#aa6a52", "roof": "gabled"},
+  "w174908891": {"style": "hall", "roof_color": "#5f6a6e"},
+  "w437214209": {"style": "hall", "wall_color": "#9d9a92"},
+  "w175046003": {"wall_color": "#e0d5b8"}
+}

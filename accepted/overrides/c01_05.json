@@ -1,0 +1,14 @@
+{
+  "w117065730": {"arch": "office", "style": "stone", "sign": "Автопрестиж", "wall_color": "#cfd3d6", "shops": true},
+  "w437366945": {"shops": true, "base": "#8f959a", "wall_color2": "#d8d5cd"},
+  "w498885520": {"arch": "utility", "style": "garage", "wall_color": "#d7d9da", "roof_color": "#90969a"},
+  "w498885517": {"style": "eat", "wall_color": "#cbb98e", "accent": "#6d4630"},
+  "w742331382": {"style": "eat", "wall_color": "#c4ae83"},
+  "w174786029": {"wall_color": "#ddd2b0", "wall_color2": "#c9b98a", "roof_color": "#9a4f3a", "window": "white"},
+  "w174786027": {"balcony": "mixed", "wall_color2": "#cfc8bd"},
+  "w174786026": {"balcony": "open", "wall_color": "#d6cfc2"},
+  "w174786035": {"balcony": "glazed", "wall_color2": "#c9ccd0"},
+  "w174786032": {"wall_color": "#e0d6c0"},
+  "w437371760": {"wall_color": "#d3cbb8"},
+  "w498881724": {"accent": "#7a8c5a", "wall_color": "#d9d6c9"}
+}

@@ -1,0 +1,4 @@
+{
+  "w364253427": {"arch": "retail", "style": "mall", "shops": true, "wall_color": "#cfd3cd"},
+  "w364255051": {"arch": "office", "style": "hotel", "wall_color": "#ddd3bf", "canopy": true}
+}

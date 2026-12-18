@@ -1,0 +1,85 @@
+{
+ "w166218146": {
+  "wall_color": "#a1705b",
+  "insulated": 0.25,
+  "window": "white"
+ },
+ "w226514321": {
+  "wall_color": "#b08a72",
+  "window": "brown",
+  "insulated": 0.25
+ },
+ "w313017387": {
+  "style": "cream plaster",
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w226514327": {
+  "style": "grey plaster",
+  "window": "white"
+ },
+ "w226514313": {
+  "insulated": 0.25,
+  "window": "dark"
+ },
+ "w1090769761": {
+  "roof": "flat",
+  "wall_color": "#ddd3bf",
+  "window": "white",
+  "accent": "#9a6a55"
+ },
+ "w1393634987": {
+  "window": "dark",
+  "accent": "#84878a"
+ },
+ "w313017397": {
+  "wall_color2": "#c2a878",
+  "window": "white"
+ },
+ "w226514340": {
+  "accent": "#5c6165",
+  "window": "white"
+ },
+ "w313017394": {
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w313020541": {
+  "wall_color": "#d9d2c3",
+  "base": "stone"
+ },
+ "w312999617": {
+  "arch": "brick",
+  "style": "ochre plaster",
+  "window": "white",
+  "insulated": 0.2
+ },
+ "w183852745": {
+  "wall_color": "#cfc8b8",
+  "window": "white"
+ },
+ "w313017406": {
+  "wall_color": "#d9cbb0",
+  "window": "white"
+ },
+ "w313017404": {
+  "window": "white"
+ },
+ "w313017408": {
+  "wall_color": "#d8cdb6",
+  "window": "white"
+ },
+ "w312999634": {
+  "window": "white"
+ },
+ "w312999632": {
+  "window": "brown"
+ },
+ "w535779926": {
+  "window": "brown"
+ },
+ "w226521830": {
+  "window": "white",
+  "insulated": 0.2
+ }
+}

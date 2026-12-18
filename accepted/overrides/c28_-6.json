@@ -1,0 +1,21 @@
+{
+  "w640652462": {"arch": "modern", "wall_color": "#e6dfcd", "balcony": "glazed", "window": "dark"},
+  "w640652461": {"arch": "panel", "wall_color": "#c9c2b4", "insulated": 0.5, "balcony": "mixed", "window": "white", "shops": true},
+  "w231063215": {"arch": "brick", "wall_color": "#c9b4ac", "roof": "hipped", "roof_color": "#9a4f3a", "balcony": "mixed", "window": "white"},
+  "w1135243126": {"arch": "modern", "wall_color": "#ddd3bf", "balcony": "mixed", "window": "white"},
+  "w231067184": {"arch": "house", "wall_color": "#e0d5b8", "roof": "hipped", "roof_color": "#9a4f3a"},
+  "w640652463": {"arch": "modern", "wall_color": "#e2d8c8", "balcony": "glazed", "window": "dark"},
+  "w640652464": {"arch": "retail", "wall_color": "#cfc6b1", "accent": "#a85a44"},
+  "w886239422": {"arch": "modern", "wall_color": "#cfc3a6", "balcony": "open", "window": "white"},
+  "w231068073": {"arch": "modern", "wall_color": "#e6dfcd", "shops": true, "balcony": "glazed", "window": "brown"},
+  "w1472732203": {"arch": "brick", "wall_color": "#dcc98f", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w231068007": {"arch": "brick", "wall_color": "#c9b896", "roof": "flat", "shops": true, "balcony": "open", "window": "brown"},
+  "w360069665": {"arch": "office", "wall_color": "#d9d2c3", "shops": true},
+  "w330301610": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w360069667": {"arch": "house", "wall_color": "#ece4d2", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w330301604": {"arch": "brick", "wall_color": "#b9c4ae", "roof": "flat", "balcony": "open", "window": "white"},
+  "w330301612": {"arch": "house", "wall_color": "#d6cfc0", "roof": "hipped", "roof_color": "#8c4636"},
+  "w886226031": {"arch": "modern", "wall_color": "#e2d8c8", "shops": true, "balcony": "mixed", "window": "white"},
+  "w461483306": {"arch": "house", "wall_color": "#ece9e1", "roof": "hipped", "roof_color": "#a0523c"},
+  "w360069690": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#9a4f3a"}
+}

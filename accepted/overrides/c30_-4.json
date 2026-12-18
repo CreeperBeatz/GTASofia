@@ -1,0 +1,18 @@
+{
+  "w450133970": {"arch": "modern", "wall_color": "#e2d8c8", "accent": "#a85a44", "balcony": "mixed", "window": "white"},
+  "w166109755": {"arch": "modern", "wall_color": "#ece9e1", "accent": "#5c6165", "balcony": "glazed", "window": "brown"},
+  "w1134534444": {"arch": "modern", "shops": true, "wall_color": "#d9d2c3", "accent": "#93a08e", "balcony": "mixed", "window": "white"},
+  "w1135225603": {"arch": "brick", "wall_color": "#d3b87f", "wall_color2": "#e8e2d2", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w450022953": {"arch": "house", "wall_color": "#e4ded2", "roof": "hipped", "roof_color": "#9a4f3a", "window": "white"},
+  "w450022976": {"arch": "modern", "shops": true, "wall_color": "#c9d4da", "accent": "#8c8f92", "balcony": "glazed", "window": "dark"},
+  "w1134534442": {"arch": "brick", "wall_color": "#c08a72", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w641004301": {"arch": "modern", "wall_color": "#cfc3a6", "accent": "#b5825a", "balcony": "mixed", "window": "white"},
+  "w112460764": {"arch": "brick", "wall_color": "#dcc98f", "wall_color2": "#e8e2d2", "roof": "flat", "balcony": "open", "window": "white"},
+  "w794840303": {"arch": "panel", "wall_color": "#c2bcae", "balcony": "glazed", "window": "brown", "insulated": 0.25},
+  "w112460767": {"arch": "modern", "wall_color": "#e6dfcd", "accent": "#9c5348", "balcony": "mixed", "window": "white"},
+  "w1261815041": {"arch": "brick", "wall_color": "#d7b6ad", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1134534440": {"arch": "brick", "wall_color": "#e0cfa0", "wall_color2": "#e8e2d2", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w166110008": {"arch": "modern", "wall_color": "#e9dcc6", "accent": "#84878a", "balcony": "glazed", "window": "brown"},
+  "w886254427": {"arch": "brick", "shops": true, "wall_color": "#cd9f7c", "wall_color2": "#e8e2d2", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1134878422": {"arch": "modern", "shops": true, "wall_color": "#e4d5b6", "accent": "#a85a44", "balcony": "none", "window": "dark"}
+}

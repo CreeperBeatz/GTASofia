@@ -1,0 +1,46 @@
+{
+  "w287412602": {"arch": "brick", "levels": 6, "height": 18.0, "wall_color": "#d9cbb0", "window": "white", "balcony": "mixed", "shops": true, "roof": "flat", "style": "cadastre says 17 flats, not an office: a plastered co-op block like its neighbours"},
+  "w287411141": {"arch": "brick", "shops": true, "wall_color": "#e0d5b8", "window": "white", "style": "Deni supermarket corner, 1930s plaster block"},
+  "w298684710": {"arch": "brick", "wall_color": "#cfc6b1", "window": "brown", "balcony": "open", "style": "same stock as Macedonia 15 next door"},
+  "w298681943": {"arch": "brick", "window": "white", "balcony": "glazed", "shops": true, "style": "Botev 37, brick block like the rest of the row"},
+
+  "w298779852": {"wall_color": "#c9c4b8", "accent": "#7f868c", "window": "dark", "style": "2001 block, dusty grey render, not fire-engine red"},
+  "w298684708": {"style": "box", "wall_color": "#d3cdbc", "accent": "#8a8f94", "shops": true, "window": "dark"},
+  "w298684718": {"wall_color": "#c6c3ba", "window": "dark", "style": "small office, muted"},
+
+  "w298779864": {"window": "white", "balcony": "open"},
+  "w298779865": {"wall_color": "#dcc98f", "window": "brown"},
+  "w298779863": {"balcony": "glazed", "window": "white"},
+  "w298779850": {"wall_color": "#d7b6ad", "window": "white", "insulated": 0.4},
+  "w298779859": {"window": "brown"},
+  "w298779838": {"wall_color": "#b9c4ae", "balcony": "open", "window": "white"},
+  "w298681939": {"window": "white", "insulated": 0.5},
+  "w298681954": {"wall_color": "#c2c3bd", "window": "dark", "balcony": "mixed"},
+
+  "w287410189": {"window": "white", "balcony": "open"},
+  "w287410195": {"wall_color": "#d9cbb0", "window": "white"},
+  "w287412600": {"window": "brown", "insulated": 0.3},
+  "w287412601": {"balcony": "none", "window": "white"},
+  "w287413602": {"wall_color": "#e0d5b8", "window": "white"},
+  "w287413612": {"window": "brown", "balcony": "open"},
+  "w689492704": {"wall_color": "#cfc6b1", "window": "white"},
+  "w287410197": {"window": "white", "insulated": 0.35},
+  "w287412603": {"shops": true, "wall_color": "#d3b87f", "window": "brown"},
+
+  "w298904452": {"window": "white"},
+  "w298904463": {"wall_color": "#d7b6ad", "window": "brown"},
+  "w298902880": {"balcony": "open", "window": "white"},
+  "w166213200": {"shops": true, "window": "white", "wall_color": "#dcc98f"},
+  "w298779862": {"window": "brown"},
+  "w685730328": {"wall_color": "#b9c4ae", "insulated": 0.6, "window": "white"},
+
+  "w298904462": {"window": "white", "balcony": "open"},
+  "w298684722": {"window": "white", "insulated": 0.3},
+  "w298684704": {"shops": true, "wall_color": "#d9cbb0", "window": "brown"},
+  "w298684711": {"window": "white", "insulated": 0.35},
+  "w298684706": {"wall_color": "#c2c3bd", "window": "dark", "roof": "flat"},
+
+  "w298684717": {"window": "white", "balcony": "mixed"},
+  "w287412604": {"shops": true, "window": "white"},
+  "w298684707": {"window": "brown", "insulated": 0.3}
+}

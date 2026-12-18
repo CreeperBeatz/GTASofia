@@ -1,0 +1,8 @@
+{
+  "w225064115": {"arch": "retail", "style": "super", "shops": true, "wall_color": "#d8d5cb", "accent": "#a63d32"},
+  "w166203897": {"arch": "utility", "style": "hall", "wall_color": "#b0aca0"},
+  "w166203639": {"arch": "brick", "shops": true},
+  "m2769419761": {"arch": "utility", "style": "guard"},
+  "m2768719793": {"arch": "utility", "style": "guard"},
+  "w595420394": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa"}
+}

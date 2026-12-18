@@ -1,0 +1,11 @@
+{
+  "w166205221": {"wall_color": "#c4bda9", "window": "brown", "balcony": "mixed"},
+  "r2992169": {"style": "hotel", "wall_color": "#ddd3bf", "shops": true},
+  "w119668668": {"style": "ribbon", "wall_color": "#cfc8b8"},
+  "w119668683": {"style": "stone", "wall_color": "#c9bfa2"},
+  "w119668672": {"style": "ribbon", "wall_color": "#c2c0b6"},
+  "w363229952": {"style": "block", "shops": true},
+  "w207900910": {"arch": "brick", "roof": "hipped", "wall_color": "#d3b49c", "window": "brown"},
+  "w166204889": {"window": "brown"},
+  "w166205953": {"window": "brown"}
+}

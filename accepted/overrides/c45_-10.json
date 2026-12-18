@@ -1,0 +1,9 @@
+{
+  "w166111368": {"style": "bare", "wall_color": "#a39889", "balcony": "mixed", "window": "dark"},
+  "w530564846": {"wall_color": "#c9b489", "balcony": "mixed", "window": "white"},
+  "w217922374": {"wall_color": "#a9a69c", "accent": "#8a3a2e"},
+  "w436467285": {"shops": true},
+  "w463342215": {"wall_color": "#cfc0a2"},
+  "m2721016449": {"style": "garage"},
+  "m2729416584": {"wall_color": "#d5cebc", "balcony": "glazed"}
+}

@@ -1,0 +1,35 @@
+{
+  "_comment": "c23_23 - pl. Lvov most / Vladaya river crossing, Centre Sofia. Old 1910-40s plaster and brick blocks on the square and boulevards, shops on the ground floor where the data names them; small pre-war houses with tile roofs on Veslets; one 1980s tower at Veslets 65.",
+
+  "w305324539": {"arch": "brick", "wall_color": "#d9cbb0", "accent": "#ece4d2", "roof": "flat", "balcony": "none", "window": "brown", "shops": true},
+  "w305324542": {"arch": "office", "style": "hotel", "wall_color": "#e0d5b8", "accent": "#efe9d8", "shops": true, "window": "white"},
+  "w310235896": {"arch": "brick", "wall_color": "#cfc6b1", "accent": "#e8e2d2", "roof": "flat", "balcony": "none", "window": "white", "shops": true},
+  "w1424842387": {"arch": "brick", "wall_color": "#d8cdb4", "accent": "#eae2ce", "roof": "flat", "balcony": "none", "window": "dark", "shops": true},
+  "w305324558": {"arch": "retail", "style": "market", "shops": true, "wall_color": "#cfd4d6", "roof_color": "#8b8a86"},
+  "w305324567": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#d8d5cb"},
+  "w1307965073": {"arch": "retail", "style": "kiosk", "shops": true},
+  "w1557672117": {"arch": "retail", "style": "kiosk", "shops": true, "wall_color": "#c7ccd1"},
+  "w305324569": {"arch": "utility", "style": "substation", "wall_color": "#b4b0a6", "roof_color": "#7b7a76"},
+
+  "w1557672118": {"arch": "house", "wall_color": "#e0d6bb", "roof": "gabled", "roof_color": "#96503c", "window": "white"},
+  "m2285323097": {"arch": "utility", "style": "kiosk", "wall_color": "#c2c3bd"},
+  "w310236006": {"arch": "brick", "wall_color": "#c9c2b0", "accent": "#e0d8c6", "roof": "flat", "balcony": "none", "window": "dark"},
+  "w310236007": {"arch": "brick", "wall_color": "#d9cbb0", "accent": "#ece4d2", "roof": "flat", "balcony": "none", "window": "white", "shops": true},
+
+  "w1357534526": {"arch": "brick", "wall_color": "#d3b87f", "accent": "#f0ead8", "roof": "flat", "balcony": "mixed", "window": "white", "shops": true},
+  "w385179421": {"arch": "house", "wall_color": "#e2d8ba", "roof": "hipped", "roof_color": "#9a4f3a", "window": "white"},
+  "w385179389": {"arch": "house", "wall_color": "#ddd3b4", "roof": "gabled", "roof_color": "#8f4a38", "window": "white"},
+  "w1357534527": {"arch": "house", "wall_color": "#d8ceac", "roof": "hipped", "roof_color": "#96503c", "window": "brown"},
+  "w385179416": {"arch": "brick", "wall_color": "#e0d5b8", "accent": "#efe9d8", "roof": "flat", "balcony": "none", "window": "white"},
+  "w431573726": {"arch": "house", "wall_color": "#d9d5cb", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"},
+  "w385179397": {"arch": "house", "wall_color": "#cfd4d6", "roof": "hipped", "roof_color": "#8f4a38", "window": "white"},
+  "w431573725": {"arch": "house", "wall_color": "#e0d6bb", "roof": "gabled", "roof_color": "#96503c", "window": "white"},
+  "w1357534534": {"arch": "tower", "style": "renovated", "wall_color": "#c9c4b8", "balcony": "mixed", "shops": true, "window": "dark"},
+
+  "w310235895": {"arch": "brick", "wall_color": "#e0d5b8", "accent": "#efe9d8", "roof": "flat", "balcony": "none", "window": "white", "shops": true},
+  "w309093379": {"arch": "brick", "wall_color": "#cfc6b1", "accent": "#e3ddca", "roof": "flat", "balcony": "mixed", "window": "white", "insulated": 0.25},
+  "w310236126": {"arch": "brick", "wall_color": "#dcc98f", "accent": "#f0ead8", "roof": "flat", "balcony": "mixed", "window": "white", "shops": true},
+  "w311535711": {"arch": "brick", "wall_color": "#c9b896", "accent": "#ded2b8", "roof": "flat", "balcony": "mixed", "window": "brown", "shops": true},
+  "w311536127": {"arch": "brick", "wall_color": "#cfc9bc", "accent": "#e2dcc9", "roof": "gabled", "roof_color": "#9a4f3a", "balcony": "mixed", "window": "brown", "shops": true},
+  "w309093373": {"arch": "brick", "wall_color": "#c8bca6", "accent": "#ded5c0", "roof": "flat", "balcony": "mixed", "window": "white", "shops": true}
+}

@@ -1,0 +1,7 @@
+{
+  "w45194360": {"wall_color": "#c5bda9", "wall_color2": "#b3aa96", "insulated": 0.35, "balcony": "mixed"},
+  "w166205559": {"wall_color": "#aca79a", "wall_color2": "#9b968a", "insulated": 0.1, "balcony": "open", "window": "brown"},
+  "w313757734": {"wall_color": "#d2c6ad", "insulated": 0.6, "balcony": "glazed"},
+  "r19390596": {"wall_color": "#e0d3ae", "roof": "flat", "roof_color": "#8d999f"},
+  "w432770467": {"style": "eat", "wall_color": "#d6c8ad"}
+}

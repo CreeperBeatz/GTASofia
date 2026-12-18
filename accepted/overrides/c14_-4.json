@@ -1,0 +1,44 @@
+{
+  "w166217309": {
+    "insulated": 0.2,
+    "window": "brown"
+  },
+  "w174734718": {
+    "shops": true,
+    "insulated": 0.15
+  },
+  "w174734711": {
+    "insulated": 0.2
+  },
+  "w174728423": {
+    "insulated": 0.1
+  },
+  "w174728524": {
+    "insulated": 0.15
+  },
+  "w174728424": {
+    "insulated": 0.1
+  },
+  "w166217485": {
+    "insulated": 0.1
+  },
+  "w174734750": {
+    "insulated": 0.15
+  },
+  "w174728481": {
+    "wall_color": "#d9c9a8",
+    "window": "white"
+  },
+  "w903892390": {
+    "wall_color": "#e8d9b8"
+  },
+  "w174728418": {
+    "wall_color": "#e6dcc4"
+  },
+  "w1201797508": {
+    "wall_color": "#e4ded2"
+  },
+  "m2110617797": {
+    "wall_color": "#ece4d2"
+  }
+}

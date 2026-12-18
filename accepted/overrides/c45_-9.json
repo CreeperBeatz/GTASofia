@@ -1,0 +1,6 @@
+{
+  "w222454496": {"arch": "office", "style": "hotel", "sign": "", "wall_color": "#d8cfba", "window": "white"},
+  "w1419081661": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#d9d2c0"},
+  "w585201197": {"arch": "house", "roof": "gabled", "wall_color": "#cfc0a2", "window": "white"},
+  "w1111525741": {"arch": "utility", "style": "carport"}
+}

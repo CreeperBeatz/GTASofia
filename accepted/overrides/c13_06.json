@@ -1,0 +1,9 @@
+{
+  "w166213647": {"arch": "public", "wall_color": "#e0d2ac", "wall_color2": "#cbb894", "accent": "#9a7c52", "roof_color": "#7c4a38"},
+  "w363387475": {"wall_color": "#e3dccb"},
+  "w1168575985": {"wall_color": "#d3ccbe"},
+  "w363387138": {"wall_color": "#dcd4c2"},
+  "w166219043": {"insulated": 0.4},
+  "w507407347": {"wall_color": "#d8cdb4"},
+  "w166219307": {"wall_color": "#a4573e", "window": "white"}
+}

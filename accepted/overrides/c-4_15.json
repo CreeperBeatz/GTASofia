@@ -1,0 +1,20 @@
+{
+  "w174967918": {"roof": "gable", "wall_color": "#c6bfae", "roof_color": "#7d7466", "doors": true},
+  "w174967954": {"wall_color": "#d6ccb8", "roof_color": "#6f7a76", "shops": true},
+  "w1481072777": {"wall_color": "#c9c2b0", "roof_color": "#71787a", "shops": true},
+  "w423235955": {"style": "shed", "wall_color": "#8d8578", "roof_color": "#6f7a76"},
+  "w1447182728": {"wall_color": "#d9c9a8", "roof": "gabled", "roof_color": "#9a5a40", "window": "white"},
+  "w174967991": {"wall_color": "#cbb08e", "wall_color2": "#d8cbb2", "roof": "gabled", "roof_color": "#8f5a44", "window": "brown"},
+  "w174967882": {"wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#8f5a44"},
+  "w174967965": {"wall_color": "#ece4d2", "roof": "gabled", "roof_color": "#96503c", "window": "brown"},
+  "w174967900": {"wall_color": "#a87e64", "roof": "gabled", "roof_color": "#7d5a40", "window": "white"},
+  "w174967980": {"wall_color": "#c4bda9", "roof_color": "#7d7466"},
+  "w424417190": {"wall_color": "#d3b49c", "roof": "gabled", "roof_color": "#8f5a44", "window": "brown"},
+  "m1747721568": {"style": "shed", "wall_color": "#8a5f43", "roof_color": "#5f6a6e"},
+  "w423235933": {"wall_color": "#c9c2b2", "roof_color": "#7d7466"},
+  "w424311198": {"style": "shed", "wall_color": "#7c6a54", "roof_color": "#5f6a6e"},
+  "w424311284": {"style": "shed", "wall_color": "#8d8578", "roof_color": "#7d7466"},
+  "w424311212": {"wall_color": "#b3aea2", "roof_color": "#84705a", "doors": true},
+  "w424311273": {"wall_color": "#a8a49a", "roof_color": "#6f7a76", "doors": true},
+  "w424311200": {"wall_color": "#cfc8b8", "roof_color": "#71787a"}
+}

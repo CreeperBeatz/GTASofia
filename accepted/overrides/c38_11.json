@@ -1,0 +1,22 @@
+{
+  "w106700340": {"wall_color": "#bcb5a6", "balcony": "mixed", "insulated": 0.35, "window": "white", "style": "bare"},
+  "w106700336": {"wall_color": "#cfc8b8", "balcony": "glazed", "insulated": 0.7, "window": "brown", "style": "painted"},
+  "w106700361": {"arch": "panel", "wall_color": "#c5beac", "balcony": "mixed", "insulated": 0.3, "window": "white", "style": "bare"},
+  "w166205156": {"arch": "panel", "wall_color": "#b6afa0", "balcony": "glazed", "insulated": 0.15, "window": "dark", "style": "bare"},
+  "w106700310": {"wall_color": "#c9a878", "roof": "gabled", "roof_color": "#96503c", "window": "white"},
+  "w106700343": {"wall_color": "#d6c6a4", "roof": "gabled", "roof_color": "#96503c", "balcony": "open", "window": "white"},
+  "w106700307": {"shops": true, "wall_color": "#c8b48e", "balcony": "open", "window": "white"},
+  "w23147549": {"wall_color": "#d0bfa0", "balcony": "mixed", "window": "white"},
+  "w166204272": {"wall_color": "#c2a988", "balcony": "open", "window": "white"},
+  "w166203799": {"shops": true, "wall_color": "#cfbd97", "window": "white"},
+  "w166204060": {"shops": true, "wall_color": "#c6ad84", "window": "white"},
+  "w1178062303": {"arch": "brick", "wall_color": "#cdbb98", "roof": "flat", "window": "white"},
+  "w962220736": {"wall_color": "#ded2b6", "roof": "gabled", "roof_color": "#9c5140", "window": "white"},
+  "w962220737": {"arch": "modern", "wall_color": "#cbb894", "balcony": "glazed", "window": "brown"},
+  "w306179029": {"arch": "modern", "wall_color": "#d6cbb2", "balcony": "glazed", "window": "brown"},
+  "w306179035": {"arch": "brick", "wall_color": "#c9b691", "roof": "flat", "window": "white"},
+  "w306179044": {"wall_color": "#ded8ca", "accent": "#a3765a", "balcony": "glazed", "window": "brown"},
+  "w306178989": {"wall_color": "#e0d6bd", "roof": "gabled", "roof_color": "#96503c", "window": "white"},
+  "w105079229": {"wall_color": "#e3dac4", "roof": "gabled", "roof_color": "#9c5140", "window": "white"},
+  "w306179003": {"shops": true, "wall_color": "#d8ceb6", "window": "white"}
+}

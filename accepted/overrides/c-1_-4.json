@@ -1,0 +1,38 @@
+{
+  "_comment": "Gardova glava East, c-1_-4: bul. Aleksăr Pushkin + Simeon Radov/Kamchatka/Ostrica/Dăbova gora. Muted plaster for the 60s-80s brick blocks (the raw red brick read too saturated), varied sun-faded colours for the garden houses, calmer 90s/2000s flats.",
+
+  "w174497877": {"arch": "brick", "wall_color": "#a29a8c", "wall_color2": "#958d7f", "roof_color": "#6f6a60"},
+  "w430872260": {"arch": "brick", "wall_color": "#b8ab93", "wall_color2": "#a99c85", "roof_color": "#87816f"},
+  "w484823777": {"arch": "brick", "wall_color": "#c0b4a2", "wall_color2": "#b1a593", "roof_color": "#96897a"},
+  "w484823775": {"arch": "brick", "wall_color": "#b5aa96", "wall_color2": "#a89d8a", "roof_color": "#8f8a7c"},
+  "w484823772": {"arch": "brick", "wall_color": "#a9ab9f", "wall_color2": "#9ba396", "roof_color": "#7d7f78"},
+
+  "w1286221120": {"style": "sage", "wall_color": "#cfc8ba", "wall_color2": "#c2bbaa", "accent": "#8f8a80", "roof_color": "#6a675e", "window": "dark"},
+  "w174497819": {"style": "box", "wall_color": "#d8d2c4", "wall_color2": "#c9c2b2", "roof_color": "#6d6a62", "window": "dark"},
+
+  "w174497806": {"wall_color": "#c9c1ad", "wall_color2": "#b6ac96", "accent": "#8f8470", "roof_color": "#6d6a62"},
+  "w607173173": {"wall_color": "#d5cbb6", "accent": "#97a08c", "roof_color": "#7a7264"},
+
+  "w174497795": {"wall_color": "#e0d5b8", "roof_color": "#9c5b41"},
+  "w174497796": {"wall_color": "#d3c294", "roof_color": "#8a5343"},
+  "w174497766": {"wall_color": "#c8c0b2", "wall_color2": "#b9b1a3", "roof_color": "#5f5c56"},
+  "w174497778": {"wall_color": "#b9c4ae", "roof_color": "#7d4a3a"},
+  "w174497763": {"wall_color": "#ddd6c6", "roof_color": "#9c5b41"},
+  "w174497842": {"wall_color": "#c2c3bd", "roof_color": "#5f5c56", "insulated": 0.4},
+  "w174497791": {"wall_color": "#d3c294", "roof_color": "#77685c"},
+  "w174497856": {"wall_color": "#e0d5b8", "roof_color": "#7d4a3a", "insulated": 0.3},
+  "w174497801": {"wall_color": "#d2b3a8", "roof_color": "#5f5c56", "insulated": 0.4},
+  "w174497815": {"wall_color": "#cbb684", "roof_color": "#8a5343"},
+  "w174497781": {"wall_color": "#ddd6c6", "roof_color": "#9c5b41"},
+  "w174497823": {"wall_color": "#c8c0b2", "wall_color2": "#b8b0a2", "roof_color": "#77685c"},
+  "w174497790": {"wall_color": "#e4ded2", "roof_color": "#5f5c56"},
+  "w484823863": {"wall_color": "#d9cbb0", "roof_color": "#9c5b41"},
+  "w174497838": {"wall_color": "#d3c294", "roof_color": "#5f5c56"},
+  "w174497782": {"wall_color": "#ddd6c6", "roof_color": "#7d4a3a"},
+  "w174497835": {"wall_color": "#cbb684", "roof_color": "#9c5b41"},
+  "w484823810": {"wall_color": "#c8c0b2", "roof_color": "#8a5343"},
+  "w174497840": {"wall_color": "#e4ded2", "roof_color": "#5f5c56"},
+  "w174497847": {"wall_color": "#d2b3a8", "roof_color": "#77685c"},
+  "w174497754": {"wall_color": "#d9cbb0", "roof_color": "#7d4a3a"},
+  "w484823799": {"wall_color": "#c2c3bd", "roof_color": "#5f5c56"}
+}

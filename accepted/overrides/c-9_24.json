@@ -1,0 +1,6 @@
+{
+  "m1651323302": {"arch": "house", "wall_color": "#e7dfcd", "roof": "gabled", "roof_color": "#96543f", "window": "white"},
+  "w1244564459": {"arch": "house", "wall_color": "#d9c9a8", "roof": "hipped", "roof_color": "#8f5a44", "window": "white"},
+  "w1244564458": {"arch": "house", "wall_color": "#c4c0b2", "roof": "flat", "window": "brown"},
+  "w26672268": {"arch": "house", "wall_color": "#d8b09a", "roof": "gabled", "roof_color": "#70787c", "window": "white"}
+}

@@ -1,0 +1,19 @@
+{
+  "w167327162": {"style": "bare", "wall_color": "#b3aca0", "balcony": "mixed", "insulated": 0.35, "window": "white"},
+  "w467662562": {"roof": "gabled", "roof_color": "#9a4f3a", "wall_color": "#d8cfb6"},
+  "w467662539": {"roof": "gabled", "roof_color": "#a05540", "wall_color": "#cfc6ae"},
+  "w339599979": {"wall_color": "#b6b0a4"},
+  "w339599978": {"wall_color": "#c9c2b2"},
+  "w339599977": {"wall_color": "#bcb6aa"},
+  "w339599975": {"wall_color": "#c4bcac"},
+  "w339599976": {"wall_color": "#b8b2a6"},
+  "w339599981": {"wall_color": "#ccc5b6"},
+  "w339599982": {"wall_color": "#b5afa2"},
+  "w339599983": {"wall_color": "#c8c0b0"},
+  "w318353597": {"wall_color": "#c9c0ae", "style": "eat"},
+  "w318354078": {"wall_color": "#b9b3a7"},
+  "w318354086": {"wall_color": "#c5bfb1"},
+  "w467662528": {"wall_color": "#c6bfae"},
+  "w467662540": {"wall_color": "#bcb5a9"},
+  "w467662549": {"wall_color": "#c3bcae"}
+}

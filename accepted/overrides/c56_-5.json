@@ -1,0 +1,6 @@
+{
+  "w167327057": {"arch": "panel", "wall_color": "#d3cbb8", "accent": "#7d8b74", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w468559605": {"arch": "utility", "style": "garage", "doors": true, "wall_color": "#b3aea2", "roof_color": "#878c8d"},
+  "m2942217445": {"arch": "house", "wall_color": "#e0cfa0", "roof_color": "#9a4f3a", "window": "white"},
+  "w468559602": {"arch": "utility", "style": "shed"}
+}

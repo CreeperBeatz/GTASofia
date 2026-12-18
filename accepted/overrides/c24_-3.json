@@ -1,0 +1,7 @@
+{
+  "w1046967316": {"arch": "modern", "wall_color": "#e6dfcd", "base": "stone", "shops": true, "window": "brown", "balcony": "mixed"},
+  "w375461492": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8", "sign": "MGT AUTO"},
+  "w166213950": {"arch": "utility", "style": "hall", "roof_color": "#8b8f8d", "wall_color": "#b3aea2"},
+  "w166214933": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a"},
+  "w166217290": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof_color": "#7d7466"}
+}

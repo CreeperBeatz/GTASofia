@@ -1,0 +1,3 @@
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    b=p.chromium.launch(args=["--use-angle=vulkan","--enable-features=Vulkan","--disable-vulkan-surface","--ignore-gpu-blocklist","--enable-gpu"]); g=b.new_page(viewport=dict(width=1280,height=760)); L=[]; g.on("console",lambda m:L.append(m.text)); g.on("pageerror",lambda e:L.append("ERR "+str(e))); g.goto("http://127.0.0.1:8090/"); g.wait_for_timeout(9000); n=g.evaluate("window.ksFrames"); g.wait_for_timeout(2000); print("fps",(g.evaluate("window.ksFrames")-n)/2); g.screenshot(path="/srv/krasno/project/out/site.jpg",type="jpeg",quality=85); print(L[:6]); b.close()

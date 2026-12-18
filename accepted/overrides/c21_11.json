@@ -1,0 +1,13 @@
+{
+  "m2252520639": {
+    "arch": "house",
+    "wall_color": "#d6cbab",
+    "wall_color2": "#c4b795",
+    "roof_color": "#a05640"
+  },
+  "w1367387482": {
+    "arch": "utility",
+    "style": "guard",
+    "wall_color": "#c9c2b0"
+  }
+}

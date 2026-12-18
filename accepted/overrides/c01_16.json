@@ -1,0 +1,253 @@
+{
+ "w426025348": {
+  "arch": "public"
+ },
+ "m1846221689": {
+  "roof_color": "#778072"
+ },
+ "w425206848": {
+  "roof_color": "#8f5f4a"
+ },
+ "w425206874": {
+  "roof_color": "#8a8578"
+ },
+ "w425207618": {
+  "roof_color": "#a0705a"
+ },
+ "w425207629": {
+  "roof_color": "#778072"
+ },
+ "w425207630": {
+  "roof_color": "#7f7a6e"
+ },
+ "w425207631": {
+  "roof_color": "#948d7f"
+ },
+ "w425207643": {
+  "roof_color": "#8f5f4a"
+ },
+ "w425207645": {
+  "roof_color": "#6e6a62"
+ },
+ "w425207646": {
+  "roof_color": "#948d7f"
+ },
+ "w425210253": {
+  "roof_color": "#6e6a62"
+ },
+ "w425210296": {
+  "roof_color": "#8f5f4a"
+ },
+ "w425210307": {
+  "roof_color": "#6e6a62"
+ },
+ "w425210572": {
+  "roof_color": "#778072"
+ },
+ "w425210591": {
+  "roof_color": "#8f5f4a"
+ },
+ "w425210592": {
+  "roof_color": "#6e6a62"
+ },
+ "w425210595": {
+  "roof_color": "#6e6a62"
+ },
+ "w425210598": {
+  "roof_color": "#7f7a6e"
+ },
+ "w425210600": {
+  "roof_color": "#8f5f4a"
+ },
+ "w425210606": {
+  "roof_color": "#6e6a62"
+ },
+ "w425210607": {
+  "roof_color": "#8f5f4a"
+ },
+ "w425210609": {
+  "roof_color": "#84705a"
+ },
+ "w425210610": {
+  "roof_color": "#8f5f4a"
+ },
+ "w426025265": {
+  "roof_color": "#7f7a6e"
+ },
+ "w426025297": {
+  "roof_color": "#7f7a6e"
+ },
+ "w426025302": {
+  "roof_color": "#9a6a52"
+ },
+ "w426025308": {
+  "roof_color": "#8f5f4a"
+ },
+ "w426025311": {
+  "roof_color": "#a0705a"
+ },
+ "w426025318": {
+  "roof_color": "#7f7a6e"
+ },
+ "w426025323": {
+  "roof_color": "#8f5f4a"
+ },
+ "w426025325": {
+  "roof_color": "#84705a"
+ },
+ "w426025337": {
+  "roof_color": "#6e6a62"
+ },
+ "w426025342": {
+  "roof_color": "#a0705a"
+ },
+ "w426025352": {
+  "roof_color": "#9a6a52"
+ },
+ "w426025357": {
+  "roof_color": "#9a6a52"
+ },
+ "w426025378": {
+  "roof_color": "#84705a"
+ },
+ "w426025398": {
+  "roof_color": "#84705a"
+ },
+ "w426025416": {
+  "roof_color": "#a0705a"
+ },
+ "w426025418": {
+  "roof_color": "#84705a"
+ },
+ "w426025430": {
+  "roof_color": "#8a8578"
+ },
+ "w426025449": {
+  "roof_color": "#84705a"
+ },
+ "w426025452": {
+  "roof_color": "#7f7a6e"
+ },
+ "w426026498": {
+  "roof_color": "#8a8578"
+ },
+ "w426026505": {
+  "roof_color": "#7f7a6e"
+ },
+ "w426026509": {
+  "roof_color": "#7f7a6e"
+ },
+ "w426026512": {
+  "roof_color": "#a0705a"
+ },
+ "w426026517": {
+  "roof_color": "#84705a"
+ },
+ "w426026529": {
+  "roof_color": "#778072"
+ },
+ "w426026548": {
+  "roof_color": "#6e6a62"
+ },
+ "w426026572": {
+  "roof_color": "#8a8578"
+ },
+ "w426085744": {
+  "roof_color": "#84705a"
+ },
+ "w426085746": {
+  "roof_color": "#8f5f4a"
+ },
+ "m1858521605": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w425206934": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w425207633": {
+  "style": "shed",
+  "roof": "mono"
+ },
+ "w425207639": {
+  "style": "garage",
+  "roof": "gable"
+ },
+ "w425210227": {
+  "style": "garage",
+  "roof": "mono"
+ },
+ "w425210576": {
+  "style": "garage",
+  "roof": "mono"
+ },
+ "w425210594": {
+  "style": "shed",
+  "roof": "mono"
+ },
+ "w426025286": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w426025313": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w426025321": {
+  "style": "garage",
+  "roof": "gable"
+ },
+ "w426025322": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w426025355": {
+  "style": "shed",
+  "roof": "mono"
+ },
+ "w426025391": {
+  "style": "shed",
+  "roof": "mono"
+ },
+ "w426025392": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w426026507": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w426026511": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w426026513": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w426026516": {
+  "style": "shed",
+  "roof": "mono"
+ },
+ "w426026522": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w426026526": {
+  "style": "shed",
+  "roof": "mono"
+ },
+ "w426026535": {
+  "style": "shed",
+  "roof": "gable"
+ },
+ "w426026541": {
+  "style": "garage",
+  "roof": "gable"
+ },
+ "w426026551": {
+  "style": "garage",
+  "roof": "gable"
+ }
+}

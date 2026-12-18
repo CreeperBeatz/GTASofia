@@ -1,0 +1,33 @@
+{
+  "w644573763": {"arch": "modern", "wall_color": "#c9c0ae", "wall_color2": "#8f897b", "balcony": "mixed", "window": "dark", "shops": true},
+  "w1274483851": {"arch": "modern", "wall_color": "#d1c8b4", "accent": "#7d766a", "balcony": "mixed", "shops": true},
+  "w1274483854": {"arch": "office", "style": "hotel", "sign": ""},
+  "w644573765": {"arch": "modern", "wall_color": "#d6ccb6", "balcony": "glazed", "window": "white"},
+  "w477575531": {"wall_color": "#d8d0be", "roof_color": "#8a5a48", "shops": true},
+
+  "w312328788": {"wall_color": "#d9c9a4", "window": "brown"},
+  "w312327617": {"wall_color": "#e0d3b2", "window": "brown"},
+  "w1574778600": {"wall_color": "#d7b6ad"},
+  "w1274511735": {"wall_color": "#c8c2b2", "window": "white"},
+  "w312328780": {"wall_color": "#cfc7b4", "accent": "#6e6a60", "window": "dark"},
+  "w1274511732": {"wall_color": "#c9c3b4", "shops": true},
+  "w312328785": {"wall_color": "#d9cdb0", "shops": true, "window": "brown"},
+  "w312328779": {"arch": "brick", "wall_color": "#e0d5b8", "shops": true, "roof": "flat"},
+  "w167324424": {"shops": true},
+  "w167324412": {"wall_color": "#d7cbb2", "shops": true},
+  "w754497302": {"wall_color": "#b6b0a2", "roof": "flat", "balcony": "mixed"},
+  "w477575562": {"shops": true, "wall_color": "#d3c5a8"},
+  "w477575467": {"arch": "brick", "wall_color": "#d3c5a8", "shops": true},
+  "w477575629": {"arch": "brick", "wall_color": "#ddd2b6"},
+  "w477575549": {"arch": "brick", "shops": true, "wall_color": "#cfc4ae"},
+  "w477575589": {"arch": "brick", "shops": true, "wall_color": "#c9bfa9"},
+  "w740111581": {"wall_color": "#e6ddc8", "roof": "gabled"},
+  "w477575673": {"wall_color": "#e2d8c0"},
+
+  "w477575699": {"shops": true},
+  "w477575702": {"wall_color": "#cfc6b2", "shops": true, "window": "white"},
+  "w477575501": {"wall_color": "#b9bdb4", "roof": "flat", "window": "dark"},
+  "w477575623": {"wall_color": "#d8cfb8", "wall_color2": "#a9a396", "accent": "#6d6a63"},
+  "w1274483857": {"wall_color": "#c9c2b0", "accent": "#7a7466", "window": "white"},
+  "w476009764": {"wall_color": "#c2bbaa", "roof": "flat"}
+}

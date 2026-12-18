@@ -1,0 +1,8 @@
+{
+  "w174497764": {"wall_color": "#b8b3a7", "insulated": 0.35, "window": "white"},
+  "w174497862": {"wall_color": "#e8e2d2", "accent": "#8a8d90", "balcony": "mixed", "window": "dark"},
+  "w1174569002": {"wall_color": "#e2d8be"},
+  "w1174569006": {"wall_color": "#ddd3b8"},
+  "w170844919": {"wall_color": "#e6dcc6", "roof": "hipped"},
+  "w1174569007": {"wall_color": "#d9cfb2"}
+}

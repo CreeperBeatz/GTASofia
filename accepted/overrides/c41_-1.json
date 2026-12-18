@@ -1,0 +1,5 @@
+{
+  "w166112216": {"arch": "panel", "levels": 10, "wall_color": "#c9b896", "accent": "#5f7465", "balcony": "mixed", "window": "white", "insulated": 0.3},
+  "w166112236": {"arch": "panel", "wall_color": "#d3c6ab", "wall_color2": "#b4c6d0", "accent": "#a4543e", "balcony": "mixed", "window": "white", "insulated": 0.4},
+  "w166112237": {"arch": "panel", "wall_color": "#cfc0a4", "accent": "#7a8894", "balcony": "glazed", "window": "brown", "insulated": 0.25}
+}

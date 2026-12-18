@@ -1,0 +1,8 @@
+{
+  "w218471047": {"arch": "utility", "style": "carport", "doors": false},
+  "m1682521412": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped"},
+  "w218471048": {"arch": "retail", "style": "kiosk", "shops": true},
+  "w239572347": {"arch": "retail", "style": "market", "shops": true},
+  "w243158416": {"arch": "retail", "shops": true},
+  "w239572353": {"arch": "retail", "shops": true}
+}

@@ -1,0 +1,23 @@
+{
+  "w146826991": {"arch": "retail", "wall_color": "#ccd2cc", "accent": "#31588c", "roof": "flat", "roof_color": "#87847c", "shops": true},
+  "w625646995": {"arch": "retail", "style": "eat", "wall_color": "#d9cfba", "accent": "#b0562e", "shops": true},
+  "w385082539": {"arch": "utility", "style": "hall", "wall_color": "#9d9a92", "roof": "flat", "roof_color": "#878c8d"},
+  "w385082549": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a", "roof": "gable", "roof_color": "#71787a"},
+  "w385082547": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof": "gable", "roof_color": "#7d7466"},
+  "w385082545": {"arch": "utility", "style": "hall", "wall_color": "#9d9a92", "roof": "gable", "roof_color": "#71787a"},
+  "w385082534": {"arch": "utility", "style": "shed", "wall_color": "#b3aea2", "roof_color": "#6f7a76"},
+  "w1288995898": {"arch": "utility", "style": "shed", "wall_color": "#a8a49a", "roof_color": "#7d7466"},
+  "w1288995899": {"arch": "utility", "style": "shed", "wall_color": "#b3aea2", "roof_color": "#6f7a76"},
+  "w1288995906": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w1288995905": {"arch": "house", "wall_color": "#d9c9a8", "roof": "hipped", "window": "brown"},
+  "w1288995895": {"arch": "house", "wall_color": "#cbb08e", "roof": "gabled"},
+  "w1244227673": {"arch": "house", "wall_color": "#efe9da", "roof": "gabled", "window": "white"},
+  "w1244227671": {"arch": "house", "wall_color": "#cfc8b8", "roof": "hipped", "window": "brown"},
+  "w385082542": {"arch": "house", "wall_color": "#d3b49c", "roof": "gabled", "window": "white"},
+  "w1244227669": {"arch": "house", "wall_color": "#e2c98a", "roof": "gabled"},
+  "w1288995908": {"arch": "house", "wall_color": "#c4c0b2", "roof": "gabled", "window": "dark"},
+  "w1244227670": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped", "window": "white"},
+  "w1288995907": {"arch": "house", "wall_color": "#d6c3b0", "roof": "gabled", "window": "brown"},
+  "m1967725961": {"arch": "house", "wall_color": "#b8ab97", "roof": "gabled"},
+  "m1969725993": {"arch": "house", "wall_color": "#d8ad7e", "roof": "gabled", "window": "white"}
+}

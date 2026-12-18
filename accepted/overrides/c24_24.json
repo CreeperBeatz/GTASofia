@@ -1,0 +1,43 @@
+{
+  "_comment": "c24_24 Centre/Vazrazhdane East: Kozloduy tram boulevard, Budapest str., Rila str., old Rodopi quarter. Muted Sofia plaster; shops where pois say so; post-2000 two-tone with glazed balconies and clinker base.",
+
+  "w1349122015": {"wall_color": "#e2c98a", "accent": "#7d6a48", "balcony": "mixed", "shops": true, "window": "white", "insulated": 0.3},
+  "w385177955": {"wall_color": "#ddb9a4", "accent": "#8f5a48", "balcony": "mixed", "shops": true, "window": "white"},
+  "w1349122016": {"wall_color": "#e6dcc4", "accent": "#8a7a58", "balcony": "mixed", "shops": true, "window": "white"},
+  "w385177942": {"wall_color": "#e0cfa0", "roof_color": "#8c4636"},
+  "w385177960": {"shops": true, "wall_color": "#ece6d6", "accent": "#6f6752", "window": "white"},
+  "w385177946": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#e2c98a", "accent": "#8a6f4d", "window": "white"},
+  "w377672903": {"wall_color": "#cfc9bc", "accent": "#7d7460", "balcony": "mixed", "window": "white"},
+  "w1349122018": {"wall_color": "#e0cfa0", "roof_color": "#9a4f3a"},
+  "w1349122019": {"wall_color": "#e6dcc4", "accent": "#8f7c58", "balcony": "mixed", "window": "white", "insulated": 0.4},
+
+  "w385177489": {"shops": true, "wall_color": "#e0cfa0", "accent": "#7d6a48", "balcony": "open", "window": "white", "insulated": 0.3},
+  "w1349122013": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#e6dcc4", "accent": "#8a7a58", "window": "white"},
+  "w385177481": {"wall_color": "#e6dcc4"},
+  "w385177477": {"shops": true, "wall_color": "#cfc9bc", "accent": "#6f6752", "window": "white"},
+
+  "w385177951": {"wall_color": "#e6dcc4", "roof_color": "#9a4f3a"},
+  "w385177943": {"wall_color": "#e0cfa0"},
+  "w385177947": {"wall_color": "#ece6d6"},
+  "w385176702": {"wall_color": "#e0cfa0", "roof_color": "#8c4636"},
+  "w377672902": {"shops": true, "wall_color": "#d8ad7e", "accent": "#7d6248", "balcony": "mixed", "window": "white"},
+  "w735410531": {"wall_color": "#e9dcc6", "wall_color2": "#b84a36", "accent": "#8f3a2c", "balcony": "glazed", "base": "clinker", "window": "white"},
+  "w1424824114": {"wall_color": "#c9d4da", "wall_color2": "#565c61", "accent": "#4a5054", "balcony": "glazed", "base": "clinker", "window": "white"},
+  "w431572990": {"wall_color": "#cfc9bc", "accent": "#7d7460", "flags": true, "canopy": true, "window": "white"},
+  "w166920786": {"shops": true, "wall_color": "#cfc9bc", "accent": "#5f5646", "window": "white"},
+
+  "w431572992": {"shops": true, "style": "block", "wall_color": "#e2c98a", "accent": "#8a6f4d", "window": "white"},
+  "w641219309": {"wall_color": "#e0cfa0"},
+
+  "w385177957": {"wall_color": "#ece6d6"},
+  "w385176697": {"wall_color": "#cfc9bc"},
+  "w385176850": {"wall_color": "#e6dcc4", "roof_color": "#9a4f3a"},
+  "w385176852": {"wall_color": "#e0cfa0"},
+  "w385179413": {"shops": true, "wall_color": "#e6dcc4", "window": "white"},
+
+  "w385176856": {"style": "renovated", "wall_color": "#cfc9bc", "accent": "#7d7460", "balcony": "mixed", "window": "white", "insulated": 0.5},
+  "w1348758332": {"wall_color": "#f2efe7", "wall_color2": "#d08a4c", "accent": "#b06a30", "balcony": "glazed", "base": "clinker", "window": "white"},
+  "w1348758333": {"wall_color": "#e9dcc6", "wall_color2": "#8c8f92", "accent": "#565c61", "balcony": "glazed", "base": "clinker", "window": "white"},
+
+  "m2302823310": {"style": "kiosk", "wall_color": "#d9bd7c", "window": "white"}
+}

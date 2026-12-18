@@ -1,0 +1,5 @@
+{
+  "w669522032": {"arch": "house", "wall_color": "#e6e0d0", "roof": "gabled", "roof_color": "#96503c", "window": "white", "levels": 1, "height": 5.6},
+  "w669522033": {"wall_color": "#d9d2c0", "accent": "#cbb894", "window": "white"},
+  "m2415524303": {"wall_color": "#d8c9a8", "roof": "gabled", "roof_color": "#9a5a44", "window": "brown"}
+}

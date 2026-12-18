@@ -1,0 +1,44 @@
+{
+  "w313024942": {"shops": true, "roof": "mansard", "wall_color": "#b57560", "balcony": "mixed", "insulated": 0.2},
+  "w313024924": {"shops": true, "balcony": "mixed", "insulated": 0.25},
+  "w166214212": {"shops": true, "wall_color": "#dcc98f", "balcony": "open"},
+  "w432343710": {"shops": true, "wall_color": "#e6dfcd", "base": "clinker", "balcony": "glazed"},
+  "w313024863": {"wall_color": "#e0d5b8", "roof": "hipped"},
+  "w313024846": {"wall_color": "#ece4d2", "roof": "hipped"},
+
+  "w1370953729": {"wall_color": "#e6dcc4"},
+  "w313024964": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#d9c9a8"},
+  "w313024939": {"arch": "brick", "wall_color": "#d3b87f", "balcony": "open", "roof": "flat"},
+  "w1457474406": {"style": "pavilion", "shops": true},
+  "w313025364": {"arch": "retail", "style": "kiosk", "shops": true},
+  "w313024901": {"shops": true, "wall_color": "#e2d8c8"},
+
+  "w313024969": {"wall_color": "#e0cfa0", "roof": "gabled"},
+  "w313024888": {"wall_color": "#d8ad7e"},
+  "w313024866": {"wall_color": "#ece4d2"},
+  "w313024852": {"wall_color": "#e8d9b8", "roof": "gabled"},
+  "w313024909": {"wall_color": "#d9c9a8"},
+  "w313024857": {"wall_color": "#cfc9bc"},
+  "w313024873": {"wall_color": "#d6c3b0"},
+  "w313024919": {"wall_color": "#e2c98a"},
+  "w226514331": {"wall_color": "#ece9e1", "balcony": "glazed", "base": "stone"},
+  "w226514339": {"wall_color": "#c99a80", "balcony": "open"},
+  "w226514323": {"wall_color": "#b9c2b0", "balcony": "glazed"},
+  "w516826501": {"wall_color": "#ddd3bf", "balcony": "mixed"},
+
+  "w166217135": {"shops": true, "wall_color": "#c9c4b8", "insulated": 0.3},
+  "w313024928": {"wall_color": "#e6dcc4"},
+  "w313024956": {"wall_color": "#d3b49c"},
+  "w313024897": {"wall_color": "#e0cfa0"},
+  "w313024847": {"wall_color": "#cfc6b1"},
+  "w313024871": {"wall_color": "#ece4d2"},
+
+  "w313024920": {"wall_color": "#d9bd7c"},
+  "w313024952": {"wall_color": "#e4d5b6"},
+  "w313024843": {"wall_color": "#cbb08e"},
+
+  "w313017401": {"wall_color": "#e2c98a"},
+  "w313017390": {"wall_color": "#c4c0b2"},
+
+  "w516826511": {"style": "pavilion", "shops": true}
+}

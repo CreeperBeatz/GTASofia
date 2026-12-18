@@ -1,0 +1,17 @@
+<!DOCTYPE html><meta charset="utf-8"><style>body{margin:0;background:#888}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'; import { Materials } from '/web/engine/materials.js'; import { Daylight } from '/web/engine/sky.js';
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap; r.toneMapping = THREE.AgXToneMapping; document.body.append(r.domElement);
+const L = new GLTFLoader(); const keep = new Map();
+window.render = async j => {
+  r.setPixelRatio(1); r.setSize(j.w, j.h); const s = new THREE.Scene(), mats = new Materials(r, j.base || '/gen/'); mats.tl.manager = new THREE.LoadingManager(); let pend = 0, done; const all = new Promise(f => done = f); mats.tl.manager.onStart = () => pend = 1; mats.tl.manager.onLoad = () => { pend = 0; done(); }; mats.tl.manager.onError = u => console.warn('MISSING TEXTURE ' + u);
+  await mats.load(Date.now()); const day = new Daylight(r, s, mats); day.set(j.hour ?? 14.5); let tris = 0;
+  const GL = await Promise.all(j.files.map(f => L.loadAsync(f.url))); for (const [fi, f] of j.files.entries()) { const g = GL[fi].scene; g.traverse(o => { if (o.isMesh) { o.material = mats.get(o.material.name); o.castShadow = !f.ground; o.receiveShadow = true; tris += (o.geometry.index?.count || 0) / 3; } }); if (f.inst) { const M = new THREE.Matrix4(), Y = new THREE.Vector3(0, 1, 0); g.updateMatrixWorld(true); g.traverse(o => { if (o.isMesh) { const im = new THREE.InstancedMesh(o.geometry, o.material, f.inst.length); im.castShadow = im.receiveShadow = true; f.inst.forEach(([x, y, z, a, c], i) => im.setMatrixAt(i, M.compose(new THREE.Vector3(x, z, -y), new THREE.Quaternion().setFromAxisAngle(Y, a * Math.PI / 180), new THREE.Vector3(c, c, c)).multiply(o.matrixWorld))); s.add(im); } }); } else s.add(g); }
+  if (j.plane !== undefined) { const p = new THREE.Mesh(new THREE.CircleGeometry(400, 48).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#8f9488', roughness: 1 })); p.position.set(j.cams[0].to[0], j.plane, -j.cams[0].to[1]); p.receiveShadow = true; s.add(p); }
+  if (pend) await Promise.race([all, new Promise(f => setTimeout(f, 8000))]); const out = [];
+  for (const c of j.cams) { const cam = new THREE.PerspectiveCamera(c.fov || 50, j.w / j.h, .1, 12000); cam.position.set(c.from[0], c.from[2], -c.from[1]); cam.lookAt(c.to[0], c.to[2], -c.to[1]); cam.updateMatrixWorld(); const d = Math.hypot(...c.from.map((v, i) => v - c.to[i])); day.follow(cam, Math.min(400, Math.max(40, d * 1.3))); day.sun.target.updateMatrixWorld(); r.render(s, cam); r.render(s, cam); out.push(r.domElement.toDataURL('image/jpeg', .88).split(',')[1]); }
+  s.traverse(o => { if (o.isInstancedMesh) o.dispose(); if (o.isMesh) o.geometry.dispose(); }); for (const m of mats.cache.values()) { m.map?.dispose(); m.normalMap?.dispose(); m.dispose(); } day.env.dispose(); day.sun.shadow.map?.dispose(); day.pm.dispose(); return { out, tris, missing: [...mats.missing], calls: r.info.render.calls };
+};
+window.ready = 1;
+</script>

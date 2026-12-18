@@ -1,0 +1,8 @@
+{
+  "m2825720001": {"arch": "retail", "wall_color": "#d5cdba", "shops": true},
+  "m2823120037": {"arch": "utility", "style": "kiosk", "wall_color": "#b9b5aa", "roof_color": "#77857b"},
+  "m2834320054": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b3aea2", "roof_color": "#7d7466"},
+  "m2836120063": {"arch": "utility", "style": "shed", "wall_color": "#aca89e", "roof_color": "#6f7a76"},
+  "m2831220076": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#c2bdae", "roof_color": "#909595"},
+  "m2828720107": {"arch": "modern", "wall_color": "#d8d5cc", "wall_color2": "#a8a49a", "accent": "#a4562e", "window": "dark"}
+}

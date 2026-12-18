@@ -1,0 +1,8 @@
+{
+  "w226210286": {"arch": "modern", "wall_color": "#cfc9bc", "wall_color2": "#8c8f92", "accent": "#565c61", "balcony": "none", "window": "dark", "roof": "flat", "insulated": 0},
+  "w226215075": {"arch": "retail", "wall_color": "#cbc9bc", "shops": true},
+  "m1595218872": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a"},
+  "m1596118923": {"arch": "house", "wall_color": "#cfc9bc", "window": "white"},
+  "m1599918990": {"arch": "utility", "style": "shed", "wall_color": "#b3aea2"},
+  "m1595018852": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa"}
+}

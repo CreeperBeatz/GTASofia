@@ -1,0 +1,14 @@
+{
+  "w1041512523": {
+    "arch": "utility", "style": "hall", "roof": "flat",
+    "wall_color": "#cdc7b6", "roof_color": "#9a9c96"
+  },
+  "w339369308": {
+    "arch": "utility", "style": "hall", "roof": "flat",
+    "wall_color": "#b5b1a4", "roof_color": "#8f9290"
+  },
+  "w167326434": {
+    "arch": "utility", "style": "hall", "roof": "flat",
+    "wall_color": "#c6c0ae", "roof_color": "#96988f"
+  }
+}

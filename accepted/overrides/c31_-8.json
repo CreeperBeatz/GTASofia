@@ -1,0 +1,11 @@
+{
+  "w45358774": {"arch": "panel", "wall_color": "#b7b2a6", "insulated": 0.45, "window": "brown", "balcony": "mixed"},
+  "r6817027": {"arch": "modern", "wall_color": "#c9c2b2", "balcony": "glazed", "window": "dark"},
+  "w42207330": {"arch": "modern", "wall_color": "#ddd3bd", "balcony": "mixed", "window": "white"},
+  "w65622818": {"arch": "office", "sign": "Illuzion", "style": "ribbon"},
+  "w166109607": {"arch": "retail", "style": "block", "shops": true},
+  "w461483292": {"arch": "retail", "shops": true},
+  "w166110182": {"arch": "retail", "shops": true},
+  "w259112067": {"arch": "modern", "wall_color": "#e0cfa0"},
+  "w362863290": {"arch": "brick", "wall_color": "#d8ad7e", "roof": "hipped", "roof_color": "#9a4f3a"}
+}

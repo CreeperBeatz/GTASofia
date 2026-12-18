@@ -1,0 +1,4 @@
+{
+  "w846845845": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#d9cdb6", "accent": "#a63d5e"},
+  "w260266424": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#c2bbab", "roof_color": "#909595", "doors": true}
+}

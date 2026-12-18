@@ -1,0 +1,286 @@
+[
+ {
+  "name": "OpenStreetMap contributors (buildings, roads, areas, points), extract by Geofabrik, 16 Dec 2026",
+  "licence": "ODbL 1.0",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ {
+  "name": "Sofiaplan / OP Sofproect: 1 m terrain Krasno Selo, detected trees with terrain heights, tree register, street-light poles, tram lines, building register with floors, prefab series, city boundary, districts, green plots",
+  "licence": "City open data (sofiaplan.bg)",
+  "url": "https://sofiaplan.bg/api/"
+ },
+ {
+  "name": "EUBUCCO v0.2 (building heights, satellite footprints)",
+  "licence": "CC BY 4.0 / ODbL for parts",
+  "url": "https://eubucco.com"
+ },
+ {
+  "name": "Microsoft Global ML Building Footprints (through EUBUCCO)",
+  "licence": "ODbL 1.0",
+  "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+ },
+ {
+  "name": "Copernicus DEM GLO-30: contains modified Copernicus data",
+  "licence": "Copernicus DEM licence, free with attribution",
+  "url": "https://registry.opendata.aws/copernicus-dem/"
+ },
+ {
+  "name": "GEDTM30 global terrain model, OpenGeoHub",
+  "licence": "CC BY 4.0",
+  "url": "https://zenodo.org/records/15689805"
+ },
+ {
+  "name": "Wikidata",
+  "licence": "CC0 1.0",
+  "url": "https://www.wikidata.org"
+ },
+ {
+  "name": "Wikimedia Commons: photos of landmarks, used only to look at when modelling, not shown on this site",
+  "licence": "CC0 / CC BY / CC BY-SA / public domain",
+  "url": "https://commons.wikimedia.org"
+ },
+ {
+  "name": "ESA WorldCover 2021 v200 (colours of the landscape around the city). Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium",
+  "licence": "CC BY 4.0",
+  "url": "https://esa-worldcover.org"
+ },
+ {
+  "name": "Tree Small 02 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/tree_small_02",
+  "use": "leaf cards of trees"
+ },
+ {
+  "name": "Island Tree 01 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/island_tree_01",
+  "use": "leaf cards of trees"
+ },
+ {
+  "name": "Jacaranda Tree (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/jacaranda_tree",
+  "use": "leaf cards of trees"
+ },
+ {
+  "name": "Searsia Lucida (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/searsia_lucida",
+  "use": "leaf cards of trees and shrubs"
+ },
+ {
+  "name": "Fir Tree 01 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/fir_tree_01",
+  "use": "leaf cards of conifers"
+ },
+ {
+  "name": "Pine Tree 01 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/pine_tree_01",
+  "use": "leaf cards of conifers"
+ },
+ {
+  "name": "Renault Logan 2004 by goooddenis (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/e4f9463f6e004b90bb977d12f6375b9c",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "(FREE) 1995 Fiat Punto GT by karolmiklas (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/48db6facb4b64e99b60f36b8c01185e1",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "Old Car - VAZ 2107 by prephonat (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/91270dab9d1a47c7ba7ffaaf8c8b0beb",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "Suzuki Esteem 1998 (Saul Goodman version) by temp0.crazy (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/72f36689982a4066b4382a7c2b5ecaa4",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "2015 Hyundai Tucson by razor24 (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "2015 Audi Q7 by razor24 (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/65917c52e0b24f1289126128600ed7aa",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "2014 Fiat Ducato by razor24 (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "Modern Hatchback - Low Poly model by DanielZhabotinsky (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/055ff8a21b8d4d279debca089e2fafcd",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "Generic sedan 2010 - Low poly model by DanielZhabotinsky (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/7fd6e15785fa4aa9bfd6e31eb7c97ba6",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "Mercedes E Class W212 by better_peter (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/119c5e10733142b197aa53b86f6aeb04",
+  "use": "parked cars, drivable car; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "Generic passenger car pack by comrade1280 (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5",
+  "use": "parked cars; modified: fewer triangles, new colours, badges removed"
+ },
+ {
+  "name": "Painted Wooden Bench (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/painted_wooden_bench",
+  "use": "street furniture"
+ },
+ {
+  "name": "Modular Street Seating (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/modular_street_seating",
+  "use": "street furniture"
+ },
+ {
+  "name": "Fire Hydrant (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/fire_hydrant",
+  "use": "street furniture"
+ },
+ {
+  "name": "Utility Box 01 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/utility_box_01",
+  "use": "street furniture"
+ },
+ {
+  "name": "Utility Box 02 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/utility_box_02",
+  "use": "street furniture"
+ },
+ {
+  "name": "Wooden Picnic Table (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/wooden_picnic_table",
+  "use": "street furniture"
+ },
+ {
+  "name": "Concrete Road Barrier 02 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/concrete_road_barrier_02",
+  "use": "street furniture"
+ },
+ {
+  "name": "Planter Box 01 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/planter_box_01",
+  "use": "street furniture"
+ },
+ {
+  "name": "Planter Box 02 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/planter_box_02",
+  "use": "street furniture"
+ },
+ {
+  "name": "Outdoor Table Chair Set 01 (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+  "use": "street furniture"
+ },
+ {
+  "name": "Trashbag (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/trashbag",
+  "use": "street furniture"
+ },
+ {
+  "name": "Water Manhole Cover (Poly Haven)",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/water_manhole_cover",
+  "use": "street furniture"
+ },
+ {
+  "name": "Mapillary street photos by 00359888278721, alexanderbtodorov, begem0t, herepasofia, ivanbranco, kaartcam, kalvin, mapconcierge, navteq_bg, neau, puky, rhhs, roadroid, SD_view, the100daysummer, vladix, WTI360, xiwo (facades and building colours measured from photos)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://www.mapillary.com"
+ },
+ {
+  "name": "Panoramax street photos by vladiz (facades measured from photos)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://panoramax.fr"
+ },
+ {
+  "name": "Quaternius: Universal Base Characters (the walking people, hair)",
+  "licence": "CC0 1.0 (public domain)",
+  "url": "https://quaternius.itch.io/universal-base-characters",
+  "files": [
+   "assets/walker/male.glb",
+   "assets/walker/female.glb",
+   "assets/walker/male_dark.jpg",
+   "assets/walker/female_dark.jpg",
+   "assets/walker/hair-*.glb"
+  ],
+  "note": "textures reduced, clothes coloured in the browser"
+ },
+ {
+  "name": "Quaternius: Universal Animation Library (walk, run, jump, aim, reload)",
+  "licence": "CC0 1.0 (public domain)",
+  "url": "https://quaternius.itch.io/universal-animation-library",
+  "files": [
+   "assets/walker/anims.glb"
+  ],
+  "note": "17 of the clips, resampled"
+ },
+ {
+  "name": "Quaternius: 50 Lowpoly Guns (pistol, rifle)",
+  "licence": "CC0 1.0 (public domain)",
+  "url": "https://quaternius.itch.io/50-lowpoly-guns",
+  "files": [
+   "assets/walker/pistol.glb",
+   "assets/walker/rifle.glb"
+  ],
+  "note": "Pistol_1 and AssaultRifle_1"
+ },
+ {
+  "name": "Mazda RX-7 FD by Lexyc16 (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/d35ff630df614771b82e7b2f59035b1e",
+  "use": "Drive mode: the sports car; modified: fewer triangles, real size, lights split, new colours"
+ },
+ {
+  "name": "Good Old Niva by Livagof (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/93fc33be25e34b44b205c5b962d66e61",
+  "use": "Drive mode: the old 4x4; modified: fewer triangles, real size, lights split, new colours"
+ },
+ {
+  "name": "Truck/Van Pack by Batuhan13 (Sketchfab, via Objaverse)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/badbf04a75d6469ebcd5477ad39b0d4e",
+  "use": "Drive mode: the box truck (the white one); modified: real size, lights split, new colours"
+ },
+ {
+  "name": "Already listed, now also used in Drive mode (modified: fewer triangles, real size, lights split, badges removed, new colours): (FREE) 1995 Fiat Punto GT by karolmiklas (city car), Suzuki Esteem 1998 by temp0.crazy (sedan), Renault Logan 2004 by goooddenis (taxi, yellow with a plain TAXI sign), 2015 Audi Q7 by razor24 (SUV), 2014 Fiat Ducato by razor24 (van), Generic sedan 2010 - Low poly model by DanielZhabotinsky (police car, plain livery without text)",
+  "licence": "CC-BY 4.0, modified",
+  "url": "https://sketchfab.com/3d-models/48db6facb4b64e99b60f36b8c01185e1 https://sketchfab.com/3d-models/72f36689982a4066b4382a7c2b5ecaa4 https://sketchfab.com/3d-models/e4f9463f6e004b90bb977d12f6375b9c https://sketchfab.com/3d-models/65917c52e0b24f1289126128600ed7aa https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01 https://sketchfab.com/3d-models/7fd6e15785fa4aa9bfd6e31eb7c97ba6"
+ }
+]

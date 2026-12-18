@@ -1,0 +1,7 @@
+{
+  "w220575203": {"arch": "office", "style": "hotel", "wall_color": "#ded4c0", "window": "dark"},
+  "w166110349": {"arch": "office", "style": "ribbon", "wall_color": "#cbc7b8", "window": "dark"},
+  "w220573190": {"arch": "office", "style": "curtain", "wall_color": "#b9c3c4", "window": "dark"},
+  "w916005336": {"arch": "retail", "shops": true, "wall_color": "#d5cec0"},
+  "w463162865": {"arch": "utility", "style": "garage", "wall_color": "#c9c2b2"}
+}

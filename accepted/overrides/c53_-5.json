@@ -1,0 +1,11 @@
+{
+  "_comment": "c53_-5: heart of Druzhba 2. Panel slabs 205 (1985) and 204, 11-floor 201B (misread as modern - a red hipped patch landed on a slab, forced to panel), 14-floor 202 tower (1995, renovated), shops on Prof. Tzvetan Lazarov.",
+
+  "w1308458693": {"arch": "panel", "wall_color": "#c8bda6", "wall_color2": "#a89e8c", "balcony": "mixed", "window": "white", "insulated": 0.3},
+  "w167327064": {"arch": "panel", "wall_color": "#c9c3b4", "wall_color2": "#a6a094", "balcony": "mixed", "window": "white", "style": "bare"},
+  "w167327063": {"arch": "tower", "insulated": 0.5, "balcony": "glazed", "window": "dark"},
+  "w1308458692": {"arch": "modern", "wall_color": "#e6e0d2", "accent": "#b98d5e", "balcony": "mixed", "base": "clinker"},
+  "w167326852": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#d6d2c6"},
+  "w167326955": {"arch": "office", "style": "ribbon", "wall_color": "#c9c4b8"},
+  "w167326483": {"arch": "office", "style": "ribbon", "wall_color": "#c4c9c6", "shops": true}
+}

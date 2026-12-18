@@ -1,0 +1,88 @@
+{
+ "w166219275": {
+  "arch": "panel",
+  "style": "painted",
+  "wall_color": "#cfc8ba",
+  "balcony": "mixed",
+  "insulated": 0.35
+ },
+ "w226514318": {
+  "arch": "brick",
+  "style": "pink",
+  "insulated": 0.45,
+  "balcony": "mixed"
+ },
+ "w313024963": {
+  "arch": "brick",
+  "insulated": 0.45,
+  "balcony": "open"
+ },
+ "w226514336": {
+  "arch": "modern",
+  "base": "clinker"
+ },
+ "w313024886": {
+  "arch": "brick",
+  "shops": true
+ },
+ "w1168932105": {
+  "arch": "brick",
+  "shops": true,
+  "insulated": 0.45
+ },
+ "w313024892": {
+  "arch": "modern",
+  "shops": true
+ },
+ "w313024973": {
+  "arch": "brick",
+  "shops": true,
+  "balcony": "mixed",
+  "insulated": 0.4
+ },
+ "w312676994": {
+  "arch": "retail",
+  "style": "pavilion",
+  "shops": true
+ },
+ "w313025377": {
+  "arch": "retail",
+  "style": "block",
+  "shops": true
+ },
+ "w313025367": {
+  "arch": "brick",
+  "insulated": 0.45,
+  "balcony": "open"
+ },
+ "w313024932": {
+  "arch": "brick",
+  "insulated": 0.45,
+  "balcony": "open"
+ },
+ "w313024874": {
+  "arch": "brick",
+  "insulated": 0.3
+ },
+ "w1394379416": {
+  "arch": "utility",
+  "style": "construction"
+ },
+ "m1781518641": {
+  "arch": "utility",
+  "style": "garage"
+ },
+ "m1785218663": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "m1791718688": {
+  "arch": "utility",
+  "style": "shed"
+ },
+ "w313024877": {
+  "arch": "house",
+  "style": "plaster",
+  "roof": "gabled"
+ }
+}

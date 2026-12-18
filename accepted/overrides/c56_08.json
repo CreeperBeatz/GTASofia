@@ -1,0 +1,13 @@
+{
+  "_comment": "Workshop row on the gravel service road. The shared utility 'hall' gives six of these sheds a sawtooth roof that renders broken (scattered thin plates, gaps - see review.json), so the roofs are pinned to flat / gable. The three 1990s shed-houses classified as 'house' are re-archetyped to utility sheds/garages. Colours kept in the dusty concrete palette.",
+  "w221456479": {"roof": "flat", "wall_color": "#b0aca0"},
+  "w221456478": {"roof": "gable", "wall_color": "#9d9a92"},
+  "w167326967": {"roof": "flat", "wall_color": "#bcb7aa"},
+  "w221456585": {"roof": "flat", "wall_color": "#c4bda9"},
+  "w221456704": {"roof": "gable", "wall_color": "#b3aea2"},
+  "w221456387": {"roof": "flat", "wall_color": "#a8a49a"},
+  "w221456751": {"wall_color": "#b6b1a4"},
+  "m2954620066": {"arch": "utility", "style": "shed", "wall_color": "#86755f"},
+  "m2941420093": {"arch": "utility", "style": "garage"},
+  "m2942020107": {"arch": "utility", "style": "shed", "wall_color": "#7c6a54"}
+}

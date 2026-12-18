@@ -1,0 +1,23 @@
+{
+"w295053824": {
+"window": "dark",
+"shops": true,
+"insulated": 1.0
+},
+"w313024883": {
+"wall_color": "#d1cfc9",
+"window": "white",
+"shops": true,
+"insulated": 1.0
+},
+"w313024882": {
+"wall_color": "#d3d3cb",
+"window": "white",
+"shops": true
+},
+"w498626918": {
+"balcony": "none",
+"window": "dark",
+"shops": true
+}
+}

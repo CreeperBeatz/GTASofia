@@ -1,0 +1,11 @@
+{
+  "w1211017237": {"arch": "modern", "style": "box", "wall_color": "#e0d3b4", "wall_color2": "#ece9e1", "accent": "#84878a", "window": "white", "balcony": "glazed", "base": "stone"},
+  "w405935172": {"arch": "modern", "style": "cream", "wall_color": "#d9cdb2", "wall_color2": "#e8e2d2", "accent": "#b5825a", "window": "brown", "balcony": "mixed", "base": "clinker", "roof": "flat"},
+  "w174749218": {"arch": "modern", "style": "sage", "wall_color": "#cfc3a6", "accent": "#93a08e", "window": "dark", "balcony": "open", "base": "clinker"},
+  "w166217671": {"style": "cream", "wall_color": "#d9cdb2", "accent": "#9c5348", "window": "white", "balcony": "mixed"},
+  "w313435251": {"style": "box", "wall_color": "#ece9e1", "window": "dark", "balcony": "glazed"},
+  "w166217033": {"style": "cream", "wall_color": "#e8e2d2", "window": "white", "balcony": "open"},
+  "w166215072": {"style": "box", "wall_color2": "#d9cdb2", "window": "brown", "balcony": "glazed"},
+  "w405934738": {"style": "sage", "wall_color": "#ddd3bf", "accent": "#b5825a", "balcony": "mixed"},
+  "w166216521": {"style": "mansard", "wall_color": "#e0d3b4", "roof": "mansard", "window": "white"}
+}

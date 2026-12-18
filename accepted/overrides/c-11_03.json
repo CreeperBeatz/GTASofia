@@ -1,0 +1,8 @@
+{
+  "w176769909": {"wall_color": "#e2d4b0", "roof": "hipped", "window": "white"},
+  "w176769916": {"shops": true, "wall_color": "#cfd3cd", "window": "brown"},
+  "w442672525": {"wall_color": "#d9bd7c", "roof": "gabled"},
+  "w442672504": {"wall_color": "#cfc9bc", "roof": "gabled"},
+  "m1612319027": {"wall_color": "#d3b49c", "roof": "gabled"},
+  "w434822538": {"wall_color": "#c9c4b6", "roof": "gabled"}
+}

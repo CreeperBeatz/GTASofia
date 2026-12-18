@@ -1,0 +1,16 @@
+{
+  "_comment": "c20_11: the NDK admin tower and the Mali NDK slab get office stone/ribbon styles; the 1930s brick row on bul. Vitosha gets window and plaster variety.",
+
+  "w251833783": {"arch": "office", "style": "stone", "wall_color": "#c9c0a8", "roof_color": "#7a828a"},
+  "w166213058": {"arch": "office", "style": "ribbon", "wall_color": "#cfc7b2", "shops": true},
+  "w299379267": {"arch": "office", "style": "ribbon", "wall_color": "#c6bda6"},
+  "w502268572": {"arch": "office", "style": "stone", "wall_color": "#c4bda9"},
+
+  "w692485589": {"window": "brown"},
+  "w692526539": {"window": "white"},
+  "w303636619": {"window": "brown", "insulated": 0.3},
+  "w303636620": {"wall_color": "#d7b6ad"},
+  "w303636616": {"window": "white"},
+  "w299379263": {"window": "dark"},
+  "w502268571": {"insulated": 0.25}
+}

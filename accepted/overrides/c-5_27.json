@@ -1,0 +1,17 @@
+{
+  "w178662686": {
+    "arch": "modern",
+    "wall_color": "#efe9dc",
+    "wall_color2": "#c9d4da",
+    "accent": "#8c8f92",
+    "balcony": "glazed",
+    "window": "brown",
+    "roof": "flat",
+    "insulated": 0.3
+  },
+  "w26666343": {
+    "arch": "house",
+    "wall_color": "#e6dcc4",
+    "roof": "hipped"
+  }
+}

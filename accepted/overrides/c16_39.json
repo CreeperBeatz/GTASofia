@@ -1,0 +1,13 @@
+{
+  "w70107210": {"arch": "panel", "style": "painted", "wall_color": "#e6dcc4", "roof": "flat", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w70215378": {"arch": "panel", "style": "painted", "wall_color": "#d8ad7e", "roof": "flat", "balcony": "open", "insulated": 0.25, "window": "white"},
+  "w70107309": {"style": "painted", "wall_color": "#e0cfa0", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w70107310": {"style": "painted", "wall_color": "#cfc9bc", "balcony": "open", "insulated": 0.2, "window": "white"},
+  "w70107311": {"style": "painted", "wall_color": "#e2c98a", "balcony": "mixed", "insulated": 0.35, "window": "white"},
+  "w70107449": {"style": "painted", "wall_color": "#cd9f7c", "balcony": "mixed", "insulated": 0.25, "window": "brown"},
+  "w70107450": {"style": "painted", "wall_color": "#c3ccd2", "balcony": "open", "insulated": 0.3, "window": "white"},
+  "w70107455": {"style": "painted", "wall_color": "#b7c7a8", "balcony": "mixed", "insulated": 0.2, "window": "white"},
+  "w70107457": {"style": "painted", "wall_color": "#ece6d6", "balcony": "open", "insulated": 0.3, "window": "white"},
+  "w70107451": {"style": "bare", "wall_color": "#b7b2a6", "accent": "#9a968c", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w70107448": {"style": "painted", "wall_color": "#c2bcae", "balcony": "glazed", "insulated": 0.5, "window": "white"}
+}

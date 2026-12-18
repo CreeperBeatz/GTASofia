@@ -1,0 +1,7 @@
+{
+  "w167325525": {"wall_color": "#c7c0b0", "insulated": 0.3, "balcony": "mixed"},
+  "w167325532": {"wall_color": "#d1cbbc", "insulated": 0.85, "balcony": "glazed"},
+  "w167325533": {"wall_color": "#cac5b7", "insulated": 0.2, "balcony": "mixed"},
+  "w167325538": {"wall_color": "#b9b3a3", "insulated": 0.45, "balcony": "open"},
+  "w409610584": {"arch": "utility", "style": "garage", "wall_color": "#b0aca0", "roof_color": "#7d7466"}
+}

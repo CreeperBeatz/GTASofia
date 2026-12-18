@@ -1,0 +1,131 @@
+{
+ "w1075691863": {
+  "arch": "panel",
+  "shops": true,
+  "wall_color": "#c2bcae",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w1193322232": {
+  "arch": "brick",
+  "shops": true,
+  "wall_color": "#e0cfa0",
+  "window": "white"
+ },
+ "w166110202": {
+  "arch": "modern",
+  "shops": true,
+  "wall_color": "#ddd3bf",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w226071702": {
+  "arch": "panel",
+  "shops": true,
+  "wall_color": "#b7b2a6",
+  "insulated": 0.35,
+  "window": "brown"
+ },
+ "w226071649": {
+  "arch": "panel",
+  "wall_color": "#aeaaa0",
+  "insulated": 0.4,
+  "balcony": "glazed",
+  "window": "white"
+ },
+ "w226071550": {
+  "arch": "modern",
+  "wall_color": "#e4d5b6",
+  "window": "white",
+  "style": "cream"
+ },
+ "w1185566109": {
+  "arch": "modern",
+  "wall_color": "#e6dcc4",
+  "window": "brown"
+ },
+ "w1075693057": {
+  "arch": "modern",
+  "wall_color": "#cfc9bc",
+  "style": "cream"
+ },
+ "w1185566108": {
+  "arch": "modern",
+  "wall_color": "#ece6d6",
+  "window": "brown"
+ },
+ "w439814917": {
+  "arch": "modern",
+  "style": "cream"
+ },
+ "w439814908": {
+  "arch": "modern",
+  "style": "box",
+  "wall_color": "#e2d8c8"
+ },
+ "w1185566110": {
+  "arch": "modern",
+  "style": "sage"
+ },
+ "w226071697": {
+  "arch": "modern",
+  "wall_color": "#d9d2c3"
+ },
+ "w362863761": {
+  "arch": "modern",
+  "style": "cream",
+  "window": "white"
+ },
+ "w166110372": {
+  "arch": "modern",
+  "style": "box"
+ },
+ "w166110139": {
+  "arch": "modern",
+  "wall_color": "#cfc3a6"
+ },
+ "w1184858129": {
+  "arch": "brick",
+  "wall_color": "#d7a28c"
+ },
+ "w362863770": {
+  "arch": "brick",
+  "wall_color": "#dcc98f"
+ },
+ "w362863763": {
+  "arch": "brick",
+  "wall_color": "#c99a80"
+ },
+ "w1075693058": {
+  "arch": "modern",
+  "wall_color": "#e4d5b6"
+ },
+ "w1184854557": {
+  "arch": "modern",
+  "wall_color": "#e9dcc6",
+  "style": "cream"
+ },
+ "w1184854556": {
+  "arch": "modern",
+  "wall_color": "#c9c4b8",
+  "window": "white"
+ },
+ "w166110696": {
+  "arch": "brick",
+  "wall_color": "#b57560",
+  "window": "white"
+ },
+ "w1499708406": {
+  "arch": "retail",
+  "shops": true
+ },
+ "w362863775": {
+  "arch": "retail",
+  "shops": true
+ },
+ "w439814907": {
+  "arch": "retail",
+  "shops": true,
+  "wall_color": "#d6c8ad"
+ }
+}

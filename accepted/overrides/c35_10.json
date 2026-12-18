@@ -1,0 +1,8 @@
+{
+  "w166203598": {"arch": "retail", "style": "block", "shops": true},
+  "w166203586": {"arch": "public", "wall_color": "#c9c3b2"},
+  "w166205791": {"arch": "brick", "window": "white", "balcony": "mixed"},
+  "w166205716": {"window": "brown"},
+  "w166205723": {"window": "white", "balcony": "open"},
+  "w166205735": {"window": "dark", "balcony": "open"}
+}

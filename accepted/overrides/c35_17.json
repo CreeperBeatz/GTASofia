@@ -1,0 +1,18 @@
+{
+  "w299116007": {"wall_color": "#e4d5b6", "shops": true},
+  "w1149362544": {"wall_color": "#e9dcc6"},
+  "w306315915": {"style": "hotel", "wall_color": "#c9d4da", "window": "dark"},
+  "w166214681": {"wall_color": "#d8ad7e", "window": "brown"},
+  "w166216746": {"wall_color": "#cd9f7c", "window": "brown"},
+  "w166216744": {"wall_color": "#b7b2a6", "balcony": "mixed"},
+  "w299101364": {"wall_color": "#e0cfa0"},
+  "w288062487": {"wall_color": "#aeaaa0", "balcony": "mixed", "insulated": 0.35},
+  "w299093813": {"wall_color": "#cfc9bc", "window": "dark", "insulated": 0.2},
+  "w166216885": {"wall_color": "#b5b5b0", "balcony": "glazed"},
+  "w299093817": {"arch": "house", "wall_color": "#ece6d6", "roof": "gabled"},
+  "w299093808": {"arch": "house", "wall_color": "#e2c98a", "roof": "gabled"},
+  "w299098158": {"wall_color": "#ddb9a4", "window": "brown"},
+  "w299093816": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled"},
+  "w299093810": {"wall_color": "#cfc9bc", "window": "dark"},
+  "w299093809": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled"}
+}

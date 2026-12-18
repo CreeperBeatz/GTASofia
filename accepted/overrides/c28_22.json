@@ -1,0 +1,49 @@
+{
+  "w304882195": {
+    "arch": "brick",
+    "height": 16.0,
+    "wall_color": "#d8bd85",
+    "roof": "hipped",
+    "roof_color": "#96543c"
+  },
+  "w304882197": {
+    "arch": "brick",
+    "wall_color": "#c8a76e",
+    "roof": "hipped"
+  },
+  "w538850271": {
+    "arch": "brick",
+    "height": 22.0,
+    "wall_color": "#e3ddd0",
+    "roof": "flat"
+  },
+  "w538850255": {
+    "arch": "modern",
+    "style": "box",
+    "height": 21.0,
+    "roof": "flat"
+  },
+  "w1193511347": {
+    "arch": "modern",
+    "style": "cream",
+    "roof": "flat"
+  },
+  "w362862260": {
+    "arch": "modern",
+    "style": "box",
+    "roof": "flat"
+  },
+  "w304882193": {
+    "arch": "modern",
+    "style": "cream",
+    "roof": "flat"
+  },
+  "w304882194": {
+    "arch": "modern",
+    "style": "sage",
+    "roof": "flat"
+  },
+  "w519116874": {
+    "shops": false
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "w166111928": {"insulated": 0.9, "window": "white"},
+  "w166111930": {"insulated": 0.15, "window": "brown"},
+  "w166111940": {"arch": "panel", "insulated": 0.5},
+  "w166110091": {"arch": "retail", "style": "eat", "shops": false},
+  "w166110207": {"style": "ribbon"},
+  "w223535202": {"shops": true},
+  "w166110362": {"shops": true}
+}

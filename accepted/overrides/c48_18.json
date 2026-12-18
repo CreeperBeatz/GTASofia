@@ -1,0 +1,12 @@
+{
+  "w166204640": {"arch": "office", "style": "ribbon", "wall_color": "#b9b5aa", "window": "dark"},
+  "w391991687": {"doors": true, "wall_color": "#b9b5aa"},
+  "w166204654": {"wall_color": "#b0aca0", "roof_color": "#7d8288"},
+  "w166204214": {"style": "garage", "roof_color": "#6f7a76"},
+  "w391991982": {"style": "shed"},
+  "m2783422163": {"style": "shed"},
+  "m2783922162": {"style": "substation"},
+  "w391991978": {"style": "shed"},
+  "w391991981": {"wall_color": "#c4c0b2", "window": "brown"},
+  "w391991971": {"wall_color": "#b8ab97", "window": "dark"}
+}

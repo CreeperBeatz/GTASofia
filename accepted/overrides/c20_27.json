@@ -1,0 +1,10 @@
+{
+  "w166930649": {"wall_color": "#cfc6b0", "balcony": "glazed", "insulated": 0.45, "window": "white"},
+  "w258835512": {"wall_color": "#e2dac6", "wall_color2": "#a8764f"},
+  "r13854648": {"wall_color": "#d6d2c4", "accent": "#5f7465"},
+  "w96493834": {"roof": "hipped", "roof_color": "#9a4f3a", "wall_color": "#e3d8bd"},
+  "w96493823": {"wall_color": "#d9d4c2"},
+  "w96493826": {"wall_color": "#d4d0be"},
+  "w96493817": {"arch": "office", "style": "ribbon", "sign": "НКЖИ", "wall_color": "#cfc8b8"},
+  "w166927678": {"wall_color": "#e3d5b5"}
+}

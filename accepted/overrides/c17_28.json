@@ -1,0 +1,100 @@
+{
+  "w166929466": {
+    "arch": "panel",
+    "style": "bare",
+    "wall_color": "#b9b1a2",
+    "wall_color2": "#a69e8f",
+    "balcony": "mixed",
+    "shops": false,
+    "insulated": 0.6,
+    "window": "white",
+    "roof": "flat"
+  },
+  "w500691860": {
+    "arch": "house",
+    "wall_color": "#e0d6ba",
+    "roof": "gabled",
+    "roof_color": "#9c503a",
+    "window": "brown"
+  },
+  "w500692108": {
+    "arch": "house",
+    "wall_color": "#d3c6a4",
+    "roof": "hipped",
+    "roof_color": "#8f4a36",
+    "window": "white"
+  },
+  "w166923382": {
+    "arch": "brick",
+    "wall_color": "#d8cdb0",
+    "accent": "#b0a484",
+    "roof": "gabled",
+    "roof_color": "#96503c",
+    "balcony": "none",
+    "shops": true,
+    "window": "white"
+  },
+  "w166924966": {
+    "arch": "brick",
+    "wall_color": "#c7b48e",
+    "wall_color2": "#b3a078",
+    "roof": "flat",
+    "roof_color": "#8a8f8d",
+    "balcony": "none",
+    "shops": false,
+    "insulated": 0,
+    "window": "white",
+    "style": "workshop"
+  },
+  "w465151245": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#aba79b",
+    "roof_color": "#878c8d",
+    "roof": "flat",
+    "doors": true
+  },
+  "w465151246": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#b3aea2",
+    "roof_color": "#909595",
+    "roof": "flat",
+    "doors": true
+  },
+  "w258840550": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#b5afa1",
+    "wall_color2": "#9e988a",
+    "shops": false,
+    "canopy": true
+  },
+  "w166926023": {
+    "arch": "retail",
+    "style": "plain",
+    "wall_color": "#c5c0b2",
+    "shops": true,
+    "roof": "flat"
+  },
+  "w96493824": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#b0aca0",
+    "roof": "flat",
+    "doors": true
+  },
+  "w540525417": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#b9b5aa",
+    "roof": "flat"
+  },
+  "w779282036": {
+    "arch": "retail",
+    "style": "pavilion",
+    "wall_color": "#c9c4b5",
+    "shops": true,
+    "roof": "flat"
+  }
+}

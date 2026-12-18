@@ -1,0 +1,36 @@
+{
+ "w177091673": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#e6dcc4"
+ },
+ "w444664455": {
+  "arch": "house",
+  "roof": "hipped"
+ },
+ "w177091672": {
+  "arch": "house",
+  "roof": "gabled"
+ },
+ "w177091662": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#e0cfa0"
+ },
+ "w444664412": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#d9c9a8"
+ },
+ "w177092035": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#e8d9b8"
+ },
+ "w444664459": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#bcb7aa",
+  "roof": "gable"
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "w819355271": {"arch": "retail", "shops": true, "wall_color": "#bfc6cb", "window": "dark"},
+  "w167326988": {"arch": "retail", "shops": true, "wall_color": "#c8c2b4"},
+  "w285190575": {"arch": "retail", "shops": true, "wall_color": "#cfc8b8"},
+  "w1503595338": {"arch": "retail", "shops": true},
+  "w167327002": {"arch": "office", "wall_color": "#c5bba8", "window": "dark"}
+}

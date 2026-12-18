@@ -1,0 +1,15 @@
+{
+  "w315170038": {
+    "arch": "retail",
+    "style": "eat",
+    "shops": true,
+    "wall_color": "#d6cfc2"
+  },
+  "w166110484": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "flat",
+    "wall_color": "#b6b2a6",
+    "roof_color": "#8e9190"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "w1288923661": {"arch": "modern", "wall_color": "#e9dcc6", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1288923662": {"arch": "modern", "wall_color": "#ddd3bf", "roof": "hipped", "balcony": "none", "window": "brown"},
+  "w1288923663": {"arch": "modern", "wall_color": "#cfc3a6", "roof": "flat", "balcony": "glazed", "window": "white", "insulated": 0.25},
+  "w1288923664": {"arch": "modern", "wall_color": "#e2d8c8", "roof": "flat", "balcony": "mixed", "window": "brown"},
+  "w1288923665": {"arch": "modern", "wall_color": "#ece9e1", "roof": "hipped", "balcony": "none", "window": "white"},
+  "w1288923666": {"arch": "modern", "wall_color": "#d9d2c3", "roof": "flat", "balcony": "open", "window": "white", "insulated": 0.15},
+  "w1288923667": {"arch": "modern", "wall_color": "#e6dfcd", "roof": "hipped", "balcony": "mixed", "window": "brown"},
+  "w1288923672": {"arch": "modern", "wall_color": "#c9c4b8", "roof": "flat", "balcony": "none", "window": "white"},
+  "w1288923673": {"arch": "modern", "wall_color": "#e2d8c8", "roof": "hipped", "balcony": "glazed", "window": "brown"},
+  "w1288923675": {"arch": "modern", "wall_color": "#ddd3bf", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1288923677": {"arch": "modern", "wall_color": "#e6dfcd", "roof": "flat", "balcony": "mixed", "window": "brown"},
+  "w1288923678": {"arch": "modern", "wall_color": "#cfc3a6", "roof": "flat", "balcony": "none", "window": "white"},
+  "w1288923679": {"arch": "modern", "wall_color": "#ece9e1", "roof": "hipped", "balcony": "mixed", "window": "brown"},
+  "w171988214": {"arch": "modern", "wall_color": "#e4d5b6", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w171988201": {"arch": "house", "wall_color": "#e8d9b8", "roof": "hipped", "roof_color": "#9a4f3a"},
+  "w171339871": {"arch": "house", "wall_color": "#ece4d2", "roof": "gabled", "roof_color": "#a65a41"},
+  "w171988236": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped", "roof_color": "#8c4636"},
+  "w171988221": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "roof_color": "#9a4f3a"},
+  "w171339811": {"arch": "utility", "style": "garage", "wall_color": "#c9c2b2", "roof": "flat"},
+  "w171988545": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof_color": "#84705a"}
+}

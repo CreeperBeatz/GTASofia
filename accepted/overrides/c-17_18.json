@@ -1,0 +1,219 @@
+{
+ "w176523725": {
+  "wall_color": "#e6dcc4",
+  "window": "white"
+ },
+ "w176526902": {
+  "wall_color": "#efe8d4",
+  "window": "white"
+ },
+ "w392367525": {
+  "wall_color": "#e3d4ae",
+  "window": "white"
+ },
+ "w176526894": {
+  "wall_color": "#dcc9a0",
+  "window": "white"
+ },
+ "w392367520": {
+  "wall_color": "#e9dfc6",
+  "window": "white"
+ },
+ "w392371629": {
+  "wall_color": "#e0cfa0",
+  "window": "white",
+  "roof_color": "#8a5a44"
+ },
+ "w176526877": {
+  "wall_color": "#d3b49c",
+  "window": "white",
+  "roof_color": "#6f7a80"
+ },
+ "w176523711": {
+  "wall_color": "#cbb08e",
+  "window": "brown",
+  "roof_color": "#7d6a5c"
+ },
+ "w176523720": {
+  "wall_color": "#c4bfae",
+  "window": "white"
+ },
+ "w176526897": {
+  "wall_color": "#d6c3b0",
+  "window": "white"
+ },
+ "w176526887": {
+  "wall_color": "#c9b896",
+  "window": "brown"
+ },
+ "w392368110": {
+  "wall_color": "#cbb08e",
+  "window": "white",
+  "roof": "flat"
+ },
+ "w392367524": {
+  "wall_color": "#e0cfa0",
+  "window": "white"
+ },
+ "w392367522": {
+  "wall_color": "#cfa98f",
+  "window": "brown"
+ },
+ "w176523723": {
+  "wall_color": "#d9c9a8",
+  "window": "white"
+ },
+ "w176523722": {
+  "wall_color": "#b8ab97",
+  "window": "brown"
+ },
+ "w392372081": {
+  "wall_color": "#d3b49c",
+  "window": "brown"
+ },
+ "w392372079": {
+  "wall_color": "#c4bfae",
+  "window": "white"
+ },
+ "w392368112": {
+  "wall_color": "#d6c3b0",
+  "window": "brown"
+ },
+ "w176523712": {
+  "wall_color": "#cbb08e",
+  "window": "white"
+ },
+ "w392371638": {
+  "wall_color": "#e0cfa0",
+  "window": "white"
+ },
+ "w392371626": {
+  "wall_color": "#e6dcc4",
+  "window": "white",
+  "shops": true,
+  "arch": "house"
+ },
+ "w392371641": {
+  "wall_color": "#d9c9a8",
+  "window": "brown"
+ },
+ "w392371630": {
+  "wall_color": "#cfa98f",
+  "window": "white"
+ },
+ "w392370738": {
+  "wall_color": "#c9b896",
+  "window": "brown"
+ },
+ "w392371624": {
+  "wall_color": "#d3b49c",
+  "window": "white"
+ },
+ "w392370740": {
+  "wall_color": "#c4bfae",
+  "window": "brown"
+ },
+ "w392371634": {
+  "wall_color": "#e8e2d0",
+  "window": "brown",
+  "wall_color2": "#c8bda6",
+  "roof": "flat"
+ },
+ "w392371642": {
+  "wall_color": "#d8cfc0",
+  "window": "brown",
+  "wall_color2": "#b8ab97",
+  "roof": "hipped"
+ },
+ "w392370730": {
+  "wall_color": "#e0d6bd",
+  "window": "brown",
+  "roof": "hipped"
+ },
+ "w392371242": {
+  "wall_color": "#cfd2c8",
+  "window": "brown"
+ },
+ "w176523706": {
+  "wall_color": "#d9c9a8"
+ },
+ "w542505600": {
+  "wall_color": "#cbb08e"
+ },
+ "m1486422082": {
+  "wall_color": "#e0cfa0"
+ },
+ "m1484822104": {
+  "wall_color": "#d3b49c"
+ },
+ "m1485622112": {
+  "wall_color": "#c4bfae"
+ },
+ "w392370726": {
+  "wall_color": "#e6dcc4"
+ },
+ "m1487922199": {
+  "wall_color": "#cfa98f"
+ },
+ "w1317398914": {
+  "wall_color": "#d6c3b0"
+ },
+ "w392371628": {
+  "wall_color": "#c9b896"
+ },
+ "w392367516": {
+  "wall_color": "#d9c9a8"
+ },
+ "w392371635": {
+  "wall_color": "#e0cfa0"
+ },
+ "w392368111": {
+  "wall_color": "#cbb08e"
+ },
+ "w176523717": {
+  "wall_color": "#d3b49c"
+ },
+ "w176523718": {
+  "wall_color": "#c4bfae",
+  "roof": "flat"
+ },
+ "w392367515": {
+  "wall_color": "#e6dcc4"
+ },
+ "w392367517": {
+  "wall_color": "#d6c3b0"
+ },
+ "w392371631": {
+  "wall_color": "#cfa98f"
+ },
+ "w392371633": {
+  "wall_color": "#c9b896"
+ },
+ "w392371639": {
+  "wall_color": "#d9c9a8"
+ },
+ "w392370717": {
+  "wall_color": "#cbb08e"
+ },
+ "w392371627": {
+  "wall_color": "#e0cfa0"
+ },
+ "w542505608": {
+  "wall_color": "#d3b49c"
+ },
+ "w392371623": {
+  "wall_color": "#dcc9a0",
+  "window": "white",
+  "style": "chitalishte"
+ },
+ "w1317398912": {
+  "wall_color": "#c9a878",
+  "roof": "gabled",
+  "roof_color": "#9a4f3a"
+ },
+ "w1317398911": {
+  "arch": "retail",
+  "shops": true,
+  "wall_color": "#d8d4c6"
+ }
+}

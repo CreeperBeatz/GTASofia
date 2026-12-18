@@ -1,0 +1,5 @@
+{
+  "w166110189": {"arch": "office", "style": "ribbon", "wall_color": "#cfc9bc", "shops": true, "canopy": true, "roof": "flat"},
+  "w431978986": {"arch": "retail", "style": "eat", "wall_color": "#e0d9c6", "accent": "#a4543e", "shops": true, "roof": "flat"},
+  "w431978981": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"}
+}

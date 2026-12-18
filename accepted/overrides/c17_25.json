@@ -1,0 +1,20 @@
+{
+  "w493468073": {"wall_color": "#c69070", "accent": "#e7dec8", "balcony": "mixed", "window": "brown", "roof": "flat", "insulated": 0.35, "shops": true},
+  "w439067079": {"wall_color": "#d7c5a1", "accent": "#a9705a", "balcony": "mixed", "window": "brown", "roof": "flat", "insulated": 0.2},
+  "w439064670": {"wall_color": "#c99274", "accent": "#e8dfc9", "balcony": "glazed", "window": "brown", "roof": "flat", "insulated": 0.3},
+  "w493471134": {"wall_color": "#c08a6c", "accent": "#e5dcc4", "balcony": "open", "window": "brown", "roof": "flat"},
+  "w439067048": {"wall_color": "#cf9c7e", "accent": "#e9e0ca", "balcony": "mixed", "window": "brown", "roof": "flat"},
+  "w439067056": {"arch": "brick", "wall_color": "#d5c39f", "accent": "#a9705a", "balcony": "mixed", "window": "brown", "roof": "flat"},
+  "w682240333": {"wall_color": "#d9d3c4", "wall_color2": "#a29a8b", "balcony": "mixed", "window": "white", "roof": "flat"},
+  "w493471135": {"wall_color": "#cfc8b6", "wall_color2": "#98917f", "balcony": "glazed", "window": "brown", "roof": "flat", "shops": true},
+  "w439067023": {"wall_color": "#dcd5c3", "wall_color2": "#a49d8e", "accent": "#736c5d", "balcony": "mixed", "window": "white", "roof": "flat", "shops": true},
+  "w439064728": {"wall_color": "#c8c2b0", "wall_color2": "#948d7d", "balcony": "mixed", "window": "dark", "roof": "flat", "shops": true},
+  "w439064732": {"wall_color": "#d6cfbe", "wall_color2": "#9e9787", "balcony": "mixed", "window": "white", "roof": "flat"},
+  "w439064734": {"wall_color": "#d2cbba", "wall_color2": "#9a9384", "balcony": "mixed", "window": "brown", "roof": "flat"},
+  "w166929051": {"wall_color": "#b4ab9a", "wall_color2": "#a09786", "balcony": "mixed", "window": "brown", "insulated": 0.4, "style": "renovated"},
+  "w166929167": {"wall_color": "#aba392", "wall_color2": "#968e7d", "balcony": "mixed", "window": "brown", "insulated": 0.2, "style": "bare"},
+  "w166928866": {"wall_color": "#b7ad9c", "wall_color2": "#a39a88", "balcony": "mixed", "window": "brown", "shops": true, "insulated": 0.3},
+  "w128816311": {"wall_color": "#b0a795", "wall_color2": "#9c9382", "balcony": "mixed", "window": "brown", "insulated": 0.45, "style": "renovated"},
+  "w166928757": {"style": "painted", "wall_color": "#c6bfae", "wall_color2": "#8f887a", "window": "white", "balcony": "mixed", "insulated": 0.6},
+  "w439067089": {"wall_color": "#dccdaa", "roof_color": "#9a4f3a"}
+}

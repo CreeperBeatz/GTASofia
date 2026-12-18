@@ -1,0 +1,26 @@
+{
+  "w167325871": {
+    "style": "bare",
+    "wall_color": "#b3ada1",
+    "insulated": 0.3,
+    "balcony": "mixed",
+    "window": "white"
+  },
+  "w175053390": {
+    "style": "bare",
+    "wall_color": "#c4bdad",
+    "insulated": 0.5,
+    "balcony": "mixed",
+    "window": "white",
+    "shops": true
+  },
+  "w1530700560": {
+    "style": "painted",
+    "wall_color": "#e6dfcf",
+    "accent": "#7a8894",
+    "insulated": 1.0,
+    "balcony": "mixed",
+    "window": "white",
+    "roof_color": "#8b8a86"
+  }
+}

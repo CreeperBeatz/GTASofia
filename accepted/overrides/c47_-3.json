@@ -1,0 +1,5 @@
+{
+  "w166109686": {"arch": "office", "style": "ribbon", "shops": true, "wall_color": "#c9c4b8"},
+  "w223684207": {"arch": "office", "style": "stone", "shops": true, "wall_color": "#b9b3a4"},
+  "w191143859": {"arch": "office", "style": "hotel", "canopy": true, "flags": false, "wall_color": "#d8cdb4"}
+}

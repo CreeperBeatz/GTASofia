@@ -1,0 +1,26 @@
+{
+  "w167325098": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "flat",
+    "wall_color": "#b3aea2",
+    "roof_color": "#6f7a76",
+    "doors": true
+  },
+  "w392862121": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "wall_color": "#c9c2b2",
+    "roof_color": "#7d7466",
+    "doors": true
+  },
+  "w392862106": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "flat",
+    "wall_color": "#c4bda9",
+    "roof_color": "#5f6a6e",
+    "doors": true
+  }
+}

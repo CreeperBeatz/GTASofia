@@ -1,0 +1,5 @@
+{
+  "w722513138": {"arch": "utility", "style": "garage", "wall_color": "#c6c2b4", "roof_color": "#7b8083", "doors": true},
+  "w224324902": {"arch": "office", "style": "stone", "sign": "Митвас", "wall_color": "#c9bfa2"},
+  "w336056761": {"arch": "utility", "wall_color": "#aeaba1", "roof_color": "#7e8385"}
+}

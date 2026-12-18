@@ -1,0 +1,11 @@
+{
+  "w468559610": {"arch": "office", "style": "curtain", "sign": "Datecs", "shops": true, "wall_color": "#d8d4ca", "roof_color": "#8b8f8d"},
+  "w167326531": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof_color": "#7d7466"},
+  "w468559609": {"arch": "utility", "style": "shed", "roof_color": "#71787a"},
+  "m2943217836": {"arch": "utility", "style": "garage"},
+  "w167326768": {"style": "hall", "roof_color": "#6f7a76"},
+  "w167326782": {"style": "hall", "roof_color": "#71787a", "wall_color": "#bcb7aa"},
+  "w167326665": {"style": "shed"},
+  "w1420327203": {"shops": true, "wall_color": "#c9c2b2"},
+  "w221314025": {"style": "hall"}
+}

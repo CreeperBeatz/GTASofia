@@ -1,0 +1,33 @@
+{
+  "_comment": "c06_34: NW industrial/warehouse cluster (utility halls, garages, carport), 1999 twin flats as modern, house colony lime-wash + tile roofs.",
+
+  "w1289072433": {"arch": "modern", "wall_color": "#e6dfcd", "accent": "#a85a44", "balcony": "mixed", "window": "white", "roof": "flat", "roof_color": "#8b8a86"},
+  "w1289002084": {"arch": "modern", "wall_color": "#d9d2c3", "accent": "#93a08e", "balcony": "open", "window": "brown", "roof": "flat", "roof_color": "#77766f"},
+
+  "w166925419": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b0aa9c", "roof_color": "#5f6a6e"},
+  "m1948725239": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#a8a49a", "roof_color": "#909595"},
+  "w166926149": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#c4bda9", "roof_color": "#9a9c96"},
+  "w182521671": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b9b5aa", "roof_color": "#878c8d"},
+  "w182521674": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#9d9a92", "roof_color": "#84705a"},
+  "w166922914": {"arch": "utility", "style": "hall", "roof": "mono", "wall_color": "#b3aea2", "roof_color": "#71787a"},
+  "w182521673": {"arch": "utility", "style": "garage", "roof": "flat", "wall_color": "#cfc8b8", "roof_color": "#93989a"},
+  "w1289001999": {"arch": "utility", "style": "garage", "roof": "flat", "wall_color": "#bcb7aa", "roof_color": "#878c8d"},
+  "w674721366": {"arch": "utility", "style": "carport", "roof_color": "#c8cbcc"},
+  "m1950925224": {"arch": "utility", "style": "shed", "wall_color": "#a8a49a", "roof_color": "#6f7a76"},
+
+  "m1943525218": {"arch": "retail", "wall_color": "#d6c8ad"},
+  "w182521668": {"arch": "retail", "wall_color": "#cbc9bc"},
+  "w1289002001": {"arch": "retail", "wall_color": "#c3c9c2"},
+
+  "w1289002002": {"arch": "house", "wall_color": "#ece4d2", "roof": "gabled", "roof_color": "#9a5a44", "window": "brown"},
+  "w1289053445": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled"},
+  "w1289053447": {"arch": "house", "wall_color": "#d9bd7c", "roof": "gabled", "roof_color": "#8f5641"},
+  "w1289002041": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled"},
+  "w1289002042": {"arch": "house", "wall_color": "#f0ebdc", "roof": "gabled", "window": "white"},
+  "w1289002044": {"arch": "house", "wall_color": "#e8d9b8", "roof": "gabled", "roof_color": "#7d8288"},
+  "w1289001997": {"arch": "house", "wall_color": "#cbb08e", "roof": "gabled"},
+  "w532600777": {"arch": "house", "wall_color": "#d3b49c", "roof": "gabled", "roof_color": "#6f7a80"},
+  "w1289001998": {"arch": "house", "wall_color": "#c4c0b2", "roof": "gabled"},
+  "w1289002081": {"arch": "house", "wall_color": "#b8ab97", "roof": "gabled", "roof_color": "#6f7a80"},
+  "w531554301": {"arch": "house", "wall_color": "#e8e2d2", "roof": "gabled", "window": "white"}
+}

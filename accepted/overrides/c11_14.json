@@ -1,0 +1,9 @@
+{
+  "_comment": "Mokrenski проход edge of Park Mokrenski prom. 1990s low-rise flats among 1930s village houses; 'Сграда 5' is an old warehouse by the park, not a house.",
+  "w167323832": {"arch": "modern", "wall_color": "#ddd3bf", "wall_color2": "#b5523f", "balcony": "mixed", "window": "brown", "insulated": 0.2},
+  "w167324261": {"arch": "modern", "wall_color": "#e2d8c8", "accent": "#8c8f92", "balcony": "glazed", "window": "white", "insulated": 0.2},
+  "w312433162": {"arch": "house", "wall_color": "#e0d5b8", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"},
+  "w312433163": {"arch": "house", "wall_color": "#cdb3a0", "roof": "hipped", "roof_color": "#a65a41", "window": "white"},
+  "w312433166": {"arch": "modern", "wall_color": "#ece9e1", "accent": "#5f6468", "balcony": "glazed", "window": "dark"},
+  "w586525356": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof_color": "#5f6a6e", "roof": "gable", "doors": true}
+}

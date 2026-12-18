@@ -1,0 +1,10 @@
+{
+  "w277056394": {"arch": "retail", "style": "pavilion", "wall_color": "#c9c2b0", "shops": true},
+  "w1313689734": {"arch": "retail", "style": "eat", "wall_color": "#d8c8a8"},
+  "w1313689735": {"arch": "retail", "style": "pavilion", "wall_color": "#cfc9bc", "shops": true},
+  "w438468755": {"wall_color": "#d9c9a8", "roof": "hipped"},
+  "w166110635": {"sign": "Teletek"},
+  "w471971347": {"wall_color": "#c3c9c2"},
+  "w166110042": {"style": "hall", "roof": "gable"},
+  "w166110375": {"style": "hall", "roof": "gable"}
+}

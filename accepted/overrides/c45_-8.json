@@ -1,0 +1,14 @@
+{
+  "w166111994": {"arch": "tower", "style": "bare", "balcony": "open"},
+  "w1153487429": {"arch": "panel", "style": "bare", "balcony": "open", "insulated": 0.15},
+  "w223538238": {"arch": "office", "style": "ribbon"},
+  "w223538594": {"arch": "office", "style": "hotel"},
+  "w585201193": {"arch": "utility", "style": "hall"},
+  "w609031382": {"arch": "utility", "style": "shed"},
+  "m2726816878": {"arch": "utility", "style": "garage"},
+  "m2735816871": {"arch": "utility", "style": "garage"},
+  "m2728016875": {"arch": "utility", "style": "garage"},
+  "w223538387": {"arch": "retail", "style": "block"},
+  "w166110268": {"arch": "retail", "style": "pavilion"},
+  "w166110528": {"arch": "retail", "style": "pavilion"}
+}

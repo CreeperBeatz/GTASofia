@@ -1,0 +1,6 @@
+{
+  "w1502397947": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b6b2a6", "roof_color": "#9aa0a2"},
+  "w421887883": {"roof": "gable", "wall_color": "#b3aea2", "roof_color": "#a2a6a6"},
+  "w408746062": {"roof": "gable", "wall_color": "#b0aca0", "doors": false},
+  "w167326663": {"style": "shed", "wall_color": "#9d9a92", "roof_color": "#6f7a76"}
+}

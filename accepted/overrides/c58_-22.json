@@ -1,0 +1,159 @@
+{
+ "_comment": "c58_-22 Gorublyane south. Лазар Плачков 14 (w176032182) is a 3-floor 1990s block wrongly typed utility by cad use=180 -> arch house, cream plaster. Schools: aged white plaster. Era split per house.py doc: pre-1975 lime-wash cream/ochre + red-brown tile; 1975+ greyer sun-faded + grey-brown roof. Neighbouring houses never the same colour.",
+ "w176032182": {
+  "arch": "house",
+  "wall_color": "#c8b6a4",
+  "roof": "gabled",
+  "roof_color": "#726b62",
+  "window": "white"
+ },
+ "w176032243": {
+  "wall_color": "#ddd8ca",
+  "roof_color": "#8d897d"
+ },
+ "w176032261": {
+  "wall_color": "#d6d2c4",
+  "roof_color": "#8a867a"
+ },
+ "w219403942": {
+  "wall_color": "#e4dfd2"
+ },
+ "w219403949": {
+  "wall_color": "#e4dfd2"
+ },
+ "w436635058": {
+  "wall_color": "#e4dfd2"
+ },
+ "w175981289": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled",
+  "roof_color": "#77584c",
+  "window": "brown"
+ },
+ "w175981303": {
+  "wall_color": "#c4c0b2",
+  "roof": "gabled",
+  "roof_color": "#6e6a64",
+  "window": "white"
+ },
+ "w175981312": {
+  "wall_color": "#d9c9a8",
+  "roof": "gabled",
+  "roof_color": "#7b5c4f",
+  "window": "white"
+ },
+ "w175981314": {
+  "wall_color": "#e0cfa0",
+  "roof": "gabled",
+  "roof_color": "#72554b",
+  "window": "white"
+ },
+ "w1491072100": {
+  "wall_color": "#c8b6a4",
+  "roof": "gabled",
+  "roof_color": "#7b5c4f",
+  "window": "white"
+ },
+ "w1491072101": {
+  "wall_color": "#e0cfa0",
+  "roof": "gabled",
+  "roof_color": "#77584c",
+  "window": "brown"
+ },
+ "w176032132": {
+  "wall_color": "#b8ab97",
+  "roof": "gabled",
+  "roof_color": "#726b62",
+  "window": "dark"
+ },
+ "w176032147": {
+  "wall_color": "#c4c0b2",
+  "roof": "gabled",
+  "roof_color": "#6e6a64",
+  "window": "white"
+ },
+ "w176032184": {
+  "wall_color": "#d9c9a8",
+  "roof": "gabled",
+  "roof_color": "#6d564d",
+  "window": "white"
+ },
+ "w176032191": {
+  "wall_color": "#cfc8b8",
+  "roof": "gabled",
+  "roof_color": "#6e6a64",
+  "window": "dark"
+ },
+ "w176032247": {
+  "wall_color": "#c4bda9",
+  "roof": "gabled",
+  "roof_color": "#726b62",
+  "window": "white"
+ },
+ "w176032257": {
+  "wall_color": "#aca89e",
+  "roof": "gabled",
+  "roof_color": "#75706a",
+  "window": "white"
+ },
+ "w219403834": {
+  "wall_color": "#f0ebdc",
+  "roof": "gabled",
+  "roof_color": "#77584c",
+  "window": "white"
+ },
+ "w219403884": {
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "roof_color": "#72554b",
+  "window": "brown"
+ },
+ "w409627789": {
+  "wall_color": "#d6c3b0",
+  "roof": "gabled",
+  "roof_color": "#77584c",
+  "window": "white"
+ },
+ "w409627794": {
+  "wall_color": "#c9c2b2",
+  "roof": "gabled",
+  "roof_color": "#7f786a",
+  "window": "dark"
+ },
+ "w409627798": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled",
+  "roof_color": "#7e6052",
+  "window": "brown"
+ },
+ "w409627814": {
+  "wall_color": "#f0ebdc",
+  "roof": "gabled",
+  "roof_color": "#7e6052",
+  "window": "white"
+ },
+ "m2987314073": {
+  "wall_color": "#b9b5aa",
+  "roof": "gabled",
+  "roof_color": "#726b62",
+  "window": "dark"
+ },
+ "w436635054": {
+  "wall_color": "#e2d8c2",
+  "roof": "gabled",
+  "roof_color": "#7b5c4f",
+  "window": "white"
+ },
+ "w436635057": {
+  "wall_color": "#d9cdb2",
+  "roof": "gabled",
+  "roof_color": "#77584c",
+  "window": "brown"
+ },
+ "w436635080": {
+  "wall_color": "#cbb08e",
+  "roof": "gabled",
+  "roof_color": "#726b62",
+  "window": "white"
+ }
+}

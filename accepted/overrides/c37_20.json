@@ -1,0 +1,20 @@
+{
+  "w166929373": {"arch": "panel", "wall_color": "#c5beb3", "accent": "#7a8894", "balcony": "mixed", "window": "white", "insulated": 0.4, "roof": "flat"},
+  "w435870579": {"arch": "panel", "wall_color": "#aeaaa0", "balcony": "open", "window": "white", "insulated": 0.25, "roof": "flat"},
+  "w166929417": {"arch": "panel", "wall_color": "#b5b5b0", "accent": "#8a5a44", "balcony": "mixed", "window": "brown", "insulated": 0.2, "roof": "flat"},
+  "w1274185968": {"arch": "panel", "wall_color": "#c2bcae", "balcony": "open", "window": "brown", "insulated": 0.15, "roof": "flat"},
+  "w1274185971": {"arch": "brick", "wall_color": "#aa6a52", "balcony": "open", "window": "white", "roof": "flat"},
+  "w1274185972": {"arch": "brick", "wall_color": "#c99a80", "balcony": "open", "window": "white", "roof": "flat"},
+  "w1488396840": {"arch": "brick", "wall_color": "#d3b49c", "accent": "#e3ddca", "balcony": "mixed", "window": "white", "roof": "flat"},
+  "w269202902": {"arch": "modern", "wall_color": "#e6e0d0", "accent": "#84878a", "balcony": "glazed", "window": "dark"},
+  "w269202905": {"arch": "modern", "wall_color": "#e2d8c8", "accent": "#a85a44", "balcony": "mixed", "window": "white"},
+  "w301554362": {"arch": "modern", "wall_color": "#ddd3bf", "accent": "#5c6165", "balcony": "glazed", "window": "dark"},
+  "w301554364": {"arch": "panel", "wall_color": "#cfc9bc", "balcony": "mixed", "window": "white", "insulated": 0.3, "roof": "flat"},
+  "w301554365": {"arch": "modern", "wall_color": "#e4d5b6", "accent": "#93a08e", "balcony": "mixed", "window": "white"},
+  "w301554366": {"arch": "modern", "wall_color": "#cfc3a6", "accent": "#b5825a", "balcony": "open", "window": "white"},
+  "w115134423": {"arch": "retail", "shops": true, "wall_color": "#cbc9bc"},
+  "w435869826": {"arch": "public", "wall_color": "#e6dcc4", "accent": "#c9784a", "roof": "flat"},
+  "w435869827": {"arch": "public", "wall_color": "#e8d3a0", "accent": "#7a8894", "roof": "flat"},
+  "w301554363": {"arch": "utility", "style": "garage", "roof": "flat"},
+  "w435876904": {"arch": "utility", "style": "garage", "roof": "flat"}
+}

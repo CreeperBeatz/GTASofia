@@ -1,0 +1,6 @@
+{
+  "w167325345": {"wall_color": "#b6b1a5", "style": "bare", "window": "white", "balcony": "mixed", "insulated": 0.3},
+  "w167325335": {"wall_color": "#efe9db", "accent": "#7a8894", "window": "white", "balcony": "mixed", "insulated": 1},
+  "w1308403695": {"wall_color": "#e3d7ba", "roof": "flat", "accent": "#a4543e"},
+  "w167325360": {"wall_color": "#ddd3b4", "roof": "flat"}
+}

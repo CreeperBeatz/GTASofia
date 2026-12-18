@@ -1,0 +1,26 @@
+{
+  "_comment": "c07_33: SW industrial hall cluster (utility, dusty concrete + sheet roofs), N old village colony (lime-wash houses, tile roofs), 3-floor factory admin as brick block.",
+
+  "w363233647": {"arch": "utility", "style": "hall", "roof": "sawtooth", "wall_color": "#b0aa9c", "roof_color": "#5f6a6e"},
+  "w363233676": {"arch": "brick", "wall_color": "#c8bda6", "wall_color2": "#b8ac93", "roof": "flat", "roof_color": "#8b8a86", "window": "white"},
+  "w363233670": {"arch": "utility", "style": "hall", "roof": "mono", "wall_color": "#bcb7aa", "roof_color": "#71787a"},
+  "w363233657": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#a8a49a", "roof_color": "#909595"},
+  "w363233645": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#c4bda9", "roof_color": "#7d7466"},
+  "w363233654": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b9b5aa", "roof_color": "#9a9c96"},
+  "w1289002134": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#9d9a92", "roof_color": "#84705a"},
+  "w363233662": {"arch": "utility", "style": "garage", "roof": "flat", "wall_color": "#cfc8b8", "roof_color": "#878c8d"},
+  "w363233677": {"arch": "utility", "style": "garage", "roof": "gable", "wall_color": "#b0aca0", "roof_color": "#7d7466"},
+  "w363233669": {"arch": "utility", "style": "kiosk", "roof": "flat", "wall_color": "#e0ddd2", "accent": "#2b5f8f", "roof_color": "#93989a"},
+  "m1963925072": {"arch": "utility", "style": "shed", "roof": "mono", "wall_color": "#b3aea2", "roof_color": "#6f7a76"},
+  "m1969325074": {"arch": "utility", "style": "shed", "roof": "mono", "wall_color": "#a8a49a", "roof_color": "#5f6a6e"},
+  "m1978425152": {"arch": "utility", "style": "shed", "wall_color": "#9d9a92", "roof_color": "#8a5f43"},
+
+  "m1973125199": {"arch": "house", "wall_color": "#ece4d2", "roof": "gabled", "roof_color": "#9a5a44", "window": "brown"},
+  "w1289002131": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "roof_color": "#a05f45"},
+  "w1289002128": {"arch": "house", "wall_color": "#f0ebdc", "roof": "gabled", "roof_color": "#8f5641", "window": "white"},
+  "w1289002129": {"arch": "house", "wall_color": "#e2c98a", "roof": "gabled"},
+  "w1289002130": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled", "roof_color": "#7d8288"},
+  "w1289002098": {"arch": "house", "wall_color": "#d3b49c", "roof": "gabled"},
+  "w1289002132": {"arch": "house", "wall_color": "#c7c0b0", "roof": "gabled", "roof_color": "#6f7a80"},
+  "w1289002133": {"arch": "house", "wall_color": "#e8e2d2", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"}
+}

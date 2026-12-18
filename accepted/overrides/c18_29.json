@@ -1,0 +1,57 @@
+{
+  "w1421688419": {
+    "wall_color": "#9c6350",
+    "accent": "#e3ddca",
+    "shops": true,
+    "balcony": "mixed",
+    "window": "white"
+  },
+  "w166928049": {
+    "arch": "house",
+    "roof": "gabled",
+    "wall_color": "#d3b49c",
+    "accent": "#f0ebdc",
+    "roof_color": "#9a4f3a",
+    "window": "brown"
+  },
+  "w1425787535": {
+    "arch": "house",
+    "roof": "gabled",
+    "wall_color": "#c9c2b2",
+    "accent": "#e6dcc4",
+    "roof_color": "#8b8a86",
+    "window": "white"
+  },
+  "w166921834": {
+    "wall_color": "#ddd3bf",
+    "accent": "#a85a44",
+    "balcony": "glazed",
+    "window": "white"
+  },
+  "m2199024227": {
+    "wall_color": "#d8ad7e",
+    "accent": "#f0ebdc",
+    "roof": "gabled",
+    "roof_color": "#9a4f3a"
+  },
+  "w1425787537": {
+    "style": "shed",
+    "roof": "gable",
+    "wall_color": "#bcb7aa",
+    "roof_color": "#7d7466",
+    "doors": true
+  },
+  "w1425787538": {
+    "style": "shed",
+    "wall_color": "#a8a49a",
+    "roof_color": "#84705a",
+    "doors": true
+  },
+  "w166923814": {
+    "style": "hall",
+    "roof": "mono",
+    "wall_color": "#b0aca0",
+    "roof_color": "#71787a",
+    "doors": true
+  }
+}

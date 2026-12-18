@@ -1,0 +1,7 @@
+{
+  "w167326421": {"arch": "office", "style": "ribbon", "wall_color": "#c7c0ac", "sign": "ИЦХ АД", "levels": 7},
+  "w221472917": {"arch": "utility", "style": "hall", "wall_color": "#a9a396", "roof": "flat", "roof_color": "#8e9395"},
+  "w167326501": {"arch": "utility", "style": "hall", "wall_color": "#c3baa7", "roof": "gable", "roof_color": "#7d7466"},
+  "w167326678": {"arch": "utility", "style": "hall", "wall_color": "#b6b1a3", "roof": "flat"},
+  "w167326590": {"arch": "utility", "style": "hall", "wall_color": "#c9c2b2", "roof": "flat"}
+}

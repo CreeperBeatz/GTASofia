@@ -1,0 +1,26 @@
+{
+"w174752062": {
+"wall_color": "#cad8d8",
+"window": "dark",
+"shops": false,
+"insulated": 1.0
+},
+"w430426114": {
+"wall_color": "#d3dee0",
+"balcony": "mixed",
+"window": "dark",
+"insulated": 1.0
+},
+"w174758662": {
+"wall_color": "#cacaba",
+"wall_color2": "#caa07b",
+"balcony": "open",
+"window": "white"
+},
+"w1121227107": {
+"wall_color": "#6db4c0",
+"wall_color2": "#d5d5d0",
+"window": "dark",
+"shops": true
+}
+}

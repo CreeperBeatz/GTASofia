@@ -1,0 +1,36 @@
+{
+  "w166925238": {
+    "arch": "brick",
+    "wall_color": "#c3ad82",
+    "roof": "gabled",
+    "window": "brown",
+    "balcony": "none"
+  },
+  "m2202024357": {
+    "arch": "house",
+    "wall_color": "#d2c5a4",
+    "roof": "gabled"
+  },
+  "w166920976": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "wall_color": "#b4b0a2"
+  },
+  "w106427916": {
+    "arch": "utility",
+    "style": "hall",
+    "wall_color": "#a8a396"
+  },
+  "m2201224204": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "flat",
+    "wall_color": "#b8b4a6"
+  },
+  "m2214424274": {
+    "arch": "utility",
+    "style": "kiosk",
+    "wall_color": "#c2bcab"
+  }
+}

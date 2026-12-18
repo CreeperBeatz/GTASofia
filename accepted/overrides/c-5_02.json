@@ -1,0 +1,15 @@
+{
+  "w224207788": {"arch": "brick", "levels": 2, "wall_color": "#d9c9a8", "roof": "flat", "window": "brown", "balcony": "none"},
+  "w224207789": {"arch": "brick", "levels": 2, "wall_color": "#cdbb96", "wall_color2": "#b9a67e", "roof": "flat", "window": "brown", "balcony": "none"},
+  "w224207785": {"arch": "brick", "levels": 2, "wall_color": "#d3c2a0", "roof": "flat", "window": "white", "balcony": "none"},
+  "w224207673": {"arch": "brick", "wall_color": "#cbb894", "wall_color2": "#b09a72", "window": "brown", "balcony": "open", "roof": "flat"},
+  "w224207675": {"arch": "brick", "wall_color": "#d6c3a4", "window": "brown", "balcony": "open", "roof": "flat"},
+  "w224207833": {"arch": "brick", "levels": 1, "wall_color": "#d9c9a8", "roof": "flat", "window": "brown", "balcony": "none"},
+  "w224207834": {"arch": "brick", "levels": 1, "wall_color": "#cdbb96", "roof": "flat", "window": "brown", "balcony": "none"},
+  "w224207832": {"arch": "brick", "levels": 1, "wall_color": "#d3c2a0", "roof": "flat", "window": "white", "balcony": "none"},
+  "w224202746": {"arch": "office", "style": "ribbon", "sign": "Cantek", "wall_color": "#cfc9ba", "window": "dark"},
+  "w224202969": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof_color": "#7d7466"},
+  "w224202641": {"arch": "utility", "style": "hall", "wall_color": "#ada89c", "roof_color": "#84705a"},
+  "w224202865": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof_color": "#71787a"},
+  "w301894150": {"arch": "retail", "style": "pavilion", "shops": true}
+}

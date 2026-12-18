@@ -1,0 +1,22 @@
+{
+  "w167326069": {"arch": "panel", "wall_color": "#d9a99c", "accent": "#9c4a35", "balcony": "mixed", "window": "white", "insulated": 1, "roof_color": "#8b8a86"},
+  "w167326068": {"arch": "panel", "wall_color": "#c9c0a9", "accent": "#7a8894", "balcony": "mixed", "window": "white", "insulated": 0.4},
+  "w167326071": {"arch": "panel", "wall_color": "#b9b4a6", "balcony": "mixed", "window": "brown", "insulated": 0.3},
+  "w167326070": {"arch": "brick", "wall_color": "#ab6046", "wall_color2": "#e5dbc2", "balcony": "mixed", "window": "white"},
+  "w167326220": {"arch": "tower", "wall_color": "#c3b6a2", "balcony": "glazed", "window": "dark"},
+  "w167326119": {"arch": "tower", "wall_color": "#b2a08b", "balcony": "mixed", "window": "white"},
+  "w431698963": {"arch": "panel", "wall_color": "#cfc9b6", "balcony": "mixed", "window": "white", "insulated": 0.2},
+  "w431698974": {"arch": "modern", "wall_color": "#e7e3d9", "wall_color2": "#b9c1c5", "accent": "#c05a2e"},
+  "w431698969": {"arch": "brick", "wall_color": "#d8c8a4", "wall_color2": "#f0e8d2", "roof": "gabled", "roof_color": "#96503c"},
+  "w174967998": {"arch": "house", "wall_color": "#e2d8ba", "roof_color": "#9a4f3a"},
+  "w174967920": {"arch": "house", "wall_color": "#e6dcc0", "roof": "hipped", "roof_color": "#96503c"},
+  "w174967850": {"arch": "house", "wall_color": "#d9cfae", "roof_color": "#8f4a38"},
+  "w174967928": {"arch": "house", "wall_color": "#e0d6bb", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w174967863": {"arch": "house", "wall_color": "#cfc8bd", "roof_color": "#93503e"},
+  "w174967908": {"arch": "house", "wall_color": "#ddd3b8", "roof_color": "#9a5240"},
+  "w601393581": {"arch": "house", "wall_color": "#cdd3d6", "roof_color": "#8b8a86"},
+  "w174967899": {"arch": "house", "wall_color": "#d5d0c4", "roof_color": "#8f4a38"},
+  "w431694609": {"arch": "house", "wall_color": "#e3d9c2", "roof_color": "#9a4f3a"},
+  "w431698961": {"arch": "utility", "style": "substation"},
+  "w431694608": {"arch": "utility", "style": "shed"}
+}

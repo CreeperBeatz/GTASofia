@@ -1,0 +1,27 @@
+{
+  "w166928702": {
+    "arch": "modern",
+    "wall_color": "#e3d9c2",
+    "wall_color2": "#b0503a",
+    "accent": "#b0503a",
+    "shops": true,
+    "insulated": 0.2,
+    "window": "white",
+    "balcony": "mixed"
+  },
+  "w166928716": {
+    "wall_color": "#c2bcae",
+    "balcony": "mixed",
+    "insulated": 0.35,
+    "window": "white",
+    "style": "painted"
+  },
+  "w166928717": {
+    "wall_color": "#b3b1aa",
+    "balcony": "glazed",
+    "insulated": 0.15,
+    "window": "brown"
+  },
+  "w540281289": { "style": "garage", "roof_color": "#6f7a76" },
+  "w540281286": { "style": "garage", "roof_color": "#6f7a76" }
+}

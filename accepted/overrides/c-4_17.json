@@ -1,0 +1,16 @@
+{
+  "m1754021902": { "roof": "gabled" },
+  "w423235941": { "roof": "gabled" },
+  "w423235876": { "wall_color": "#e6dcc4" },
+  "w423235851": { "wall_color": "#e0cfa0" },
+  "w423235866": { "wall_color": "#d9c9a8" },
+  "w423235854": { "wall_color": "#e0cfa0" },
+  "w423235885": { "wall_color": "#d9c9a8" },
+  "m1743621953": { "wall_color": "#e0cfa0" },
+  "w423235921": { "arch": "house", "roof": "gabled", "levels": 1, "wall_color": "#e6dcc4" },
+  "w423235824": { "wall_color": "#e6dcc4" },
+  "w423235941": { "wall_color": "#d9c9a8" },
+  "w423231895": { "wall_color": "#e0cfa0" },
+  "w423235916": { "wall_color": "#e0cfa0" },
+  "w423235859": { "wall_color": "#d9c9a8" }
+}

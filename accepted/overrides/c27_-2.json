@@ -1,0 +1,7 @@
+{
+  "w1313862405": {"style": "eat", "wall_color": "#c9c0a8", "roof_color": "#7d7466"},
+  "w818757261": {"arch": "utility", "style": "guard", "wall_color": "#c6bfa9", "roof_color": "#8b8a86"},
+  "w1319826562": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b3a180", "roof_color": "#6f7a76"},
+  "w1314907125": {"arch": "utility", "style": "kiosk", "wall_color": "#c2b28e", "roof_color": "#7d7466"},
+  "w484616240": {"style": "ribbon", "wall_color": "#c8c0ac", "roof_color": "#8f8d88"}
+}

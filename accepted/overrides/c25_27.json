@@ -1,0 +1,35 @@
+{
+  "w259136598": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "wall_color": "#b9b5aa",
+    "roof_color": "#7d8286",
+    "doors": true
+  },
+  "m2333123920": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#b0aca0",
+    "roof_color": "#6f7a76"
+  },
+  "m2328023973": {
+    "arch": "public",
+    "wall_color": "#c9ccc8",
+    "roof": "gabled",
+    "roof_color": "#98a1a8"
+  },
+  "m2339123859": {
+    "arch": "house",
+    "roof": "flat",
+    "wall_color": "#e6dcc4",
+    "roof_color": "#9a4f3a",
+    "window": "white"
+  },
+  "m2333623916": {
+    "arch": "house",
+    "roof": "gabled",
+    "wall_color": "#cbb08e",
+    "roof_color": "#8c4636"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_note": "a3_4 Centre/Vazrazhdane. ж.к. Зона Б-18 towers bl.3-7 continue the bare-concrete row of c15_22; bl.4 and bl.7 got their 2010s renovation (patchwork insulation, painted plaster) so the arc is not monotonous. Hotel Романс: hotel style with its real name as sign. The 231 m2 1-fl 'house' at the south edge is a warehouse shed -> utility.",
+
+  "w167326146": {"arch": "tower", "style": "renovated", "wall_color": "#c9d3b0", "insulated": 0.25, "balcony": "mixed"},
+  "w167326054": {"arch": "tower", "style": "bare", "wall_color": "#7b7264", "balcony": "mixed"},
+  "w167325958": {"arch": "tower", "style": "bare", "wall_color": "#95897b", "balcony": "mixed"},
+  "w167325860": {"arch": "tower", "style": "renovated", "wall_color": "#d8cdb4", "insulated": 0.4, "balcony": "mixed"},
+  "w167325617": {"arch": "tower", "style": "bare", "wall_color": "#8a7466", "balcony": "mixed"},
+
+  "w315992524": {"style": "hotel", "sign": "Романс", "wall_color": "#ddd3bf"},
+  "w317308482": {"wall_color": "#d9d2c3", "accent": "#93a08e", "balcony": "mixed", "shops": true},
+  "w317308483": {"wall_color": "#cfc3a6", "balcony": "open"},
+  "w1185364575": {"wall_color": "#c9c2b4", "balcony": "mixed", "window": "brown"},
+  "w605881825": {"arch": "utility"}
+}

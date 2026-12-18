@@ -1,0 +1,132 @@
+{
+ "w166218992": {
+  "arch": "panel",
+  "wall_color": "#c6bfae",
+  "insulated": 0.2,
+  "balcony": "mixed",
+  "window": "white",
+  "style": "bare",
+  "accent": "#7a8894"
+ },
+ "w166218723": {
+  "arch": "panel",
+  "wall_color": "#d8d2c0",
+  "insulated": 0.5,
+  "window": "brown",
+  "accent": "#5f7465"
+ },
+ "w166218451": {
+  "arch": "panel",
+  "wall_color": "#c9c6b6",
+  "insulated": 0.35,
+  "balcony": "glazed",
+  "window": "white",
+  "accent": "#8a6a52"
+ },
+ "w166217844": {
+  "arch": "panel",
+  "wall_color": "#f0ece1",
+  "wall_color2": "#cfd8dc",
+  "insulated": 1.0,
+  "window": "white",
+  "accent": "#9fb0b8"
+ },
+ "w246795500": {
+  "arch": "house",
+  "wall_color": "#e2d2ae",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "brown"
+ },
+ "w246795482": {
+  "arch": "house",
+  "wall_color": "#d9c9a8",
+  "roof": "hipped"
+ },
+ "m2559421948": {
+  "arch": "house",
+  "wall_color": "#cbb08e",
+  "roof": "hipped"
+ },
+ "w246314873": {
+  "arch": "house",
+  "wall_color": "#dcc9a6",
+  "roof": "gabled"
+ },
+ "w246316391": {
+  "arch": "house",
+  "wall_color": "#d6cbb8",
+  "roof": "gabled"
+ },
+ "w246315571": {
+  "arch": "house",
+  "wall_color": "#c9b896",
+  "roof": "hipped"
+ },
+ "w246314709": {
+  "arch": "house",
+  "wall_color": "#beb49f",
+  "roof": "hipped"
+ },
+ "w246317067": {
+  "arch": "house",
+  "wall_color": "#c4c0b2",
+  "roof": "gabled"
+ },
+ "w246314707": {
+  "arch": "house",
+  "wall_color": "#b8b4a8",
+  "roof": "gabled"
+ },
+ "w246315250": {
+  "arch": "house",
+  "wall_color": "#b0aca0",
+  "roof": "gabled"
+ },
+ "w246316923": {
+  "arch": "house",
+  "wall_color": "#c0bcb0",
+  "roof": "flat"
+ },
+ "w246316734": {
+  "arch": "house",
+  "wall_color": "#b5b1a4",
+  "roof": "flat"
+ },
+ "w246316735": {
+  "arch": "modern",
+  "wall_color": "#d8ccb2",
+  "window": "brown"
+ },
+ "w246316224": {
+  "arch": "modern",
+  "wall_color": "#c9b896",
+  "accent": "#8a5a44",
+  "shops": true
+ },
+ "w246793543": {
+  "arch": "modern",
+  "wall_color": "#e0d8c2",
+  "balcony": "glazed"
+ },
+ "w246794465": {
+  "arch": "modern",
+  "wall_color": "#d8d2c4",
+  "accent": "#a4543e"
+ },
+ "w166219104": {
+  "arch": "retail",
+  "shops": true,
+  "wall_color": "#cfc8b8"
+ },
+ "w246795142": {
+  "arch": "retail",
+  "shops": true,
+  "wall_color": "#d8cfb8"
+ },
+ "w166203625": {
+  "arch": "office",
+  "style": "ribbon",
+  "wall_color": "#c2c4bd"
+ }
+}

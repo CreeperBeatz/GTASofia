@@ -1,0 +1,7 @@
+{
+  "w512844681": {"arch": "panel", "wall_color": "#c7c0b0", "balcony": "mixed", "insulated": 0.3, "window": "dark"},
+  "w1445634288": {"arch": "office", "style": "hotel", "wall_color": "#ddd3bf", "shops": true, "sign": "EAST PLAZA"},
+  "w1520711381": {"arch": "office", "style": "ribbon", "wall_color": "#c9c4b8"},
+  "w166203863": {"arch": "office", "style": "ribbon", "wall_color": "#c2c0b6"},
+  "w166204285": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#cbc9bc"}
+}

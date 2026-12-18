@@ -1,0 +1,7 @@
+{
+  "w109206840": {"arch": "brick", "wall_color": "#c08a74", "wall_color2": "#e6dcc4", "window": "white", "insulated": 0.25},
+  "w109212018": {"arch": "brick", "wall_color": "#e0d2b0", "wall_color2": "#ece6d6", "window": "white", "insulated": 0.35},
+  "w109392042": {"arch": "modern", "wall_color": "#e4d5b6", "wall_color2": "#d08a4c", "shops": true, "balcony": "glazed", "window": "brown"},
+  "w166922881": {"arch": "utility", "style": "construction"},
+  "w109206449": {"arch": "brick", "wall_color": "#cfa091", "wall_color2": "#e8e0cc", "roof": "hipped", "window": "white", "insulated": 0.3}
+}

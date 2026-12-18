@@ -1,0 +1,185 @@
+{
+ "_comment": "c-11_-1 Knyazhevo NE: village-era self-built houses (lime-wash cream/ochre pre-1975, greyer after), small 2-3 storey flat boxes of the 60s-80s, two 1992 brick blocks, a 1998 five-storey block on Bozhentsi, the Tankisto restaurant and garage rows. Muted, sun-faded colours.",
+ "w442498552": {
+  "arch": "modern",
+  "wall_color": "#e5dfd0",
+  "accent": "#b0562e",
+  "window": "brown",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w442498430": {
+  "wall_color": "#e7dcc3",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w442498493": {
+  "wall_color": "#d6c8a8",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w442498288": {
+  "wall_color": "#e2d6bd",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w442498303": {
+  "wall_color": "#cfc4ae",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w442498310": {
+  "wall_color": "#e5e0d2",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w442498555": {
+  "wall_color": "#e0cfa0",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w442498336": {
+  "wall_color": "#d8c9a4",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w442498248": {
+  "wall_color": "#efe9da",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w442498259": {
+  "wall_color": "#e6dcc4",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w442498407": {
+  "wall_color": "#d9c9a8",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w442498253": {
+  "wall_color": "#b3705a",
+  "wall_color2": "#e6dcc6",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w442498359": {
+  "wall_color": "#ddd2ba",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w442498370": {
+  "wall_color": "#e3ddcf",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w442498302": {
+  "wall_color": "#c9c2b0",
+  "roof": "flat",
+  "window": "dark"
+ },
+ "w442498395": {
+  "wall_color": "#cfc9bc",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w442498348": {
+  "wall_color": "#d6ccb4",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w442498352": {
+  "wall_color": "#e8e2d2",
+  "roof": "hipped",
+  "window": "dark"
+ },
+ "w442498436": {
+  "wall_color": "#c8bfae",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w442498278": {
+  "wall_color": "#d9cdb2",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w442498424": {
+  "wall_color": "#e0d8c2",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w442498478": {
+  "wall_color": "#cfc7b6",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w442498379": {
+  "wall_color": "#e2d9c2",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w442498443": {
+  "wall_color": "#d8cbb0",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w442498331": {
+  "insulated": 0.15,
+  "balcony": "open",
+  "window": "white"
+ },
+ "w442498328": {
+  "wall_color": "#ddd3ba",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w442498286": {
+  "wall_color": "#e6e0d0",
+  "roof": "hipped",
+  "window": "dark"
+ },
+ "w442498551": {
+  "wall_color": "#d9c9a8",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w442498255": {
+  "wall_color": "#cbb287",
+  "wall_color2": "#eee6d2",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w442498512": {
+  "wall_color": "#e5e0d2",
+  "wall_color2": "#7a8288",
+  "window": "dark",
+  "balcony": "glazed"
+ },
+ "w442498245": {
+  "style": "eat",
+  "wall_color": "#d3ccbc",
+  "shops": true
+ },
+ "w442498409": {
+  "wall_color": "#b7b0a0"
+ },
+ "w442498363": {
+  "wall_color": "#a9a493"
+ },
+ "m1606618255": {
+  "wall_color": "#b3a894"
+ },
+ "m1604718303": {
+  "wall_color": "#a6a89b"
+ },
+ "w442498335": {
+  "wall_color": "#b5aa96"
+ },
+ "w442498399": {
+  "wall_color": "#b0a795"
+ },
+ "w442498414": {
+  "wall_color": "#b8b2a2"
+ }
+}

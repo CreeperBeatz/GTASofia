@@ -1,0 +1,8 @@
+{
+  "_comment": "School (ChSU Evrostar) by bul. Inzh. Ivan Ivanov, karting club and a burger kiosk by the canal, warehouses and a garage co-op: fast food becomes a small eatery with sign, toilets a shed, warehouses halls.",
+  "w1300223443": {"arch": "retail"},
+  "w1300223444": {"arch": "utility", "style": "shed"},
+  "w392868339": {"arch": "utility", "style": "garage"},
+  "w393288578": {"arch": "utility", "style": "hall"},
+  "w427874957": {"arch": "utility", "wall_color": "#c9c2b2"}
+}

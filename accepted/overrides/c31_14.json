@@ -1,0 +1,48 @@
+{
+  "_comment": "c31_14 Centre/Sredets East: interwar villa quarter (1919-1945) with 1950-60s brick co-op blocks, a 1978/1980 six-storey, and 2006 flats on Tsar Ivan Asen II. Mostly plastered facades, muted; shops on Mizia / Avtsena / Tsar Ivan Asen II fronts.",
+
+  "w859828831": {"arch": "modern", "wall_color": "#e6ddca", "wall_color2": "#c9bfa9", "window": "dark", "shops": true},
+  "w859828832": {"wall_color": "#cfd4d6", "wall_color2": "#8c8f92", "window": "dark", "base": "#b0a894"},
+  "w859828833": {"wall_color": "#e4d5b6", "wall_color2": "#a8483a", "window": "white"},
+  "w859828830": {"wall_color": "#dcc9a4", "wall_color2": "#9db28c", "window": "white", "shops": true},
+
+  "w286615821": {"arch": "panel", "wall_color": "#c5beb3", "insulated": 0.4, "window": "brown", "balcony": "mixed"},
+  "w286615817": {"insulated": 0.5, "window": "white", "balcony": "mixed"},
+
+  "w286606147": {"arch": "brick", "wall_color": "#d8cdb4", "wall_color2": "#e8e2d2", "window": "dark", "roof": "flat", "shops": true},
+
+  "w286672274": {"wall_color": "#e6dcc4", "wall_color2": "#b87e66", "window": "brown"},
+  "w286615822": {"wall_color": "#d9d2c0", "wall_color2": "#8a8f8c", "shops": true},
+
+  "w286610247": {"wall_color": "#e6dcc4", "window": "white"},
+  "w286610086": {"wall_color": "#d9c894", "window": "white"},
+  "w286615829": {"wall_color": "#d7cfc0", "window": "brown"},
+  "w263352576": {"wall_color": "#d7b6ad", "window": "white"},
+  "w286615819": {"wall_color": "#e0d5b8", "window": "white"},
+  "w451799183": {"wall_color": "#d9bd7c", "window": "brown"},
+  "w286610080": {"wall_color": "#cfc9bc", "window": "white"},
+  "w286610085": {"wall_color": "#e2c98a", "window": "white"},
+  "w286606144": {"wall_color": "#d8ad7e", "window": "brown"},
+  "w286606143": {"wall_color": "#cfc6b1", "window": "white"},
+  "w867048248": {"wall_color": "#e0cfa0", "window": "white"},
+  "w286615827": {"wall_color": "#e0d5b8", "window": "white", "roof": "flat"},
+  "w286610267": {"wall_color": "#d3c8b0", "insulated": 0.3, "window": "white"},
+  "w696762613": {"insulated": 0.5, "window": "brown"},
+  "w700786386": {"insulated": 0.3, "window": "white"},
+  "w286606927": {"insulated": 0.6, "window": "white"},
+
+  "w286610087": {"arch": "brick", "wall_color": "#d8cbb2", "window": "brown"},
+
+  "w166219232": {"wall_color": "#e0d3ae", "accent": "#b06f58", "window": "white"},
+
+  "w286610090": {"wall_color": "#ece6d6", "roof_color": "#9a4f3a"},
+  "w286610082": {"wall_color": "#e6dcc4", "roof_color": "#a65a41"},
+  "w286610089": {"wall_color": "#d9bd7c", "roof_color": "#8c4636"},
+  "w286612140": {"wall_color": "#e0cfa0", "roof_color": "#9a4f3a"},
+  "w286610084": {"wall_color": "#e6dcc4"},
+  "w286610083": {"wall_color": "#d9c9a8"},
+  "w286606570": {"wall_color": "#ece6d6"},
+  "w286606149": {"wall_color": "#e2c98a"},
+  "w286612136": {"wall_color": "#d6c3b0"},
+  "w286612133": {"wall_color": "#e6dcc4"}
+}

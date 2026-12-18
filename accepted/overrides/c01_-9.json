@@ -1,0 +1,45 @@
+{
+  "_note": "Boyana East villa quarter: old village houses (1928-1960, lime-wash), 1970s houses with insulation patches, small brick co-op blocks (1958-1978) with balconies, post-2000 flats, garage rows, one Overgas office, EasyPay/ATM + kiosk facades on Kumata/Ralevitsa",
+
+  "w171190144": {"arch": "office", "wall_color": "#c9c4b8", "window": "dark", "height": 4.0},
+
+  "w402523210": {"arch": "modern", "shops": true, "wall_color": "#e2d8c8", "wall_color2": "#b5825a", "balcony": "mixed", "window": "dark"},
+  "w1087325470": {"arch": "brick", "wall_color": "#d3b87f", "roof": "hipped", "window": "brown"},
+  "w1305940063": {"arch": "brick", "shops": true, "wall_color": "#e0d5b8", "window": "brown", "balcony": "open"},
+
+  "w171190142": {"wall_color": "#c2b393", "insulated": 0.25, "balcony": "mixed"},
+  "w171190065": {"wall_color": "#b7ab94", "roof": "flat", "balcony": "glazed", "window": "brown"},
+  "w171190131": {"wall_color": "#d7b6ad", "balcony": "open"},
+  "w402523219": {"wall_color": "#dcc98f", "insulated": 0.3},
+
+  "w402260049": {"arch": "modern", "wall_color": "#ddd3bf", "base": "clinker", "balcony": "glazed"},
+  "w171190063": {"arch": "modern", "wall_color": "#e6dfcd", "accent": "#a85a44", "balcony": "glazed"},
+  "w1286690614": {"arch": "modern", "wall_color": "#cfc3a6", "balcony": "mixed"},
+  "w171190089": {"arch": "modern", "wall_color": "#d9d2c3", "window": "brown", "balcony": "mixed"},
+  "w171185270": {"arch": "modern", "wall_color": "#e0d5c0", "balcony": "glazed"},
+
+  "w171190057": {"arch": "house", "wall_color": "#ece4d2", "roof": "hipped", "window": "brown"},
+  "w1306142292": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled"},
+  "w171190067": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "window": "brown"},
+  "w171190027": {"arch": "house", "wall_color": "#e8d9b8", "roof": "hipped"},
+  "w171185333": {"arch": "house", "wall_color": "#d8ad7e", "roof": "hipped", "insulated": 0.2},
+
+  "w402260949": {"arch": "brick", "wall_color": "#c8bca6", "balcony": "open", "window": "brown"},
+  "w402523220": {"arch": "brick", "wall_color": "#bfb39d", "balcony": "open"},
+
+  "w171190056": {"arch": "house", "wall_color": "#c4c0b2", "roof": "hipped", "insulated": 0.3},
+  "w171190129": {"arch": "house", "wall_color": "#b7b3ab"},
+  "w171190075": {"arch": "house", "wall_color": "#c0bcb2", "insulated": 0.35, "window": "brown"},
+  "w402523217": {"arch": "house", "wall_color": "#a8a49c", "insulated": 0.2},
+  "w171190039": {"arch": "brick", "wall_color": "#cfc6b1", "balcony": "glazed", "insulated": 0.3},
+
+  "w1305953292": {"arch": "house", "wall_color": "#ece9e1", "roof": "hipped", "window": "dark"},
+  "w171190033": {"arch": "house", "wall_color": "#e2d8c8", "window": "brown"},
+
+  "w402523216": {"arch": "utility", "style": "garage", "wall_color": "#a8a49a", "roof_color": "#71787a"},
+  "w402523214": {"arch": "utility", "style": "garage", "wall_color": "#9d9a92", "roof_color": "#6f7a76"},
+  "w1305940062": {"arch": "utility", "style": "garage", "wall_color": "#bcb7aa"},
+  "w402260951": {"arch": "utility", "style": "garage", "wall_color": "#8a5f43", "roof_color": "#5f6a6e"},
+  "w402523218": {"arch": "utility", "style": "shed"},
+  "w402523212": {"arch": "utility", "style": "hall", "wall_color": "#b0aca0"}
+}

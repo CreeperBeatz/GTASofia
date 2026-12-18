@@ -1,0 +1,324 @@
+{
+ "_comment": "Oborishte NW: 1900-40 villa and small-block quarter. Plaster dominant, few exposed-brick blocks, red tile roofs, 2000s infill 4-7 floors.",
+ "w303993090": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "hipped",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w304890624": {
+  "arch": "brick",
+  "wall_color": "#d7b6ad",
+  "roof": "gabled",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w649726563": {
+  "arch": "brick",
+  "wall_color": "#d8caa8",
+  "roof": "hipped",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w1346482719": {
+  "arch": "brick",
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w1346482720": {
+  "arch": "brick",
+  "wall_color": "#cfc0a2",
+  "roof": "gabled",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w1346482721": {
+  "arch": "brick",
+  "wall_color": "#b9c4ae",
+  "roof": "hipped",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w304892222": {
+  "arch": "brick",
+  "wall_color": "#e6dcc4",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w304892209": {
+  "arch": "brick",
+  "wall_color": "#cfc6b1",
+  "roof": "flat",
+  "balcony": "none",
+  "window": "dark",
+  "style": "plain"
+ },
+ "w1346482722": {
+  "arch": "brick",
+  "wall_color": "#ddd2b4",
+  "roof": "gabled",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w304892211": {
+  "arch": "brick",
+  "wall_color": "#d7b6ad",
+  "roof": "gabled",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w304892223": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "hipped",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w304892216": {
+  "arch": "brick",
+  "wall_color": "#c2bcae",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "dark"
+ },
+ "w1346482714": {
+  "arch": "brick",
+  "wall_color": "#cfc0a2",
+  "roof": "hipped",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w303993081": {
+  "arch": "brick",
+  "wall_color": "#c99a80",
+  "roof": "flat",
+  "balcony": "none",
+  "window": "brown"
+ },
+ "w1164443063": {
+  "arch": "brick",
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w1346388632": {
+  "arch": "brick",
+  "wall_color": "#cfc9bc",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w303993067": {
+  "arch": "brick",
+  "wall_color": "#d7b6ad",
+  "roof": "hipped",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w304890638": {
+  "arch": "brick",
+  "wall_color": "#b9c4ae",
+  "roof": "gabled",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w1164443061": {
+  "arch": "brick",
+  "wall_color": "#c2bcae",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "dark"
+ },
+ "w304892210": {
+  "arch": "brick",
+  "wall_color": "#ddd2b4",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w304892207": {
+  "arch": "brick",
+  "wall_color": "#cfc9bc",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "dark"
+ },
+ "w303992711": {
+  "arch": "brick",
+  "wall_color": "#d8caa8",
+  "roof": "hipped",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w1346482711": {
+  "arch": "brick",
+  "wall_color": "#e4ded2",
+  "roof": "flat",
+  "balcony": "none",
+  "window": "brown"
+ },
+ "w303992708": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w304890628": {
+  "arch": "brick",
+  "wall_color": "#e6dcc4",
+  "roof": "hipped",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w304890637": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "roof": "gabled",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w303992710": {
+  "arch": "brick",
+  "wall_color": "#d7b6ad",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w304892217": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "none",
+  "window": "white"
+ },
+ "w303992706": {
+  "wall_color": "#e0d5b8",
+  "roof": "hipped"
+ },
+ "w303993077": {
+  "wall_color": "#ece4d2",
+  "roof": "hipped"
+ },
+ "w304892208": {
+  "wall_color": "#e0d5b8",
+  "roof": "hipped"
+ },
+ "w304890630": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled"
+ },
+ "w304891070": {
+  "wall_color": "#d9cbb0",
+  "roof": "hipped"
+ },
+ "w304892779": {
+  "wall_color": "#cfc9bc"
+ },
+ "w303993091": {
+  "wall_color": "#e0d5b8"
+ },
+ "w304891069": {
+  "wall_color": "#d8caa8"
+ },
+ "w1164443062": {
+  "wall_color": "#ece4d2"
+ },
+ "w649726564": {
+  "wall_color": "#d7b6ad"
+ },
+ "w304892224": {
+  "wall_color": "#ddd2b4"
+ },
+ "w304892225": {
+  "wall_color": "#cfc9bc"
+ },
+ "w844071123": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled"
+ },
+ "w304890625": {
+  "wall_color": "#e4d5b6",
+  "shops": true,
+  "window": "dark",
+  "base": "#8c8f92",
+  "accent": "#b5825a",
+  "wall_color2": "#d9c9a8"
+ },
+ "w1346482717": {
+  "wall_color": "#f2efe7",
+  "accent": "#d08a4c",
+  "shops": true,
+  "window": "dark"
+ },
+ "w304890643": {
+  "wall_color": "#c9ab7d",
+  "window": "dark",
+  "accent": "#8a6f52",
+  "wall_color2": "#c9b48c"
+ },
+ "w304890631": {
+  "wall_color": "#e4d5b6"
+ },
+ "w304892219": {
+  "wall_color": "#c9d4da"
+ },
+ "w1346482713": {
+  "wall_color": "#d9cbb0"
+ },
+ "w1346482718": {
+  "wall_color": "#e4d5b6"
+ },
+ "w304892226": {
+  "wall_color": "#e9dcc6"
+ },
+ "w304890634": {
+  "style": "hotel",
+  "wall_color": "#e0d5b8",
+  "canopy": true
+ },
+ "w362861103": {
+  "wall_color": "#e6dcc4",
+  "accent": "#b3a78f",
+  "roof": "hipped"
+ },
+ "w362862274": {
+  "wall_color": "#ddd2b4",
+  "accent": "#bfa090"
+ },
+ "w166217701": {
+  "wall_color": "#ece4d2"
+ },
+ "w1319116482": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "roof": "flat",
+  "balcony": "none",
+  "window": "dark"
+ },
+ "w1346482716": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "none",
+  "window": "dark"
+ },
+ "w1345290917": {
+  "style": "stone",
+  "wall_color": "#d9cbb0"
+ },
+ "w303992712": {
+  "wall_color": "#dccfb2"
+ },
+ "w303992715": {
+  "wall_color": "#d8c8a8"
+ },
+ "w304890626": {
+  "wall_color": "#dfd2b6"
+ }
+}

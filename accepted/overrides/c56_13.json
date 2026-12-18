@@ -1,0 +1,20 @@
+{
+  "w264561689": {"arch": "brick", "roof": "flat", "balcony": "none", "shops": false, "wall_color": "#d6d2c6", "accent": "#c9c4b6", "window": "dark"},
+  "w265781433": {"arch": "utility", "style": "hall", "roof": "gable", "doors": true, "wall_color": "#b6b4aa", "roof_color": "#8e9494"},
+  "w463485597": {"arch": "brick", "roof": "flat", "balcony": "none", "shops": false, "wall_color": "#cfc9ba", "accent": "#c2bcac", "window": "dark"},
+  "w264561704": {"arch": "utility", "style": "hall", "roof": "gable", "doors": true, "wall_color": "#adaea6", "roof_color": "#878d8d"},
+  "w265781434": {"arch": "utility", "style": "hall", "roof": "gable", "doors": false, "wall_color": "#bcb9ae", "roof_color": "#909696"},
+  "w264561692": {"arch": "utility", "style": "hall", "roof": "flat", "doors": true, "wall_color": "#b3b1a7", "roof_color": "#8b9090"},
+  "w264561693": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#d9d4c6"},
+  "w265781437": {"arch": "utility", "style": "hall", "roof": "gable", "doors": true, "wall_color": "#b8b6ac", "roof_color": "#8e9494"},
+  "w672826596": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#dcd6c8"},
+  "w270619882": {"arch": "brick", "roof": "flat", "balcony": "none", "shops": false, "wall_color": "#d2cec2", "window": "dark"},
+  "w264561699": {"arch": "brick", "roof": "flat", "balcony": "none", "shops": false, "wall_color": "#c9c6ba", "window": "dark"},
+  "w264561695": {"arch": "brick", "roof": "flat", "balcony": "none", "shops": false, "wall_color": "#d8d4c8", "window": "dark"},
+  "w264561694": {"arch": "brick", "roof": "flat", "balcony": "none", "shops": false, "wall_color": "#cdc9bc", "window": "dark"},
+  "w264561688": {"arch": "brick", "roof": "flat", "balcony": "none", "shops": false, "wall_color": "#d4d0c2", "window": "dark"},
+  "w264561702": {"arch": "office", "style": "ribbon", "shops": false, "wall_color": "#d3cec0"},
+  "w464771973": {"arch": "brick", "roof": "flat", "balcony": "none", "shops": false, "wall_color": "#d6d2c4", "window": "dark"},
+  "w464771972": {"arch": "brick", "roof": "flat", "balcony": "none", "shops": false, "wall_color": "#c8c4b8", "window": "dark"},
+  "w89163950": {"arch": "utility", "style": "hall", "roof": "gable", "doors": true, "wall_color": "#b5b3a9", "roof_color": "#8b9191"}
+}

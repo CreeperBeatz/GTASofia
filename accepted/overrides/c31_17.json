@@ -1,0 +1,55 @@
+{
+  "_comment": "c31_17 Centre/Oborishte SE: old 1930-60s plastered co-op blocks on Oborishte, Marin Drinov, Zlatarov; a few 1970-80s and one 2000s infill. Warm sun-faded plaster, red tile or flat roofs, mixed balconies.",
+
+  "w301689943": {"arch": "brick", "wall_color": "#d9bd7c", "roof": "hipped", "balcony": "mixed", "shops": true, "insulated": 0.25, "window": "white"},
+  "w438656762": {"arch": "brick", "wall_color": "#ddb9a4", "roof": "flat", "balcony": "mixed", "insulated": 0.4, "window": "white"},
+  "w301689944": {"arch": "brick", "wall_color": "#e6dcc4", "roof": "gabled", "balcony": "open", "window": "brown"},
+  "w301689945": {"arch": "house", "wall_color": "#e8ddc4", "roof": "hipped", "window": "white"},
+  "w301689946": {"arch": "brick", "wall_color": "#cfc9bc", "roof": "flat", "balcony": "glazed", "insulated": 0.5, "window": "dark"},
+  "w697007937": {"arch": "house", "wall_color": "#d8ad7e", "roof": "hipped", "window": "white"},
+  "w301689947": {"arch": "house", "wall_color": "#e2c98a", "roof": "gabled", "window": "brown"},
+  "w301689949": {"arch": "brick", "wall_color": "#c99a80", "roof": "hipped", "balcony": "mixed", "window": "white"},
+  "w219740028": {"arch": "brick", "wall_color": "#b9c2b0", "roof": "hipped", "balcony": "open", "insulated": 0.2, "window": "white"},
+
+  "w301694668": {"arch": "brick", "wall_color": "#e6dcc4", "roof": "hipped", "balcony": "none", "shops": true, "window": "white"},
+  "w301694669": {"arch": "brick", "wall_color": "#cfc9bc", "roof": "flat", "balcony": "glazed", "insulated": 0.6, "window": "dark"},
+  "w301689951": {"arch": "brick", "wall_color": "#d9bd7c", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w301689950": {"arch": "brick", "wall_color": "#e0cfa0", "roof": "flat", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w438655179": {"arch": "panel", "wall_color": "#b7b2a6", "roof": "flat", "balcony": "mixed", "insulated": 0.35, "window": "white"},
+  "w166217179": {"arch": "office", "style": "ribbon", "wall_color": "#c9c4b4", "window": "dark"},
+
+  "w301689940": {"arch": "brick", "wall_color": "#cfc9bc", "roof": "flat", "balcony": "open", "insulated": 0.2, "window": "white"},
+  "w301689939": {"arch": "brick", "wall_color": "#e2c98a", "roof": "flat", "balcony": "glazed", "insulated": 0.3, "window": "white"},
+  "w695907575": {"arch": "brick", "wall_color": "#e6dcc4", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w695907574": {"arch": "brick", "wall_color": "#c99a80", "roof": "hipped", "balcony": "mixed", "window": "brown"},
+  "w438656767": {"arch": "brick", "wall_color": "#d9bd7c", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w301689938": {"arch": "brick", "wall_color": "#b9c2b0", "roof": "hipped", "balcony": "open", "window": "white"},
+  "w301689933": {"arch": "brick", "wall_color": "#ddb9a4", "roof": "flat", "balcony": "mixed", "insulated": 0.25, "window": "white"},
+
+  "w301561242": {"arch": "brick", "wall_color": "#e0cfa0", "roof": "hipped", "balcony": "mixed", "window": "white"},
+  "w301688760": {"arch": "house", "wall_color": "#ece6d6", "roof": "gabled", "window": "white"},
+  "w438657268": {"arch": "brick", "wall_color": "#cfc9bc", "roof": "flat", "balcony": "glazed", "shops": true, "insulated": 0.5, "window": "brown"},
+  "w697013015": {"arch": "brick", "wall_color": "#d9bd7c", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w301690478": {"arch": "brick", "wall_color": "#e6dcc4", "roof": "hipped", "balcony": "open", "window": "white"},
+  "w524753114": {"arch": "brick", "wall_color": "#ddb9a4", "roof": "hipped", "balcony": "none", "window": "brown"},
+  "w301690479": {"arch": "brick", "wall_color": "#c99a80", "roof": "flat", "balcony": "none", "shops": true, "window": "dark"},
+
+  "w301690624": {"arch": "modern", "wall_color": "#f2efe7", "wall_color2": "#8c8f92", "balcony": "glazed", "window": "white"},
+  "w301690623": {"arch": "brick", "wall_color": "#e2c98a", "roof": "hipped", "balcony": "open", "window": "white"},
+  "w301689937": {"arch": "house", "wall_color": "#d3b49c", "roof": "gabled", "window": "white"},
+  "w301689934": {"arch": "brick", "wall_color": "#d8ad7e", "roof": "hipped", "balcony": "mixed", "window": "white"},
+
+  "w301694671": {"arch": "brick", "wall_color": "#cfc9bc", "roof": "flat", "balcony": "open", "window": "white"},
+  "w438655176": {"arch": "brick", "wall_color": "#e0cfa0", "roof": "hipped", "balcony": "open", "window": "white"},
+  "w301694673": {"arch": "brick", "wall_color": "#c99a80", "roof": "flat", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w301690626": {"arch": "brick", "wall_color": "#b9c2b0", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w524753115": {"arch": "brick", "wall_color": "#e6dcc4", "roof": "hipped", "balcony": "open", "window": "brown"},
+  "w363227814": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped", "window": "white"},
+
+  "w438655174": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa", "roof": "flat", "doors": true},
+  "w301689942": {"arch": "brick", "wall_color": "#d8cdb4", "roof": "flat", "balcony": "mixed", "insulated": 0.35, "window": "white"},
+  "w301689941": {"arch": "brick", "wall_color": "#cfc9bc", "roof": "flat", "balcony": "glazed", "insulated": 0.6, "window": "dark"},
+  "w301695239": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w697013016": {"arch": "utility", "style": "shed", "wall_color": "#a8a49a", "roof": "mono"},
+  "w301689935": {"arch": "house", "wall_color": "#cbb08e", "roof": "gabled", "window": "brown"}
+}

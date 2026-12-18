@@ -1,0 +1,12 @@
+{
+  "w166204709": {"arch": "office", "style": "stone", "wall_color": "#c9bfa2", "window": "dark", "shops": true},
+  "w601024453": {"style": "ribbon", "wall_color": "#c8bfa8", "shops": true},
+  "w363230519": {"arch": "office", "style": "ribbon", "wall_color": "#d3ccb8", "levels": 2},
+  "w363230520": {"arch": "office", "style": "ribbon", "wall_color": "#c2c0b6"},
+  "w119668639": {"style": "ribbon", "wall_color": "#cfc8b8", "shops": true},
+  "w166203612": {"style": "ribbon", "wall_color": "#bdb9ae"},
+  "w211170352": {"style": "eat", "shops": true},
+  "w211170351": {"style": "pavilion", "shops": true},
+  "w358639114": {"style": "eat"},
+  "w306175270": {"style": "carport"}
+}

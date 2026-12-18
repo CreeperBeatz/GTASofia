@@ -1,0 +1,26 @@
+{
+  "w96072336": {
+    "arch": "panel",
+    "style": "bare",
+    "wall_color": "#b2ab9e",
+    "insulated": 0.3,
+    "balcony": "mixed",
+    "window": "brown"
+  },
+  "w166112129": {
+    "arch": "panel",
+    "style": "painted",
+    "wall_color": "#c6bda9",
+    "insulated": 0.55,
+    "balcony": "glazed",
+    "window": "white"
+  },
+  "w96072325": {
+    "arch": "office",
+    "style": "hotel",
+    "wall_color": "#d9cfb8",
+    "accent": "#8a8378",
+    "canopy": true,
+    "shops": false
+  }
+}

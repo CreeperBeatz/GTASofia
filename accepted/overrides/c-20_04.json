@@ -1,0 +1,9 @@
+{
+  "buildings": {
+    "w441337071": {"wall_color": "#d9bd7c", "accent": "#6a4a30", "roof": "hipped", "balcony": "open", "window": "brown"},
+    "m1424019339": {"wall_color": "#cfc6b2", "roof": "gabled", "roof_color": "#7a746c", "window": "brown"},
+    "w441337095": {"wall_color": "#e5ddca", "accent": "#8a5a3c", "roof": "gabled", "window": "brown"},
+    "w441337086": {"wall_color": "#dccfae", "roof": "gabled", "window": "brown"},
+    "w441337074": {"wall_color": "#d8cbac", "roof": "gabled"}
+  }
+}

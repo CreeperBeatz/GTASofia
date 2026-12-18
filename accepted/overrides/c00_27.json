@@ -1,0 +1,10 @@
+{
+  "w317606440": {"style": "bare", "balcony": "glazed"},
+  "w317606444": {"style": "renovated", "insulated": 0.6, "balcony": "mixed"},
+  "w317606443": {"style": "bare", "insulated": 0.3, "balcony": "glazed", "shops": true},
+  "w26668162": {"style": "renovated", "insulated": 0.8, "balcony": "mixed"},
+  "w26667827": {"arch": "retail", "style": "pavilion", "shops": true},
+  "w26667503": {"arch": "retail", "style": "pavilion", "shops": true},
+  "w26669231": {"style": "block", "shops": true},
+  "w88336637": {"style": "plain", "wall_color": "#c9c2b4"}
+}

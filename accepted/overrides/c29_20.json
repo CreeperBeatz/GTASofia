@@ -1,0 +1,36 @@
+{
+  "w303989033": {"arch": "house", "wall_color": "#e3d9bd", "roof": "hipped", "window": "brown", "style": "old villa apartment"},
+  "w166217152": {"shops": true, "wall_color": "#ddd6c4", "window": "white", "insulated": 0.25, "style": "renovated 1970s block with shops"},
+  "w506092144": {"wall_color": "#c98d76", "accent": "#e8e2d2", "roof": "hipped", "shops": true, "window": "white", "style": "salmon plaster coop"},
+  "w1034610044": {"wall_color": "#d8c9a4", "roof": "flat", "balcony": "open", "shops": true, "style": "cream plaster, shops to the boulevard"},
+  "w182464843": {"wall_color": "#c6bfa8", "roof": "flat", "balcony": "mixed", "shops": true, "window": "dark", "insulated": 0.15, "style": "late-70s grey-beige block"},
+  "w166214676": {"wall_color": "#d3b87f", "roof": "gabled", "balcony": "mixed", "shops": true, "style": "ochre plaster, bakery to the boulevard"},
+  "w1183616992": {"wall_color": "#b9c4ae", "roof": "flat", "balcony": "open", "shops": true, "window": "brown", "style": "sage green plaster"},
+  "w182464842": {"wall_color": "#cbb28e", "roof": "hipped", "balcony": "mixed", "style": "beige plaster long block"},
+  "w753194704": {"wall_color": "#e0d5b8", "roof": "hipped", "window": "brown", "style": "old small villa"},
+  "w166217777": {"wall_color": "#c08a72", "roof": "flat", "balcony": "mixed", "shops": true, "style": "muted red plaster"},
+
+  "w303989034": {"wall_color": "#d8d3c8", "accent": "#a84a36", "roof": "flat", "window": "dark", "style": "2009 flats, grey with brick-red boxes"},
+  "w303518233": {"wall_color": "#e0d5b8", "roof": "hipped", "window": "brown", "style": "1960 villa, cream"},
+  "w303518225": {"wall_color": "#e2c98a", "roof": "hipped", "window": "brown", "style": "1930 ochre lime-wash"},
+  "w536504447": {"wall_color": "#d8ad7e", "roof": "hipped", "window": "brown", "style": "old 1930s apartment, sandy plaster"},
+  "w303518223": {"wall_color": "#ece4d2", "roof": "gabled", "window": "brown", "style": "1930 faded white"},
+  "w303518209": {"wall_color": "#d3b49c", "roof": "hipped", "window": "brown", "style": "1930 faded rose"},
+  "w303518206": {"arch": "brick", "wall_color": "#c4c0b2", "roof": "flat", "balcony": "mixed", "window": "brown", "style": "1970s four-storey, grey plaster"},
+  "w303515503": {"wall_color": "#d9cbb0", "roof": "gabled", "balcony": "open", "style": "beige plaster coop"},
+  "w506092145": {"wall_color": "#c2c3bd", "roof": "flat", "window": "dark", "style": "grey 1972 block"},
+  "w506092146": {"wall_color": "#d6c3b0", "roof": "gabled", "style": "pinkish plaster coop"},
+  "w753194706": {"wall_color": "#cbb28e", "roof": "flat", "shops": true, "style": "beige block with cafe on the corner"},
+  "w753194705": {"wall_color": "#e0d5b8", "roof": "hipped", "window": "brown", "style": "old cream apartment"},
+  "w303515504": {"wall_color": "#dcc98f", "roof": "hipped", "balcony": "mixed", "style": "yellow-cream coop"},
+  "w303662326": {"wall_color": "#e6dcc4", "roof": "hipped", "window": "brown", "style": "1936 cream villa"},
+
+  "w506092147": {"wall_color": "#cfa98f", "roof": "flat", "style": "faded rose-beige coop"},
+  "w303515505": {"wall_color": "#c08a72", "roof": "hipped", "shops": true, "style": "muted red block, cafe to the street"},
+  "w303515502": {"wall_color": "#c2c3bd", "roof": "gabled", "window": "brown", "style": "grey plaster coop"},
+  "w303515500": {"wall_color": "#e0cfa0", "roof": "hipped", "window": "brown", "style": "1930 ochre villa"},
+
+  "w303518214": {"wall_color": "#c9c2b2", "roof": "flat", "window": "dark", "style": "tall grey block on the corner"},
+  "w303518215": {"wall_color": "#dcc98f", "roof": "gabled", "window": "brown", "style": "1930 yellow-cream villa"},
+  "w303515499": {"wall_color": "#cbb28e", "roof": "flat", "shops": true, "style": "beige block, snack to the street"}
+}

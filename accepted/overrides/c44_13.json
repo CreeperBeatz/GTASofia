@@ -1,0 +1,52 @@
+{
+  "w166205412": {
+    "arch": "tower",
+    "style": "bare",
+    "wall_color": "#989083",
+    "balcony": "mixed",
+    "window": "white",
+    "insulated": 0,
+    "accent": "#8d8578"
+  },
+  "w166203541": {
+    "arch": "tower",
+    "style": "bare",
+    "wall_color": "#a2968a",
+    "balcony": "mixed",
+    "window": "brown",
+    "insulated": 0,
+    "accent": "#978b7e"
+  },
+  "w166203504": {
+    "arch": "tower",
+    "style": "renovated",
+    "wall_color": "#d3cfc4",
+    "wall_color2": "#8a9a94",
+    "balcony": "glazed",
+    "window": "white",
+    "insulated": 0.15,
+    "accent": "#b9b5aa"
+  },
+  "w258881971": {
+    "arch": "house",
+    "wall_color": "#dccfae",
+    "roof": "gabled",
+    "roof_color": "#9a4f3a",
+    "window": "white"
+  },
+  "w412842591": {
+    "arch": "retail",
+    "style": "pavilion",
+    "shops": true,
+    "wall_color": "#c9c2b4",
+    "accent": "#8a5a44"
+  },
+  "w166204043": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#8f9498",
+    "wall_color": "#b0aa9c",
+    "doors": true
+  }
+}

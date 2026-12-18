@@ -1,0 +1,11 @@
+{
+  "w221987303": {"wall_color": "#ddd6c6", "balcony": "glazed"},
+  "w331795831": {"wall_color": "#cfc8b8", "balcony": "glazed"},
+  "w329347221": {"wall_color": "#b9b4a6", "balcony": "glazed"},
+  "w166109716": {"wall_color": "#d8d5cb", "accent": "#b05038"},
+  "w385144159": {"style": "garage"},
+  "m2746316569": {"wall_color": "#cfc0a2"},
+  "m2747316580": {"wall_color": "#d6d2c4"},
+  "w1556376690": {"shops": true},
+  "w1556376691": {"shops": true}
+}

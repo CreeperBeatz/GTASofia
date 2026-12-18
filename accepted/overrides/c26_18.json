@@ -1,0 +1,11 @@
+{
+  "w347744279": {"arch": "utility", "height": 1.6, "style": "shed"},
+  "w96646571": {"arch": "public", "height": 13, "roof_color": "#5d8a78", "wall_color": "#b06a52", "accent": "#c98f74", "accent2": "#6f9484"},
+  "w303660614": {"shops": true, "balcony": "mixed"},
+  "w312087103": {"arch": "brick", "wall_color": "#ddd2ba", "roof_color": "#8a5a44", "window": "white"},
+  "w303660615": {"arch": "brick", "wall_color": "#d8cdb4"},
+  "w166213514": {"arch": "brick", "wall_color": "#d5cbb2", "balcony": "open"},
+  "w303660611": {"wall_color": "#d8cdb4"},
+  "w303660613": {"shops": true, "balcony": "open"},
+  "w303660214": {"shops": true}
+}

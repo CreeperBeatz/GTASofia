@@ -1,0 +1,5 @@
+{
+  "w1049101094": {"wall_color": "#c2a179", "shops": true, "window": "dark", "roof": "flat", "balcony": "open"},
+  "w546925110": {"wall_color": "#cfc6b1", "shops": true, "window": "brown"},
+  "w546925108": {"style": "shed", "roof": "mono", "wall_color": "#aca89e", "roof_color": "#7d7466"}
+}

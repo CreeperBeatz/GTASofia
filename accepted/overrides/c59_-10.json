@@ -1,0 +1,7 @@
+{
+  "w36377604": {"arch": "public", "wall_color": "#cfc7b4", "wall_color2": "#b9c2b0", "roof": "flat"},
+  "w36377603": {"arch": "public", "wall_color": "#cfc8b2", "roof": "flat"},
+  "w434581548": {"arch": "retail", "shops": true, "style": "pavilion", "wall_color": "#d8d3c8"},
+  "w441055464": {"arch": "retail", "shops": true, "style": "plain", "wall_color": "#cfc9bc"},
+  "w590275570": {"arch": "retail", "shops": true, "style": "plain", "wall_color": "#c9c2b2"}
+}

@@ -1,0 +1,43 @@
+{
+  "_comment": "c20_12 (Krasno Selo West): targeted variety for the brick co-op blocks, the 1966 ribbon office at Vitosha 126 and the 12-floor hotel at Vitosha 106. Colours muted, per docs/SOFIA.md.",
+
+  "w299378336": {"arch": "office", "style": "hotel", "wall_color": "#d9cfb6", "accent": "#b3a98f", "roof_color": "#707a72", "canopy": true, "shops": true},
+  "w299379262": {"arch": "office", "style": "ribbon", "wall_color": "#c8bfa6", "shops": true},
+
+  "w299376906": {"window": "white"},
+  "w299376909": {"window": "brown"},
+  "w299376905": {"window": "white"},
+  "w299378343": {"window": "brown"},
+  "w299378338": {"window": "dark"},
+  "w692526541": {"window": "white"},
+  "w299378350": {"window": "white"},
+  "w299376899": {"window": "white"},
+  "w299376892": {"window": "brown"},
+  "w303636609": {"window": "white"},
+  "w505922384": {"window": "white"},
+  "w505922382": {"window": "brown", "insulated": 0.2},
+
+  "w299376912": {"wall_color": "#e0d5b8"},
+  "w299376889": {"wall_color": "#d7b6ad", "roof": "hipped"},
+  "w299355126": {"wall_color": "#cbb98d"},
+  "w303636610": {"insulated": 0.3, "window": "white"},
+
+  "w299378347": {"insulated": 0.25},
+  "w299355114": {"insulated": 0.2},
+  "w692074981": {"insulated": 0.2},
+  "w299378730": {"insulated": 0.3, "balcony": "open"},
+  "w299378345": {"insulated": 0.3},
+
+  "w303636613": {"insulated": 0.35, "balcony": "glazed"},
+  "w690852818": {"insulated": 0.3, "balcony": "glazed"},
+  "w299376900": {"insulated": 0.4, "balcony": "glazed"},
+  "w299378729": {"insulated": 0.3, "balcony": "glazed", "window": "dark"},
+  "w505922381": {"insulated": 0.2, "balcony": "glazed", "window": "dark"},
+
+  "w692485602": {"arch": "brick", "wall_color": "#ddd6c4", "window": "white", "balcony": "mixed"},
+
+  "w299378344": {"balcony": "none"},
+  "w299376902": {"balcony": "open"},
+  "w299378349": {"balcony": "none"},
+  "w299376913": {"window": "brown"}
+}

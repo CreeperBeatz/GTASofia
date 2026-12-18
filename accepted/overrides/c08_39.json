@@ -1,0 +1,6 @@
+{
+  "w146985341": {"style": "painted", "insulated": 1.0, "balcony": "glazed", "window": "white", "wall_color": "#d3ccbc", "accent": "#9aa7a9", "wall_color2": "#b9c3c0"},
+  "w146985343": {"style": "bare", "insulated": 0.3, "balcony": "mixed", "window": "brown", "wall_color": "#b7b2a4", "accent": "#82806f"},
+  "w147873118": {"style": "painted", "insulated": 1.0, "window": "dark", "wall_color": "#c6c4b6", "accent": "#5f6a6e", "shops": true},
+  "w147873121": {"style": "painted", "insulated": 0.5, "balcony": "mixed", "window": "white", "shops": true, "wall_color": "#cdc9ba", "accent": "#8f9a9c"}
+}

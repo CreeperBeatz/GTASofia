@@ -1,0 +1,30 @@
+{
+  "w1038078004": {
+    "arch": "utility",
+    "style": "hall",
+    "wall_color": "#c9c3b6",
+    "roof_color": "#85898b",
+    "roof": "flat",
+    "doors": true
+  },
+  "w1038078003": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#c6bfae",
+    "roof_color": "#8b8d8c"
+  },
+  "m2925419700": {
+    "arch": "house",
+    "wall_color": "#e7dfca",
+    "roof": "gabled",
+    "roof_color": "#9a503a",
+    "window": "white"
+  },
+  "m2931219729": {
+    "arch": "house",
+    "wall_color": "#d8c49c",
+    "roof": "hipped",
+    "roof_color": "#93503b",
+    "window": "brown"
+  }
+}

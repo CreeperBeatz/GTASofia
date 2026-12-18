@@ -1,0 +1,10 @@
+{
+  "w259272659": {"arch": "utility", "style": "carport", "roof_color": "#c9c6bd"},
+  "w166930096": {"arch": "brick", "wall_color": "#e3d3b3", "roof": "hipped", "balcony": "none", "window": "white"},
+  "w166930172": {"arch": "brick", "wall_color": "#d9a98c", "roof": "hipped", "balcony": "none", "window": "white"},
+  "w166930218": {"arch": "brick", "wall_color": "#dcc48f", "roof": "hipped", "balcony": "none", "window": "white"},
+  "w166929960": {"arch": "panel", "wall_color": "#cfc9bb", "insulated": 0.4, "balcony": "mixed", "window": "brown"},
+  "w166929886": {"arch": "panel", "wall_color": "#c8c2b4", "insulated": 0.15, "balcony": "mixed", "window": "white"},
+  "w1488396843": {"arch": "panel", "wall_color": "#d5cebf", "shops": true, "insulated": 0.2},
+  "w166929409": {"arch": "modern", "wall_color": "#e5ddcd", "accent": "#b8734a", "shops": true}
+}

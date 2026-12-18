@@ -1,0 +1,112 @@
+{
+ "w174920898": {
+  "wall_color": "#d9cfb6",
+  "accent": "#b0a78d",
+  "balcony": "mixed",
+  "window": "brown",
+  "base": "clinker"
+ },
+ "w174906522": {
+  "wall_color": "#d6ccb2",
+  "accent": "#a89f85",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w414717710": {
+  "wall_color": "#cfc8b2",
+  "accent": "#9aa0a3",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w312687572": {
+  "wall_color": "#d5cbb0",
+  "accent": "#b3a98d",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w312687552": {
+  "wall_color": "#c9c3ae",
+  "accent": "#a8a294",
+  "balcony": "open",
+  "window": "dark"
+ },
+ "w868637627": {
+  "wall_color": "#d8d0b8",
+  "accent": "#b5ac8e",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w174906542": {
+  "wall_color": "#d2c8ab",
+  "accent": "#b0a68a",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w174906455": {
+  "wall_color": "#cdc7b4",
+  "accent": "#9aa0a3",
+  "balcony": "open",
+  "window": "dark"
+ },
+ "w414720693": {
+  "wall_color": "#d7cdb2",
+  "accent": "#b8ae90",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w1125375838": {
+  "wall_color": "#d9d0b4",
+  "accent": "#b5ab8d",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w174920909": {
+  "wall_color": "#cfc7b0",
+  "accent": "#a8a294",
+  "balcony": "open",
+  "window": "dark"
+ },
+ "w174921024": {
+  "arch": "modern",
+  "wall_color": "#d4cab0",
+  "accent": "#b0a78d",
+  "balcony": "mixed",
+  "window": "brown",
+  "base": "clinker"
+ },
+ "w312687532": {
+  "arch": "modern",
+  "wall_color": "#c9c0a6",
+  "accent": "#9aa0a3",
+  "balcony": "open",
+  "window": "dark",
+  "base": "clinker"
+ },
+ "w174920908": {
+  "wall_color": "#c2a678",
+  "accent": "#cbbfa8",
+  "window": "brown",
+  "roof": "tile"
+ },
+ "w437357113": {
+  "wall_color": "#c6ab7e",
+  "accent": "#c9bca4",
+  "window": "brown"
+ },
+ "w868637291": {
+  "wall_color": "#bfa57b",
+  "accent": "#cbbfa8",
+  "window": "brown"
+ },
+ "w414720670": {
+  "arch": "brick",
+  "wall_color": "#c4a878",
+  "accent": "#c9bca4",
+  "window": "brown",
+  "roof": "tile"
+ },
+ "m1743420044": {
+  "arch": "utility",
+  "style": "shed"
+ }
+}

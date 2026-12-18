@@ -1,0 +1,17 @@
+{
+  "w109211779": {"wall_color": "#b0705a", "insulated": 0.25, "window": "white"},
+  "w109211789": {"wall_color": "#c8b69b", "insulated": 0.3, "window": "white"},
+  "w109211491": {"wall_color": "#a0604a", "insulated": 0.2},
+  "w109211545": {"wall_color": "#d3b3a4", "insulated": 0.3, "window": "white"},
+  "w109211587": {"wall_color": "#d0bd8d", "insulated": 0.25},
+  "w109211440": {"wall_color": "#c2c3bd", "insulated": 0.35, "window": "brown"},
+  "w109211754": {"wall_color": "#986450", "insulated": 0.3},
+  "w109211409": {"wall_color": "#e0d5b8", "insulated": 0.3},
+  "w109211880": {"wall_color": "#cfc6b1", "insulated": 0.4, "window": "white"},
+  "w109213564": {"wall_color": "#b87e66", "roof": "gabled"},
+  "w109202646": {"arch": "brick", "roof": "flat", "balcony": "none", "wall_color": "#b0644a", "window": "dark", "style": "brick"},
+  "w605881807": {"shops": true},
+  "m1998624097": {"shops": true},
+  "w166925240": {"style": "hall"},
+  "w166925742": {"style": "garage"}
+}

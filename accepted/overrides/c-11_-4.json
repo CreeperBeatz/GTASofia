@@ -1,0 +1,7 @@
+{
+  "w493136272": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#cfc9bc", "accent": "#a65a41"},
+  "w1068742804": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#c9c2b2", "accent": "#6b4a3c"},
+  "w489147936": {"arch": "house", "wall_color": "#e6dcc4", "window": "brown", "roof": "gabled"},
+  "w506747213": {"arch": "house", "wall_color": "#e0cfa0", "window": "brown"},
+  "w506747214": {"arch": "house", "wall_color": "#cfc9bc", "window": "white"}
+}

@@ -1,0 +1,21 @@
+{
+  "w405206791": {"wall_color": "#e6dcc4", "roof": "hipped", "roof_color": "#8d5645", "window": "white"},
+  "w405206787": {"wall_color": "#d9bd7c", "roof": "hipped", "roof_color": "#96604c", "window": "brown"},
+  "w405206760": {"wall_color": "#ece4d2", "roof": "gabled", "roof_color": "#7f5343", "window": "white"},
+  "w1179774760": {"wall_color": "#cbb08e", "roof": "gabled", "roof_color": "#8d5645", "window": "brown"},
+  "w405200529": {"wall_color": "#f0ebdc", "roof": "hipped", "roof_color": "#96604c", "window": "white"},
+  "w405206788": {"wall_color": "#d3b49c", "roof": "hipped", "roof_color": "#7f5343", "window": "white"},
+  "w405206780": {"wall_color": "#e0cfa0", "roof": "gabled", "roof_color": "#a06a52", "window": "brown"},
+  "w405206784": {"wall_color": "#c4c0b2", "roof": "hipped", "roof_color": "#75797d", "window": "dark"},
+  "w405206761": {"wall_color": "#d9c9a8", "roof": "hipped", "roof_color": "#8d5645", "window": "white"},
+  "w405206797": {"wall_color": "#e8d9b8", "roof": "gabled", "roof_color": "#96604c", "window": "brown"},
+  "w1087314376": {"wall_color": "#b8ab97", "roof": "gabled", "roof_color": "#6a747a", "window": "dark"},
+  "w405206773": {"wall_color": "#cfa98f", "roof": "hipped", "roof_color": "#8d5645", "window": "white"},
+  "w1087314375": {"wall_color": "#d9c9a8", "roof": "hipped", "roof_color": "#7f5343", "window": "brown"},
+  "w405200543": {"wall_color": "#ece4d2", "roof": "gabled", "roof_color": "#a06a52", "window": "white"},
+  "m2711013730": {"wall_color": "#e2c98a", "roof": "hipped", "roof_color": "#96604c", "window": "white"},
+  "m2717213747": {"wall_color": "#d8ad7e", "roof": "gabled", "roof_color": "#8d5645", "window": "brown"},
+  "m2717813762": {"wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#7f5343", "window": "white"},
+  "m2700013792": {"wall_color": "#cbb08e", "roof": "hipped", "roof_color": "#6a747a", "window": "brown"},
+  "m2708013710": {"arch": "modern", "wall_color": "#cfc9bc", "wall_color2": "#b9c2b0", "accent": "#a9766b", "roof": "flat", "window": "white", "levels": 4}
+}

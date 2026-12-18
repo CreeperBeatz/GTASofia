@@ -1,0 +1,8 @@
+{
+  "w166930171": {"arch": "brick", "wall_color": "#c9b48e", "window": "brown", "balcony": "none"},
+  "w166930212": {"wall_color": "#ddc48f", "window": "brown"},
+  "w166930356": {"wall_color": "#e5dbc4", "window": "white"},
+  "w166930322": {"arch": "house", "wall_color": "#d7c7a7", "window": "white"},
+  "w166930394": {"wall_color": "#d9bda1", "window": "white"},
+  "w478164237": {"style": "pavilion", "wall_color": "#d6cfbd"}
+}

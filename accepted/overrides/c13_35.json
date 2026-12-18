@@ -1,0 +1,11 @@
+{
+  "w24627930": {"insulated": 0.3, "wall_color": "#d0c9ba", "window": "brown", "balcony": "mixed", "shops": true},
+  "w24770438": {"roof": "flat"},
+  "w1199518492": {"style": "hall", "roof": "flat"},
+  "w1111600023": {"roof": "flat", "wall_color": "#d8cdb6"},
+  "w1111600026": {"shops": true, "style": "block"},
+  "w1306414468": {"shops": true},
+  "w552567400": {"arch": "retail", "style": "kiosk", "shops": true},
+  "w627259133": {"shops": true},
+  "w621090770": {"wall_color": "#b98d6f"}
+}

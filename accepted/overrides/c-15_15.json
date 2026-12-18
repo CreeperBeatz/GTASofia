@@ -1,0 +1,7 @@
+{
+  "w532781695": {"arch": "fallback", "wall_color": "#eae4d4", "roof_color": "#9a4f3a", "window": "white", "roof": "flat"},
+  "w244089015": {"roof_color": "#b6b2a8"},
+  "w1293419650": {"style": "construction", "wall_color": "#9aa0a2"},
+  "w532768321": {"style": "hall", "roof": "gable", "wall_color": "#b9b4a6", "roof_color": "#84898a"},
+  "w532985144": {"wall_color": "#e0d4b8", "roof": "gabled", "window": "brown"}
+}

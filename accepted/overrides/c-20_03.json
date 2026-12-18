@@ -1,0 +1,8 @@
+{
+  "buildings": {
+    "m1432219105": {"wall_color": "#e2d5b8", "accent": "#9a6a4a", "roof": "gabled", "window": "white"},
+    "m1435219112": {"wall_color": "#d9ccb0", "roof": "gabled", "window": "brown"},
+    "m1432019122": {"wall_color": "#e6dcc6", "roof": "gabled", "window": "brown"},
+    "m1433619117": {"wall_color": "#d6c9ac", "roof": "hipped", "window": "brown"}
+  }
+}

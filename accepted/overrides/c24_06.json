@@ -1,0 +1,5 @@
+{
+  "w166213119": {"arch": "public", "wall_color": "#e8e0ce", "roof": "hipped", "roof_color": "#a65a41"},
+  "w166217466": {"arch": "office", "style": "stone", "wall_color": "#ddd5c4"},
+  "w1593992179": {"arch": "utility", "style": "guard", "wall_color": "#c9c2b2"}
+}

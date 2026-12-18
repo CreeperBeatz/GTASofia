@@ -1,0 +1,21 @@
+{
+  "w167326528": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "wall_color": "#bcb7aa",
+    "roof_color": "#909595",
+    "doors": true
+  },
+  "m2884516888": {
+    "arch": "brick",
+    "wall_color": "#d0c3a8",
+    "accent": "#e2dbc6",
+    "roof": "flat",
+    "roof_color": "#8b8a86",
+    "balcony": "none",
+    "window": "brown",
+    "insulated": 0.25,
+    "style": "1970s office block, cream plaster, stone plinth"
+  }
+}

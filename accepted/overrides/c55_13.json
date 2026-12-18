@@ -1,0 +1,39 @@
+{
+  "w264561700": {
+    "arch": "modern",
+    "style": "box",
+    "wall_color": "#e2d8c8",
+    "accent": "#84878a",
+    "balcony": "none",
+    "shops": false,
+    "window": "white",
+    "roof": "flat"
+  },
+  "w264561682": {
+    "arch": "modern",
+    "style": "box",
+    "wall_color": "#ece9e1",
+    "accent": "#5c6165",
+    "balcony": "none",
+    "shops": false,
+    "window": "dark",
+    "roof": "flat"
+  },
+  "w264561681": {
+    "arch": "modern",
+    "style": "box",
+    "wall_color": "#ddd3bf",
+    "accent": "#84878a",
+    "balcony": "none",
+    "shops": false,
+    "window": "dark",
+    "roof": "flat"
+  },
+  "w463502368": {
+    "arch": "utility",
+    "style": "hall",
+    "wall_color": "#b9b5aa",
+    "roof": "flat",
+    "doors": true
+  }
+}

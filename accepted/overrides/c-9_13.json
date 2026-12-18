@@ -1,0 +1,13 @@
+{
+  "w167325609": {"arch": "panel", "wall_color": "#d2cab2", "balcony": "glazed", "window": "white", "insulated": 0.4},
+  "w167325694": {"arch": "panel", "wall_color": "#c6bda8", "balcony": "mixed", "window": "brown", "insulated": 0.3},
+  "w167325844": {"arch": "tower", "wall_color": "#c8c0ae", "wall_color2": "#a9a190", "accent": "#8a5a44", "balcony": "mixed", "window": "dark", "insulated": 0.25},
+  "w167324428": {"arch": "retail", "style": "block", "wall_color": "#d6cdb8", "accent": "#7a8894", "shops": true},
+  "w239572335": {"arch": "brick", "wall_color": "#d3b98c", "accent": "#efe9da", "roof": "hipped", "roof_color": "#9a4f3a", "balcony": "open", "window": "white"},
+  "w167324180": {"arch": "utility", "style": "hall", "wall_color": "#b9b4a6"},
+  "w1099428374": {"arch": "modern", "wall_color": "#d8d4c6", "window": "white"},
+  "w1317411714": {"arch": "retail", "style": "kiosk", "wall_color": "#c9c2b0"},
+  "w443099527": {"arch": "public", "wall_color": "#e6e2d6", "accent": "#b9b0a0"},
+  "w443099531": {"arch": "utility", "style": "substation"},
+  "w443099534": {"arch": "utility", "style": "substation"}
+}

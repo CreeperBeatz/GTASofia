@@ -1,0 +1,6 @@
+{
+  "w1341059303": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b5b1a5", "roof_color": "#7d7466"},
+  "m2853013414": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "brown"},
+  "m2855513415": {"arch": "utility", "style": "shed", "wall_color": "#8a5f43", "roof_color": "#6f7a76"},
+  "m2852413468": {"arch": "utility", "style": "shed", "wall_color": "#6f7a70", "roof_color": "#84705a"}
+}

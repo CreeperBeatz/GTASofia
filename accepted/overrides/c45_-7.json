@@ -1,0 +1,7 @@
+{
+  "w166111782": {"arch": "tower", "style": "bare", "balcony": "open"},
+  "w166111788": {"arch": "tower", "style": "bare", "balcony": "mixed"},
+  "w166111755": {"arch": "panel", "style": "bare", "insulated": 0.0, "balcony": "open"},
+  "w223645544": {"arch": "retail", "style": "market"},
+  "w223657804": {"arch": "retail", "style": "block"}
+}

@@ -1,0 +1,5 @@
+{
+  "w589917906": {"style": "hall", "wall_color": "#a6a69c", "roof_color": "#82817b", "doors": false},
+  "w226214610": {"style": "cream", "window": "dark"},
+  "w226210651": {"style": "box", "balcony": "none", "shops": false}
+}

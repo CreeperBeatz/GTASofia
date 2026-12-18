@@ -1,0 +1,8 @@
+{
+  "w1233998150": {"wall_color": "#e9dcc6", "accent": "#9db28c", "balcony": "glazed", "insulated": 0.35},
+  "w1233998151": {"wall_color": "#dcc9a0", "shops": true},
+  "w1233998152": {"wall_color": "#b9b5aa"},
+  "w1233998153": {"wall_color": "#c2beb0", "shops": true},
+  "w1287196102": {"balcony": "none", "wall_color": "#c2c3bd", "window": "white"},
+  "w1287196098": {"wall_color": "#d9c9a8"}
+}

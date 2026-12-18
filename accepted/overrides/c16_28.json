@@ -1,0 +1,64 @@
+{
+  "w166929224": {
+    "arch": "panel",
+    "style": "bare",
+    "wall_color": "#b6ae9e",
+    "wall_color2": "#a39b8c",
+    "balcony": "mixed",
+    "shops": true,
+    "insulated": 0.5,
+    "window": "white",
+    "roof": "flat"
+  },
+  "w166929204": {
+    "arch": "panel",
+    "style": "painted",
+    "wall_color": "#c9c1af",
+    "wall_color2": "#b5ad9c",
+    "accent": "#7a8894",
+    "balcony": "glazed",
+    "shops": false,
+    "insulated": 0.3,
+    "window": "white",
+    "roof": "flat"
+  },
+  "w478164236": {
+    "arch": "retail",
+    "style": "pavilion",
+    "wall_color": "#c8c3b4",
+    "accent": "#5a7a52",
+    "shops": true,
+    "roof": "flat"
+  },
+  "w96493794": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#b8b2a4",
+    "wall_color2": "#a29c8e",
+    "shops": false,
+    "canopy": false
+  },
+  "w779282030": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#b0aca0",
+    "roof_color": "#8f9494",
+    "roof": "flat",
+    "doors": true
+  },
+  "m2148324171": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#b9b5aa",
+    "roof": "gable"
+  },
+  "w96493800": {
+    "arch": "utility",
+    "style": "hall",
+    "wall_color": "#aca89c",
+    "wall_color2": "#9d9a92",
+    "roof": "mono",
+    "roof_color": "#7d8486",
+    "doors": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "w531937749": {
+    "arch": "office",
+    "style": "curtain",
+    "canopy": true,
+    "flags": false
+  },
+  "w161147153": {
+    "arch": "office",
+    "style": "ribbon",
+    "shops": true,
+    "canopy": true
+  },
+  "w219672607": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "flat",
+    "wall_color": "#b0aca0",
+    "roof_color": "#93989a",
+    "doors": true
+  }
+}

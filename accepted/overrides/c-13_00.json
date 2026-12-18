@@ -1,0 +1,26 @@
+{
+ "w226212330": {
+  "arch": "retail",
+  "shops": true,
+  "wall_color": "#d8cbaa",
+  "window": "brown",
+  "insulated": 0
+ },
+ "w226212285": {
+  "arch": "utility",
+  "style": "hall",
+  "roof": "flat",
+  "wall_color": "#b5b2a6",
+  "roof_color": "#8f9494",
+  "insulated": 0
+ },
+ "w226210655": {
+  "arch": "brick",
+  "roof": "flat",
+  "balcony": "none",
+  "shops": false,
+  "wall_color": "#c6c0b0",
+  "window": "brown",
+  "insulated": 0
+ }
+}

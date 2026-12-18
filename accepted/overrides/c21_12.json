@@ -1,0 +1,5 @@
+{
+  "_comment": "c21_12: NDK. The public arch leaves the 40 m main hall as a blank beige mass (its parts carry no level counts); the office stone style windows the full height - cream walls, dark glass, string courses, and the copper-green roof of the real building (photos/landmarks/w157725682_4.jpg).",
+
+  "w157725682": {"arch": "office", "style": "hotel", "wall_color": "#d3cab0", "roof_color": "#5d8a76", "shops": true, "canopy": true}
+}

@@ -1,0 +1,12 @@
+{
+  "w465168780": {"arch": "office", "style": "ribbon", "levels": 9},
+  "w363233674": {"arch": "office", "style": "ribbon", "levels": 4},
+  "w465168782": {"arch": "office", "style": "ribbon", "levels": 2},
+  "w363233640": {"arch": "retail", "style": "pavilion", "shops": true},
+  "w363233679": {"arch": "retail", "style": "pavilion", "shops": true},
+  "m1968724645": {"arch": "utility", "style": "hall", "levels": 1},
+  "w363233671": {"arch": "utility", "style": "hall", "levels": 1, "wall_color": "#b0aca0"},
+  "w363233666": {"arch": "utility", "style": "hall", "levels": 1, "wall_color": "#c4bcac"},
+  "w166924691": {"arch": "utility", "style": "hall", "levels": 1, "wall_color": "#c9c2b4"},
+  "m1971824663": {"arch": "utility", "style": "hall", "levels": 1}
+}

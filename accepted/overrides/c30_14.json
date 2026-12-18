@@ -1,0 +1,236 @@
+{
+ "_comment": "c30_14 Zagore: boulevard co-op blocks + Asen II/Viktor Yugo/Gogol/Zagore 4-7fl blocks in sun-faded creams, ochres, salmon; small flats keep the house look. Palette per photos/wikimedia/128.jpg (salmon+cream co-op) and survey kyustendil street (grey old houses).",
+ "w286593935": {
+  "wall_color": "#e0d5b8",
+  "wall_color2": "#ece6d6",
+  "roof_color": "#9a4f3a",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.1
+ },
+ "w286593941": {
+  "wall_color": "#d3b87f",
+  "wall_color2": "#e6dcc4",
+  "roof_color": "#a65a41",
+  "balcony": "mixed",
+  "window": "brown",
+  "insulated": 0.35
+ },
+ "w286593939": {
+  "wall_color": "#e6dcc4",
+  "balcony": "none",
+  "window": "white"
+ },
+ "w286610256": {
+  "wall_color": "#d8ad7e",
+  "wall_color2": "#e6dcc4",
+  "balcony": "open",
+  "window": "white",
+  "insulated": 0.2
+ },
+ "w166216493": {
+  "wall_color": "#e0d5b8",
+  "wall_color2": "#ece6d6",
+  "roof_color": "#8c4636"
+ },
+ "w286589199": {
+  "wall_color": "#cf9a80",
+  "wall_color2": "#e6dcc4",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w286589193": {
+  "wall_color": "#d7b6ad",
+  "wall_color2": "#ece6d6",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.3
+ },
+ "w286589197": {
+  "wall_color": "#cfc9bc",
+  "wall_color2": "#e0d5b8",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w286589202": {
+  "wall_color": "#d8ad7e",
+  "wall_color2": "#e6dcc4",
+  "balcony": "open",
+  "window": "white",
+  "insulated": 0.15
+ },
+ "w286589198": {
+  "wall_color": "#e0d5b8",
+  "wall_color2": "#ece6d6",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w286593945": {
+  "wall_color": "#cf9a80",
+  "wall_color2": "#e0d5b8",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.4
+ },
+ "w286593942": {
+  "wall_color": "#e6dcc4",
+  "wall_color2": "#d9cbb0",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w694217195": {
+  "wall_color": "#d7b6ad",
+  "wall_color2": "#ece6d6",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w694217194": {
+  "wall_color": "#c2bcae",
+  "wall_color2": "#e0d5b8",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.2
+ },
+ "w436194756": {
+  "wall_color": "#e6dcc4",
+  "wall_color2": "#e0d5b8",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w436194755": {
+  "wall_color": "#d3b87f",
+  "wall_color2": "#ece6d6",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w286586362": {
+  "wall_color": "#cf9a80",
+  "wall_color2": "#e6dcc4",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.3
+ },
+ "w286589189": {
+  "wall_color": "#c2bcae",
+  "wall_color2": "#e0d5b8",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w286586364": {
+  "wall_color": "#e0d5b8",
+  "wall_color2": "#ece6d6",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.3
+ },
+ "w694217196": {
+  "arch": "modern",
+  "wall_color": "#e9dcc6",
+  "accent": "#b84a36",
+  "balcony": "glazed",
+  "window": "dark"
+ },
+ "w866950557": {
+  "wall_color": "#e0d5b8",
+  "wall_color2": "#ece6d6",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w866950558": {
+  "wall_color": "#d7b6ad",
+  "wall_color2": "#e6dcc4",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.2
+ },
+ "w286593940": {
+  "wall_color": "#e6dcc4",
+  "balcony": "none",
+  "window": "brown"
+ },
+ "w286593947": {
+  "wall_color": "#cfc9bc",
+  "wall_color2": "#e0d5b8",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w286589200": {
+  "wall_color": "#cf9a80",
+  "wall_color2": "#e6dcc4",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w286593937": {
+  "wall_color": "#e6dcc4",
+  "wall_color2": "#e0d5b8",
+  "balcony": "none",
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w867043102": {
+  "wall_color": "#d3b87f",
+  "wall_color2": "#ece6d6",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w286589201": {
+  "wall_color": "#b9c4ae",
+  "wall_color2": "#e0d5b8",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w286593946": {
+  "wall_color": "#e0d5b8",
+  "wall_color2": "#ece6d6",
+  "balcony": "open",
+  "window": "white",
+  "insulated": 0.2
+ },
+ "w286594439": {
+  "wall_color": "#e6dcc4",
+  "wall_color2": "#e0d5b8",
+  "balcony": "mixed",
+  "window": "white"
+ },
+ "w859818844": {
+  "wall_color": "#d8ad7e",
+  "wall_color2": "#ece6d6",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w286610249": {
+  "wall_color": "#cf9a80",
+  "wall_color2": "#e6dcc4",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.3
+ },
+ "w286610262": {
+  "wall_color": "#e0d5b8",
+  "wall_color2": "#ece6d6",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w286593934": {
+  "wall_color": "#d7b6ad",
+  "wall_color2": "#e6dcc4",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w867045723": {
+  "wall_color": "#c2bcae",
+  "wall_color2": "#e0d5b8",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w286594385": {
+  "wall_color": "#d3b87f",
+  "wall_color2": "#ece6d6",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w286593938": {
+  "roof": "flat"
+ }
+}

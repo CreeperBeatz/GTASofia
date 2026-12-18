@@ -1,0 +1,7 @@
+{
+  "w117065734": {"wall_color": "#c6c9c3", "wall_color2": "#a9afab", "roof_color": "#7b8286"},
+  "w117065725": {"wall_color": "#c9bfa6", "window": "brown"},
+  "w117065723": {"wall_color": "#b9bdb4", "window": "white"},
+  "m204": {"wall_color": "#c4bdac", "roof_color": "#6f7a76"},
+  "m221": {"roof_color": "#8a5a41"}
+}

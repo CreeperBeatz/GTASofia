@@ -1,0 +1,12 @@
+{
+  "w167327177": {"arch": "panel", "wall_color": "#ece7d8", "accent": "#a4543e", "balcony": "mixed", "window": "white", "insulated": 1.0},
+  "w167327178": {"arch": "panel", "wall_color": "#b9b3a3", "balcony": "open", "window": "dark", "insulated": 0.2},
+  "w167327184": {"arch": "panel", "wall_color": "#d6d1c1", "balcony": "glazed", "window": "white", "insulated": 0.5},
+  "w167327185": {"arch": "panel", "wall_color": "#c2bba9", "balcony": "mixed", "window": "brown", "insulated": 0.25},
+  "w219514825": {"arch": "panel", "wall_color": "#ccc5b2", "shops": true, "balcony": "mixed", "window": "white", "insulated": 0.3},
+  "w167327189": {"arch": "panel", "wall_color": "#d9d4c6", "balcony": "mixed", "window": "brown", "insulated": 0.4},
+  "w167327190": {"arch": "panel", "wall_color": "#e9e2cf", "accent": "#5f7465", "balcony": "glazed", "window": "white", "insulated": 1.0},
+  "w167327191": {"arch": "panel", "wall_color": "#c7c1b0", "balcony": "mixed", "window": "brown", "insulated": 0.3},
+  "w167327193": {"arch": "panel", "wall_color": "#bfb9aa", "balcony": "open", "window": "dark", "insulated": 0.2},
+  "w364431934": {"arch": "retail", "style": "kiosk", "shops": true, "wall_color": "#c9c2b2"}
+}

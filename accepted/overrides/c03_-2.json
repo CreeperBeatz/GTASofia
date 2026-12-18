@@ -1,0 +1,33 @@
+{
+  "_comment": "c03_-2 Buxton South: 1950s-60s single-storey houses with warm lime-wash, 1970s-80s greyer plaster, 2000s small modern blocks. Two 1954 four-storey semis are small apartment blocks (brick), tiny 'yes' sheds become utility.",
+
+  "w1459853060": {"wall_color": "#e4d7b4"},
+  "w313432002":  {"wall_color": "#e8dcc2"},
+  "w313432021":  {"wall_color": "#e6d8b6"},
+  "w313432023":  {"wall_color": "#dccfae"},
+  "w313432049":  {"wall_color": "#e2d3ac"},
+  "w313432041":  {"wall_color": "#d9c49c"},
+  "w313431959":  {"wall_color": "#e0d2b0"},
+  "w313431974":  {"wall_color": "#dfd0a8"},
+  "w313431977":  {"wall_color": "#d3cbba"},
+  "w313432074":  {"wall_color": "#cfc9bc"},
+  "w313431992":  {"wall_color": "#d6cdbb"},
+  "w313431940":  {"wall_color": "#c9c4b6"},
+  "w313432005":  {"wall_color": "#ddd6c6"},
+
+  "w1263587201": {"arch": "brick", "wall_color": "#c99a80", "window": "white"},
+  "w313432017":  {"arch": "brick", "wall_color": "#c99a80", "window": "white"},
+
+  "w313432016": {"arch": "modern", "wall_color": "#e9e2d2"},
+  "w313431969": {"arch": "modern", "wall_color": "#e6d9bd"},
+
+  "w313431955": {"insulated": 0.25},
+  "w166215513": {"insulated": 0.2, "wall_color": "#c2a289"},
+  "w313432066": {"wall_color": "#e8dfc9"},
+
+  "w313431970": {"shops": true},
+
+  "m1899818052": {"arch": "utility", "style": "shed"},
+  "m1882718144": {"arch": "utility", "style": "shed"},
+  "w1459863347": {"arch": "utility", "style": "shed"}
+}

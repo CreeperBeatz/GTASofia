@@ -1,0 +1,14 @@
+{
+  "w251322500": {"arch": "modern", "wall_color": "#cfc8b8", "wall_color2": "#8f959a", "accent": "#7d8288", "balcony": "mixed", "insulated": 0.25, "window": "white", "roof": "flat"},
+  "w251469460": {"arch": "modern", "wall_color": "#d6cbb4", "accent": "#a89478", "balcony": "glazed", "window": "brown", "roof": "flat"},
+  "w166204029": {"arch": "brick", "wall_color": "#b98a70", "wall_color2": "#e3ddca", "balcony": "mixed", "window": "white", "roof": "flat"},
+  "w251355594": {"arch": "brick", "wall_color": "#c8b28e", "wall_color2": "#e8e2d2", "balcony": "open", "window": "white", "roof": "flat"},
+  "w251355603": {"arch": "brick", "wall_color": "#ad6a52", "wall_color2": "#e3ddca", "balcony": "open", "window": "brown", "roof": "flat"},
+  "w251468943": {"arch": "brick", "wall_color": "#cbb490", "wall_color2": "#e0d8c2", "balcony": "glazed", "window": "white", "roof": "flat"},
+  "w251469218": {"arch": "brick", "wall_color": "#c4ad8c", "balcony": "open", "window": "white", "roof": "flat", "levels": 5},
+  "w251355466": {"arch": "house", "roof": "gabled", "wall_color": "#d9c9a8", "roof_color": "#9a5a44", "window": "white"},
+  "w251355768": {"arch": "house", "roof": "gabled", "wall_color": "#e0cfa0", "roof_color": "#a0604a", "window": "brown"},
+  "w1175129457": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#d9d2c0"},
+  "w250361682": {"arch": "utility", "style": "garage", "roof": "gable"},
+  "m2634421175": {"arch": "utility", "style": "shed", "roof": "mono"}
+}

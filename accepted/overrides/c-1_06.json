@@ -1,0 +1,49 @@
+{
+  "_comment": "c-1_06 villa quarter: 1950-80s single-family houses, garage rows, two 1963/70 brick co-op blocks, 1998-2007 apartment blocks, two industrial halls. Muted lime-wash and grey-beige plaster, faded tile roofs.",
+
+  "w174775631": {"arch": "modern", "wall_color": "#e6dfcd", "window": "brown", "balcony": "open"},
+  "w437363109": {"arch": "modern", "wall_color": "#d9d2c3", "wall_color2": "#c9c4b8", "window": "dark", "balcony": "glazed"},
+  "w174775617": {"wall_color": "#e2d8c8", "window": "brown", "balcony": "mixed"},
+  "w174775636": {"wall_color": "#cfc9bc", "window": "white", "balcony": "mixed"},
+  "w997190104": {"wall_color": "#e6dfcd", "accent": "#93a08e", "window": "white", "balcony": "mixed", "insulated": 0.2},
+  "w437363124": {"wall_color": "#ddd3bf", "wall_color2": "#c9c4b8", "window": "dark", "shops": true, "balcony": "glazed"},
+  "w174775629": {"wall_color": "#e9e2d2", "accent": "#a85a44", "window": "brown", "balcony": "open"},
+  "w174775614": {"wall_color": "#cfc3a6", "window": "white", "balcony": "mixed"},
+  "w437363110": {"wall_color": "#e4d5b6", "accent": "#8c8f92", "window": "white", "balcony": "glazed"},
+
+  "w174775606": {"wall_color": "#a9825f", "roof": "flat", "window": "white", "insulated": 0.35, "balcony": "mixed"},
+  "w174775646": {"wall_color": "#d9c9a8", "window": "brown", "insulated": 0.25, "balcony": "mixed"},
+  "w1307055876": {"wall_color": "#c9bda6", "window": "white", "balcony": "open"},
+
+  "w437363125": {"shops": true, "style": "pavilion", "wall_color": "#d3d6cd", "roof": "flat"},
+  "w174775643": {"shops": true, "style": "pavilion", "wall_color": "#cbc9bc"},
+
+  "w167324299": {"style": "hall", "wall_color": "#b0aca0", "roof": "sawtooth"},
+  "w167323950": {"style": "hall", "wall_color": "#a8a49a", "roof": "flat"},
+  "w437363077": {"style": "garage", "roof": "flat", "wall_color": "#b3aea2"},
+  "w437363116": {"style": "garage", "roof": "flat"},
+
+  "w174775642": {"wall_color": "#e4dcc8", "roof": "gabled", "window": "white"},
+  "w174775634": {"wall_color": "#ddd2b4", "window": "white"},
+  "w174775613": {"wall_color": "#e0d6bd", "roof": "hipped", "window": "white"},
+  "w174775625": {"wall_color": "#c8c2b2", "window": "brown"},
+  "w174775630": {"wall_color": "#c2bdae", "window": "white"},
+  "w1307055877": {"wall_color": "#d3c9ae", "window": "white"},
+  "w174775602": {"wall_color": "#d8cdb0", "window": "white"},
+
+  "w174775627": {"wall_color": "#c5bfae", "window": "brown"},
+  "w174775632": {"wall_color": "#ded5c0", "window": "white"},
+  "w174775638": {"wall_color": "#e6e0d0", "window": "white"},
+
+  "w174775637": {"wall_color": "#dfd3b0", "window": "brown"},
+
+  "w437363079": {"wall_color": "#e0d6bd", "window": "white"},
+  "w174775612": {"wall_color": "#e8e2d2", "window": "white"},
+  "w174775597": {"wall_color": "#d9cfae", "window": "white"},
+  "w174775644": {"wall_color": "#cfc6b0", "window": "brown"},
+
+  "w437363092": {"wall_color": "#ddd2b4", "window": "white"},
+  "w437363097": {"wall_color": "#e4dcc8", "window": "white", "roof": "hipped"},
+  "w437363108": {"wall_color": "#d6cbb0", "window": "brown"},
+  "w437363063": {"wall_color": "#c9c3b1", "window": "white"}
+}

@@ -1,0 +1,9 @@
+{
+  "w461484852": {"arch": "retail", "wall_color": "#c6a68c", "wall_color2": "#b9977c", "accent": "#7c4a3a", "shops": true, "window": "white", "style": "block"},
+  "w442670146": {"wall_color": "#d8d2c4", "accent": "#a9b2b8", "balcony": "mixed", "window": "white", "insulated": 0.5},
+  "w45357521": {"wall_color": "#b5ae9e", "accent": "#6e6455", "shops": true, "style": "eat"},
+  "w923882046": {"wall_color": "#cfc8b8", "accent": "#9aa0a6", "window": "white", "insulated": 0.3},
+  "w442670171": {"wall_color": "#aebdc9", "wall_color2": "#e2ded2", "accent": "#6f8090", "window": "white"},
+  "w226074566": {"wall_color": "#b8826b", "accent": "#e3ddca", "window": "white", "balcony": "open", "insulated": 0.2},
+  "w235108834": {"wall_color": "#c9c4b6", "accent": "#8d8778", "shops": true, "style": "sport"}
+}

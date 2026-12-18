@@ -1,0 +1,10 @@
+{
+  "w166205808": {"arch": "modern", "window": "dark"},
+  "w166205689": {"arch": "brick", "window": "white"},
+  "w166205697": {"arch": "brick", "window": "brown"},
+  "w166205671": {"arch": "brick", "window": "white", "balcony": "open"},
+  "w166205665": {"arch": "brick", "window": "dark", "balcony": "open"},
+  "w166205656": {"arch": "brick", "window": "brown", "balcony": "mixed"},
+  "w166205707": {"window": "dark", "insulated": 0.3},
+  "w1241586104": {"arch": "retail", "style": "pavilion", "shops": true}
+}

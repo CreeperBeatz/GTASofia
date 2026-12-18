@@ -1,0 +1,25 @@
+{
+  "w590328891": {
+    "arch": "utility",
+    "style": "carport",
+    "roof_color": "#ced1d1"
+  },
+  "w590328892": {
+    "arch": "retail",
+    "style": "pavilion",
+    "wall_color": "#d8d5cb",
+    "shops": true
+  },
+  "w590328893": {
+    "arch": "retail",
+    "style": "pavilion",
+    "wall_color": "#ccd2cc",
+    "shops": true
+  },
+  "m2326224140": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#b0aca0",
+    "roof_color": "#6f7a76"
+  }
+}

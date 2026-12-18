@@ -1,0 +1,26 @@
+{
+  "w336058735": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#c9c2b1",
+    "wall_color2": "#b6afa0",
+    "accent": "#8d8578",
+    "roof_color": "#8b8a86",
+    "shops": false
+  },
+  "w353785112": {
+    "arch": "panel",
+    "style": "painted",
+    "wall_color": "#d6cfbd",
+    "wall_color2": "#c7c0ae",
+    "balcony": "mixed",
+    "window": "brown",
+    "insulated": 0.35
+  },
+  "w353785111": {
+    "wall_color": "#e4ddcb",
+    "accent": "#9c5348",
+    "window": "dark",
+    "balcony": "glazed"
+  }
+}

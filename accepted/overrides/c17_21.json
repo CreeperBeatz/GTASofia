@@ -1,0 +1,121 @@
+{
+ "w311465963": {
+  "arch": "panel",
+  "wall_color": "#c2bdb0",
+  "balcony": "glazed",
+  "shops": true,
+  "window": "brown",
+  "insulated": 0.3
+ },
+ "w311465949": {
+  "arch": "panel",
+  "wall_color": "#aaa79d",
+  "balcony": "open",
+  "shops": true,
+  "window": "white",
+  "insulated": 0.1
+ },
+ "w311471498": {
+  "arch": "panel",
+  "wall_color": "#b3aea3",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white",
+  "insulated": 0.2
+ },
+ "w311465961": {
+  "arch": "utility",
+  "style": "substation",
+  "wall_color": "#a9a49a"
+ },
+ "w311471496": {
+  "arch": "modern",
+  "wall_color": "#e7dfca",
+  "wall_color2": "#b0654a",
+  "window": "white"
+ },
+ "w311465962": {
+  "arch": "brick",
+  "levels": 4,
+  "wall_color": "#cbb489",
+  "shops": true,
+  "balcony": "open",
+  "window": "white"
+ },
+ "w311465959": {
+  "arch": "modern",
+  "wall_color": "#e4d9bd",
+  "wall_color2": "#96a9bc",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w311471491": {
+  "arch": "modern",
+  "wall_color": "#ece7da",
+  "wall_color2": "#8495a3",
+  "balcony": "glazed",
+  "shops": true
+ },
+ "w311465957": {
+  "arch": "brick",
+  "wall_color": "#cfc9bc",
+  "shops": true,
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w311465960": {
+  "arch": "brick",
+  "wall_color": "#d3c6a4",
+  "shops": true,
+  "balcony": "open",
+  "window": "white"
+ },
+ "w311202062": {
+  "arch": "brick",
+  "levels": 4,
+  "wall_color": "#cfc09a",
+  "shops": true,
+  "balcony": "open",
+  "window": "white"
+ },
+ "w724070320": {
+  "arch": "brick",
+  "wall_color": "#c9b896",
+  "shops": true,
+  "balcony": "open",
+  "window": "white"
+ },
+ "w311202072": {
+  "arch": "retail",
+  "wall_color": "#ccc0a2",
+  "accent": "#7a6149",
+  "shops": true
+ },
+ "w311202065": {
+  "arch": "retail",
+  "wall_color": "#d5cbae",
+  "shops": true
+ },
+ "w605860366": {
+  "arch": "retail",
+  "wall_color": "#cfc9bc",
+  "accent": "#8a7a5c"
+ },
+ "w1424528935": {
+  "arch": "brick",
+  "wall_color": "#b9c2b0",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w311474143": {
+  "arch": "retail",
+  "style": "eat",
+  "wall_color": "#e6dcc4",
+  "roof_color": "#9a4f3a"
+ },
+ "w311465956": {
+  "arch": "house",
+  "wall_color": "#e6dcc4",
+  "roof_color": "#9a4f3a"
+ }
+}

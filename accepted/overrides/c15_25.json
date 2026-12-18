@@ -1,0 +1,31 @@
+{
+  "r2225046": {"arch": "office", "style": "stone", "wall_color": "#c6c0af", "wall_color2": "#b3ad9c", "shops": false},
+  "w396615872": {"arch": "office", "wall_color": "#cbc5b4", "shops": false},
+  "w166926345": {"arch": "office", "style": "ribbon", "wall_color": "#b7b3a5", "shops": false},
+
+  "w166922761": {"arch": "panel", "wall_color": "#c5beac", "balcony": "mixed", "window": "brown", "insulated": 0.25, "shops": false},
+  "w166924049": {"arch": "brick", "wall_color": "#cd8f6d", "wall_color2": "#e7dabd", "roof": "flat", "balcony": "mixed", "shops": true, "window": "white"},
+  "w396615874": {"arch": "house", "wall_color": "#ded6c0", "roof": "hipped", "roof_color": "#96503a"},
+
+  "w493395517": {"arch": "house", "wall_color": "#e2d9c2", "roof": "hipped", "roof_color": "#9a4f3a"},
+  "w396615857": {"arch": "house", "wall_color": "#d9c9a4", "roof": "gabled", "roof_color": "#8d4632"},
+  "w396615878": {"arch": "house", "wall_color": "#cfd3c2", "roof": "hipped", "roof_color": "#a5573c"},
+  "w396615862": {"arch": "house", "wall_color": "#e6e0d0", "roof": "gabled", "roof_color": "#7c4a35"},
+  "w396615855": {"arch": "house", "wall_color": "#d8cdb2", "roof": "hipped", "roof_color": "#9a4f3a"},
+  "w396615870": {"arch": "house", "wall_color": "#e0d2b4", "roof": "hipped", "roof_color": "#8d4632"},
+
+  "w493395630": {"arch": "retail", "style": "kiosk", "wall_color": "#c9b896"},
+  "w396615859": {"arch": "retail", "style": "kiosk", "wall_color": "#c2b493"},
+  "w493395760": {"arch": "utility", "style": "garage", "wall_color": "#b0aca0"},
+  "w396617636": {"arch": "utility", "style": "garage"},
+  "w396617619": {"arch": "utility", "style": "shed", "wall_color": "#b9b5aa"},
+  "w580225882": {"arch": "utility", "style": "hall", "roof": "flat"},
+  "w580225883": {"arch": "utility", "style": "shed"},
+
+  "w166924987": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b3aea2"},
+  "w166924518": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#aaa69a"},
+  "w395683680": {"arch": "utility", "style": "hall", "roof": "sawtooth", "wall_color": "#b1ada1"},
+  "w166920058": {"arch": "utility", "style": "hall", "roof": "flat"},
+  "w166923277": {"arch": "retail", "style": "market", "wall_color": "#c4bda9"},
+  "w166920038": {"arch": "retail", "style": "super", "wall_color": "#c9c2b0", "shops": true}
+}

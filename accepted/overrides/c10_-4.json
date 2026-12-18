@@ -1,0 +1,4 @@
+{
+  "w1108585964": {"arch": "modern", "wall_color": "#cfa78c", "wall_color2": "#e5dcc8", "accent": "#7a4a3a", "balcony": "glazed", "shops": true, "window": "dark", "roof": "flat", "insulated": 0.0},
+  "m2034917601": {"arch": "utility", "style": "garage", "roof": "flat", "window": "white"}
+}

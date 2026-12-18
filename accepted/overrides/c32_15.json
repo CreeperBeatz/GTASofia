@@ -1,0 +1,6 @@
+{
+  "w286616880": {"arch": "house", "wall_color": "#ece4d2", "wall_color2": "#d8cdb4", "roof": "hipped", "roof_color": "#9a4f3a", "window": "white"},
+  "w286616882": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#a65a41", "window": "white"},
+  "w286616871": {"arch": "house", "wall_color": "#d9c9a8", "roof": "hipped", "roof_color": "#8c4636", "window": "brown"},
+  "w286616875": {"arch": "brick", "wall_color": "#d7b6ad", "roof": "flat", "window": "white"}
+}

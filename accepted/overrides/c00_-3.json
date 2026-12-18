@@ -1,0 +1,23 @@
+{
+  "w484823821": { "roof": "hipped" },
+  "w484823827": { "roof": "gabled" },
+  "w484823872": { "roof": "hipped" },
+  "w484823871": { "roof": "gabled" },
+  "w313018294": { "roof": "hipped" },
+  "w484823855": { "arch": "utility", "style": "garage" },
+  "w484823864": { "balcony": "mixed", "shops": true },
+  "w484823825": { "balcony": "mixed", "shops": true },
+  "w1197785780": { "balcony": "mixed" },
+  "w484823873": { "arch": "brick" },
+  "w484823849": { "insulated": 0.25 },
+  "w484823785": { "wall_color": "#e6dcc4" },
+  "w484823836": { "wall_color": "#e2c98a" },
+  "w484823783": { "wall_color": "#f0ebdc" },
+  "w484823816": { "wall_color": "#d9bd7c" },
+  "w484823795": { "wall_color": "#e8d9b8" },
+  "w484823852": { "wall_color": "#d3b49c" },
+  "w484823788": { "wall_color": "#ece4d2" },
+  "w484823846": { "wall_color": "#cbb08e" },
+  "w484823776": { "wall_color": "#e0cfa0" },
+  "w484823787": { "wall_color": "#d8ad7e" }
+}

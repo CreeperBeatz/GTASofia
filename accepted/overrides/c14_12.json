@@ -1,0 +1,16 @@
+{
+  "w166217226": {"shops": true},
+  "w303029903": {"shops": true},
+  "w1295744993": {"shops": true, "balcony": "open"},
+  "w303029918": {"wall_color": "#ddd0b0"},
+  "w915160485": {"wall_color": "#d7b6ad"},
+  "w673437607": {"style": "kiosk"},
+  "w1274273246": {"arch": "retail", "style": "eat"},
+  "w166218207": {"shops": true, "balcony": "mixed", "insulated": 0.4},
+  "w303029858": {"wall_color": "#c2a875", "shops": true},
+  "w303029877": {"wall_color": "#d6c8a8"},
+  "w753836343": {"wall_color": "#a8b09a"},
+  "w303029909": {"style": "block", "shops": true},
+  "w303029893": {"shops": true, "wall_color": "#cdb9a0"},
+  "w303029891": {"style": "cream", "shops": true}
+}

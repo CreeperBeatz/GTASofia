@@ -1,0 +1,44 @@
+{
+  "_comment": "Разсадник Коньовица: 1970-80s self-built houses (lime-wash cream/ochre plaster, tile roofs), a few newer; bl.87 is a 1989 brick co-op block; shops on Ташкови ливади corner and Даскал Коле.",
+
+  "w371795274": {"wall_color": "#e6dcc4", "window": "brown"},
+  "w371795328": {"wall_color": "#d9bd7c", "window": "white"},
+  "w371795305": {"wall_color": "#e0cfa0", "window": "white"},
+  "w371795321": {"wall_color": "#cfc9bc", "window": "brown"},
+  "w371795298": {"wall_color": "#e2c98a", "window": "white"},
+  "w371795278": {"wall_color": "#ece6d6", "window": "brown"},
+  "w371796198": {"wall_color": "#d8ad7e", "window": "white"},
+  "w371796224": {"wall_color": "#e6dcc4", "roof": "hipped", "window": "white"},
+  "w371796225": {"wall_color": "#cbb08e", "window": "brown"},
+  "w371796195": {"wall_color": "#d9c9a8", "roof": "gabled", "window": "white"},
+  "w371796211": {"wall_color": "#ece6d6", "roof": "flat", "window": "brown"},
+
+  "w371796209": {"wall_color": "#e0cfa0", "window": "white"},
+  "w371796208": {"wall_color": "#d3b49c", "window": "brown"},
+  "w371796213": {"wall_color": "#e6dcc4", "window": "white"},
+  "w371796204": {"wall_color": "#cfc9bc", "window": "white"},
+  "w371795276": {"wall_color": "#e2c98a", "window": "brown"},
+  "w371796206": {"wall_color": "#ece6d6", "window": "white"},
+  "w371795316": {"wall_color": "#d9bd7c", "window": "white"},
+  "w1035208495": {"wall_color": "#e6dcc4", "window": "brown"},
+  "w371796221": {"wall_color": "#cfa98f", "window": "white"},
+  "w371795275": {"wall_color": "#d8ad7e", "window": "brown"},
+  "w371795330": {"wall_color": "#c4c0b2", "window": "white"},
+  "w371795292": {"wall_color": "#e0cfa0", "window": "brown"},
+  "w371795285": {"wall_color": "#e6dcc4", "window": "white"},
+  "w371795279": {"wall_color": "#d9c9a8", "roof": "gabled", "window": "white"},
+  "w371796202": {"wall_color": "#e2c98a", "window": "brown"},
+
+  "w371795313": {"roof": "flat", "wall_color": "#d9c9a8", "window": "brown"},
+  "w371795291": {"roof": "flat", "wall_color": "#e6dcc4", "window": "white"},
+  "w371795310": {"wall_color": "#cbb08e", "window": "brown"},
+
+  "w167326256": {"balcony": "mixed", "window": "white", "accent": "#d8d2c4", "insulated": 0.12},
+  "w371795293": {"wall_color": "#e9e4d6", "wall_color2": "#7a8894", "window": "dark", "balcony": "glazed"},
+
+  "w428656751": {"style": "eat", "wall_color": "#cbc9bc"},
+  "w428656752": {"style": "eat", "wall_color": "#d6c8ad"},
+  "w428656753": {"wall_color": "#c8bfae", "roof_color": "#8b8a86"},
+  "w428656754": {"wall_color": "#c8bfae", "roof_color": "#8b8a86"},
+  "w427874973": {"wall_color": "#d3d6cd", "roof_color": "#87847c"}
+}

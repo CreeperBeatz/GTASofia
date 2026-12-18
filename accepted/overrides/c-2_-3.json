@@ -1,0 +1,29 @@
+{
+  "_comment": "Gardova glava East, c-2_-3: Karamfil / Marinkovitsa / Mihail Pantaleev. The 4-storey 70s-80s blocks get the brick archetype with muted plaster (they are not 2000s 'modern'), Proia the restaurant stops being a utility shed, the two 2008-2010 blocks get calm families.",
+
+  "w430872204": {"arch": "retail", "style": "eat", "wall_color": "#c9bfa8", "wall_color2": "#b7ad97", "accent": "#9a6a4a", "roof_color": "#7a5a44"},
+  "w430872244": {"wall_color": "#b9b4a6", "roof_color": "#6d6a62"},
+
+  "w174497800": {"style": "box", "wall_color": "#d8d2c4", "wall_color2": "#c6bfae", "roof_color": "#6d6a62", "window": "dark"},
+  "w430872180": {"style": "sage", "wall_color": "#cfd0c2", "wall_color2": "#bfc2b0", "accent": "#93a08e", "roof_color": "#68675e", "window": "dark"},
+
+  "w516614076": {"arch": "brick", "wall_color": "#b5aa96", "wall_color2": "#a89d8a", "roof_color": "#8f8a7c"},
+  "w516614077": {"arch": "brick", "wall_color": "#c0b4a2", "wall_color2": "#b1a593", "roof_color": "#96897a"},
+  "w516614078": {"arch": "brick", "wall_color": "#a9ab9f", "wall_color2": "#9ba396", "roof_color": "#7d7f78"},
+  "w516614079": {"arch": "brick", "wall_color": "#9d9488", "wall_color2": "#91887c", "roof_color": "#6f6a60"},
+  "w516618389": {"arch": "brick", "wall_color": "#b8ab93", "wall_color2": "#a99c85", "roof_color": "#87816f"},
+
+  "w430872190": {"wall_color": "#c6c2b4", "window": "dark", "roof_color": "#6a675e"},
+  "w174497793": {"wall_color": "#c2b49a", "roof_color": "#7d766a"},
+  "w1201428827": {"wall_color": "#cfc8ba", "wall_color2": "#c1b9a8"},
+  "w1201428828": {"wall_color": "#c2c3bd", "roof_color": "#8a5343"},
+
+  "w1214835609": {"wall_color": "#e0d5b8", "wall_color2": "#d0c6ae", "roof_color": "#8a5343"},
+  "w430872223": {"wall_color": "#ddd6c6", "roof_color": "#77685c"},
+  "w430869463": {"wall_color": "#d9cbb0", "roof_color": "#9c5b41"},
+  "w430872231": {"wall_color": "#c8c0b2", "roof_color": "#5f5c56"},
+  "w430872176": {"wall_color": "#b9c4ae", "roof_color": "#7d4a3a"},
+  "w353242811": {"wall_color": "#d3c294", "roof_color": "#8a5343"},
+  "w430872230": {"wall_color": "#e0d5b8", "roof_color": "#77685c"},
+  "w430869454": {"wall_color": "#e4ded2", "roof_color": "#5f5c56"}
+}

@@ -1,0 +1,5 @@
+{
+  "w169383001": {"arch": "public", "wall_color": "#d5cbb5", "accent": "#a89e88", "roof": "flat", "insulated": 0.15},
+  "w169382974": {"arch": "public", "wall_color": "#c8c1ab", "accent": "#9d9480", "roof": "flat", "insulated": 0.3},
+  "m2560317309": {"arch": "house", "roof": "gabled", "wall_color": "#e3d9c4", "roof_color": "#96503c"}
+}

@@ -1,0 +1,6 @@
+{
+  "w166112290": {"arch": "tower", "wall_color": "#d6d0c2", "insulated": 0.6, "balcony": "glazed", "window": "white", "shops": true},
+  "w225019911": {"arch": "tower", "wall_color": "#8d8172", "balcony": "mixed", "window": "brown", "shops": true},
+  "w166110076": {"arch": "office", "style": "ribbon", "wall_color": "#c9c4b6", "shops": true},
+  "w166110318": {"arch": "house", "wall_color": "#e0d6c0", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"}
+}

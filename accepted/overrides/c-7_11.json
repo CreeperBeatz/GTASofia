@@ -1,0 +1,22 @@
+{
+  "w1530708481": {
+    "arch": "office",
+    "style": "stone",
+    "sign": "BeHome",
+    "canopy": true
+  },
+  "w312793069": {
+    "base": "clinker",
+    "wall_color": "#cfc7b4",
+    "balcony": "mixed",
+    "window": "white"
+  },
+  "w727887599": {
+    "roof": "flat",
+    "balcony": "open",
+    "wall_color": "#a8766a"
+  },
+  "w443048951": {
+    "wall_color": "#a97f6d"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "w42207336": {"arch": "panel", "style": "bare", "balcony": "mixed"},
+  "w362863157": {"arch": "tower", "style": "bare", "wall_color": "#9a9184", "shops": true},
+  "w226072483": {"arch": "tower", "style": "bare", "wall_color": "#a3988a", "shops": true},
+  "w66479462": {"arch": "office", "style": "hotel", "wall_color": "#4a4d52", "sign": "РЕСТОРАНТ", "shops": false},
+  "w65622804": {"arch": "office", "style": "hotel", "wall_color": "#3e4146", "sign": "БАР", "shops": false},
+  "w170132174": {"arch": "utility", "style": "hall", "roof": "flat"},
+  "w362863159": {"arch": "utility", "style": "carport"}
+}

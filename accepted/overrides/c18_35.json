@@ -1,0 +1,14 @@
+{
+  "w166930411": {"arch": "panel", "style": "bare", "wall_color": "#aeaaa0", "balcony": "open", "insulated": 0.1, "window": "brown", "roof": "flat"},
+  "w182491813": {"shops": true},
+  "m2186625524": {"shops": true},
+  "w779314576": {"shops": true},
+  "w779314575": {"shops": true},
+  "w779314571": {"shops": true},
+  "m2182925537": {"shops": true},
+  "m2185625511": {"arch": "utility"},
+  "m2186825514": {"arch": "utility"},
+  "m2183525520": {"arch": "utility"},
+  "m2184925527": {"arch": "utility"},
+  "w322348826": {"wall_color": "#d9c8a6", "roof": "gabled"}
+}

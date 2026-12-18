@@ -1,0 +1,4 @@
+{
+  "w1323153347": {"arch": "utility", "style": "kiosk", "wall_color": "#a89878", "roof": "gable", "roof_color": "#6f7a70", "doors": true},
+  "w1326074303": {"arch": "brick", "wall_color": "#d9c8a0", "accent": "#f0e8d4", "roof": "gabled", "roof_color": "#8a4a3a", "shops": true, "window": "white", "balcony": "none"}
+}

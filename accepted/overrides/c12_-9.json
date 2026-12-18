@@ -1,0 +1,7 @@
+{
+  "w431096054": {"arch": "retail", "style": "super", "shops": true, "wall_color": "#b6b2a8"},
+  "w479949838": {"roof": "flat", "window": "brown"},
+  "w171197174": {"roof": "flat", "window": "brown"},
+  "m2073016765": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#9aa0a4"},
+  "w431096013": {"roof": "gable", "wall_color": "#a8aca4"}
+}

@@ -1,0 +1,5 @@
+{
+  "w174751989": {"arch": "panel", "style": "bare", "insulated": 0.6, "balcony": "mixed", "window": "white", "roof_color": "#7d7466"},
+  "w1446567359": {"arch": "brick", "wall_color": "#a07860", "roof_color": "#6e675c"},
+  "w1446567586": {"arch": "utility", "style": "substation"}
+}

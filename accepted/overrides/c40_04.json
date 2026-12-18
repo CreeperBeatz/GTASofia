@@ -1,0 +1,7 @@
+{
+  "w113514910": {"arch": "tower", "style": "bare", "wall_color": "#b4ac9d", "balcony": "mixed", "insulated": 0.2, "window": "dark"},
+  "w166204888": {"arch": "tower", "style": "renovated", "wall_color": "#c6bda9", "wall_color2": "#a89f8c", "balcony": "mixed", "insulated": 0.35, "window": "brown"},
+  "w166203937": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8", "sign": "БЦ АКТИВ", "shops": true},
+  "w207898584": {"arch": "office", "style": "stone", "wall_color": "#c9bfa2"},
+  "w436848690": {"arch": "retail", "style": "kiosk", "shops": true, "wall_color": "#c2b264"}
+}

@@ -1,0 +1,11 @@
+{
+  "w167323739": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#e3d9c0", "accent": "#8a5a44"},
+  "w239566965": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#d9d2c0"},
+  "w167324374": {"arch": "office", "style": "hotel", "wall_color": "#e6ddc8", "sign": "Александрия", "canopy": true},
+  "w242406191": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#6e7071", "accent": "#a4543e"},
+  "w443471332": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof_color": "#909595"},
+  "w167323904": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof_color": "#9a9c96"},
+  "w167323971": {"arch": "house", "wall_color": "#d9c9a8", "roof_color": "#9a4f3a", "window": "brown"},
+  "w1448292164": {"arch": "brick", "wall_color": "#b0644a", "roof_color": "#8c4636", "window": "brown"},
+  "w1448292165": {"arch": "brick", "wall_color": "#a86a52", "roof_color": "#9a4f3a", "window": "brown"}
+}

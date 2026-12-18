@@ -1,0 +1,7 @@
+{
+  "w220572848": {"arch": "office", "style": "ribbon", "shops": true, "sign": "FOUR WIND", "wall_color": "#cfc8b8", "roof": "flat"},
+  "w166110120": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#d6c8ad", "roof": "flat"},
+  "w220572958": {"arch": "office", "style": "curtain", "sign": "AUTOMAX", "wall_color": "#98b0bc", "roof": "flat"},
+  "w1055600514": {"arch": "office", "style": "ribbon", "sign": "PULSE", "canopy": true, "wall_color": "#d3ccb8", "roof": "flat"},
+  "w463162866": {"arch": "house", "roof": "gabled", "roof_color": "#9a4f3a", "wall_color": "#e0d6c2"}
+}

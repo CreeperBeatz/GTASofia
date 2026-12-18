@@ -1,0 +1,7 @@
+{
+  "w599475218": {"arch": "tower", "wall_color": "#d2cfc5", "wall_color2": "#9c998f", "accent": "#4c4f54", "window": "dark", "balcony": "glazed", "shops": true, "insulated": 0},
+  "w1507331722": {"arch": "tower", "wall_color": "#dbd8ce", "wall_color2": "#a8a49b", "accent": "#565a60", "window": "dark", "insulated": 0},
+  "w1507331723": {"arch": "tower", "wall_color": "#c9c6bc", "wall_color2": "#8f8c84", "accent": "#4c4f54", "window": "dark", "shops": true, "insulated": 0},
+  "w296441867": {"arch": "modern", "wall_color": "#e4ddca", "wall_color2": "#b9b2a0", "accent": "#6d6455", "window": "white", "balcony": "mixed", "shops": true},
+  "w430426104": {"arch": "utility", "style": "shed"}
+}

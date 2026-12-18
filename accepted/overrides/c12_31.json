@@ -1,0 +1,12 @@
+{
+  "m2065324620": {"roof": "gable", "doors": false},
+  "w166921530": {"roof": "gable"},
+  "m2077424661": {"roof": "gable", "doors": false},
+  "m2062224795": {"roof": "flat"},
+  "m2064424657": {"roof": "flat"},
+  "w166922593": {"style": "hall", "roof": "flat"},
+  "m2064724666": {"style": "shed"},
+  "m2062024691": {"style": "shed"},
+  "m2061724744": {"arch": "utility", "style": "shed"},
+  "m2075024629": {"wall_color": "#c6bda9"}
+}

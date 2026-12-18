@@ -1,0 +1,9 @@
+{
+  "w259822394": {"arch": "brick", "wall_color": "#c9977d", "accent": "#e6dfcd", "balcony": "mixed", "shops": true, "window": "brown", "roof": "flat", "insulated": 0.25, "style": "1963 brick block, salmon plaster, shops and bank on the street floor"},
+  "w1320785763": {"arch": "brick", "wall_color": "#d5c093", "accent": "#efe8d8", "balcony": "mixed", "shops": true, "window": "white", "roof": "flat", "insulated": 0.1, "style": "1968 brick block, ochre-cream plaster, neighbour of the salmon one"},
+  "w254904461": {"arch": "public", "wall_color": "#d3d1c5", "window": "dark", "style": "polyclinic wing, pale warm grey plaster"},
+  "w254904424": {"arch": "public", "wall_color": "#cdd0c9", "window": "dark", "style": "hospital canteen, one storey"},
+  "w254895649": {"arch": "public", "wall_color": "#c6c9c3", "window": "dark", "style": "students sport hall"},
+  "w254909082": {"arch": "public", "wall_color": "#d2c9b2", "window": "dark", "style": "small people-university hall"},
+  "w254913087": {"arch": "public", "wall_color": "#e2dccb", "accent2": "#5d9484", "style": "new parish church, cream plaster, copper dome"}
+}

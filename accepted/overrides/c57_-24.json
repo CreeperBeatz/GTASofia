@@ -1,0 +1,8 @@
+{
+  "w436635107": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof_color": "#7d8288"},
+  "m2961113673": {"arch": "brick", "wall_color": "#ddd0b8", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"},
+  "w436635066": {"arch": "brick", "wall_color": "#c9b8a0", "roof": "gabled", "roof_color": "#a65a41", "window": "brown"},
+  "w1300311704": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled"},
+  "w1300311705": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled"},
+  "w436635087": {"arch": "house", "wall_color": "#ece4d2", "roof": "gabled", "window": "brown"}
+}

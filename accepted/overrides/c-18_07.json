@@ -1,0 +1,75 @@
+{
+ "w441528590": {
+  "wall_color": "#d8bd92",
+  "roof": "hipped",
+  "roof_color": "#935240",
+  "window": "white"
+ },
+ "w441531822": {
+  "wall_color": "#eae4d2",
+  "roof": "gabled",
+  "roof_color": "#a2604a",
+  "window": "white"
+ },
+ "w441528549": {
+  "wall_color": "#b9b4a4",
+  "roof": "flat",
+  "window": "white"
+ },
+ "w441533576": {
+  "wall_color": "#eae4d2",
+  "roof": "gabled",
+  "roof_color": "#a2604a",
+  "window": "white"
+ },
+ "w441533577": {
+  "wall_color": "#e2d3ac",
+  "roof": "hipped",
+  "roof_color": "#a75f45",
+  "window": "brown"
+ },
+ "w441528608": {
+  "wall_color": "#e6d8b6",
+  "roof": "gabled",
+  "roof_color": "#8e4f3b",
+  "window": "white"
+ },
+ "w441531826": {
+  "wall_color": "#e0d6bd",
+  "roof": "hipped",
+  "roof_color": "#a75f45",
+  "window": "dark"
+ },
+ "w441531834": {
+  "wall_color": "#ddd0b4",
+  "roof": "hipped",
+  "roof_color": "#a2604a",
+  "window": "white"
+ },
+ "w441528612": {
+  "wall_color": "#e6d8b6",
+  "roof": "hipped",
+  "roof_color": "#9d5b43",
+  "window": "brown"
+ },
+ "w441528605": {
+  "wall_color": "#e6d8b6",
+  "roof": "gabled",
+  "roof_color": "#a75f45",
+  "window": "white"
+ },
+ "w176081823": {
+  "wall_color": "#cfc0a0",
+  "roof": "gabled",
+  "roof_color": "#9d5b43",
+  "window": "brown"
+ },
+ "w441528606": {
+  "arch": "retail",
+  "shops": true,
+  "window": "dark"
+ },
+ "w441528566": {
+  "arch": "utility"
+ }
+}

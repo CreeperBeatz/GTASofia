@@ -1,0 +1,141 @@
+{
+ "w26667591": {
+  "arch": "retail"
+ },
+ "w1244074262": {
+  "arch": "utility"
+ },
+ "w1244074263": {
+  "arch": "utility"
+ },
+ "w1133748144": {
+  "shops": true
+ },
+ "w26669164": {
+  "style": "eat"
+ },
+ "w26669225": {
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w26669772": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w26668747": {
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w26668164": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w26666130": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w26673050": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w26666571": {
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w26672359": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w26671148": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "m1837325047": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "m1825425050": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w26667605": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w26667852": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w26650657": {
+  "roof": "gabled",
+  "window": "white",
+  "wall_color": "#e2c98a"
+ },
+ "w26649710": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w26649907": {
+  "roof": "hipped",
+  "window": "white",
+  "wall_color": "#d9bd7c"
+ },
+ "w26650330": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w26669718": {
+  "roof": "hipped",
+  "window": "white",
+  "wall_color": "#e0cfa0"
+ },
+ "w1056668270": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w501477413": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w501477400": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w501477382": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w501477397": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w1056668272": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w501477394": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w501477387": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w501477392": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w501477386": {
+  "roof": "gabled",
+  "window": "white",
+  "wall_color": "#e6dcc4"
+ },
+ "w501477409": {
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w501477384": {
+  "roof": "hipped",
+  "window": "white"
+ }
+}

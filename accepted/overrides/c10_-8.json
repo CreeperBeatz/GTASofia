@@ -1,0 +1,12 @@
+{
+  "w431096049": {"arch": "retail", "style": "pavilion", "wall_color": "#d8d5cb", "roof_color": "#8f9394", "shops": true},
+  "w431096055": {"arch": "utility", "style": "hall", "wall_color": "#b9b5aa", "roof_color": "#8a8f8c"},
+  "w431096007": {"arch": "utility", "style": "carport", "wall_color": "#a8a49a", "roof_color": "#7d8286"},
+  "w514260618": {"arch": "utility", "style": "hall", "wall_color": "#aca89e", "roof_color": "#6f7a76"},
+  "w1222931587": {"arch": "utility", "style": "garage", "wall_color": "#c4bda9", "roof_color": "#71787a"},
+  "w1222931589": {"arch": "modern", "wall_color": "#ece6d6", "window": "brown", "base": "clinker"},
+  "w1222931571": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "brown"},
+  "w1222931570": {"arch": "house", "wall_color": "#d9bd7c", "roof": "hipped"},
+  "w1222931569": {"arch": "house", "wall_color": "#cfc9bc", "roof": "gabled", "window": "brown"},
+  "w1084363279": {"arch": "house", "wall_color": "#d8ad7e", "roof": "hipped"}
+}

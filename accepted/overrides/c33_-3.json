@@ -1,0 +1,9 @@
+{
+  "w1135323961": {"arch": "panel", "wall_color": "#c9c3b4", "wall_color2": "#b7af9f", "balcony": "mixed", "window": "brown", "insulated": 0.45, "style": "painted"},
+  "w442670170": {"arch": "panel", "wall_color": "#d6d0c0", "wall_color2": "#c2bba9", "balcony": "none", "window": "white", "insulated": 0.6, "style": "painted", "shops": true},
+  "w42207338": {"arch": "panel", "wall_color": "#c4bdae", "balcony": "open", "window": "white", "insulated": 0.15, "style": "bare", "shops": true},
+  "w166110409": {"arch": "modern", "wall_color": "#e3ddd0", "wall_color2": "#cfc7b8", "balcony": "glazed", "window": "dark", "shops": true},
+  "w89604094": {"arch": "office", "style": "hotel", "wall_color": "#ddd3bf", "sign": "ВЕГА"},
+  "w89604125": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8", "shops": true},
+  "w89604123": {"arch": "public", "wall_color": "#e6dfcd", "roof_color": "#9a5a44"}
+}

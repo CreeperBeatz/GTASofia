@@ -1,0 +1,7 @@
+{
+  "w896282035": {"arch": "panel", "wall_color": "#c7bca6", "accent": "#8a5a44", "balcony": "glazed", "insulated": 0.25, "shops": true, "window": "white"},
+  "w1118666650": {"arch": "office", "style": "ribbon", "wall_color": "#d3ccbb", "shops": true},
+  "w406665720": {"arch": "office", "style": "ribbon", "wall_color": "#c8c2b1"},
+  "w166217826": {"arch": "office", "style": "ribbon", "wall_color": "#b7b2a5", "accent": "#918c7e"},
+  "w166216200": {"arch": "public", "wall_color": "#d0c8b6", "roof": "flat"}
+}

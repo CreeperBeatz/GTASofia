@@ -1,0 +1,13 @@
+{
+ "w1339456569": {
+  "arch": "utility",
+  "style": "hall",
+  "roof": "gable",
+  "wall_color": "#c9c2b2",
+  "roof_color": "#6f7a76"
+ },
+ "w166215301": {
+  "style": "ribbon",
+  "wall_color": "#d6d2c6"
+ }
+}

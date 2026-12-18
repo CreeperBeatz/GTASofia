@@ -1,0 +1,18 @@
+{
+  "r3315833": {"wall_color": "#d9b491", "wall_color2": "#e9dfca", "accent": "#6f9c88", "roof_color": "#7d8288"},
+  "w166212958": {"style": "stone", "wall_color": "#b7ae9f", "wall_color2": "#ded6c4"},
+  "w297823088": {"style": "stone", "wall_color": "#cfc8b6", "wall_color2": "#e0dac8"},
+  "w297823096": {"style": "hotel", "wall_color": "#d8d2c4", "wall_color2": "#eae4d6"},
+  "w1457152043": {"style": "ribbon", "wall_color": "#c6c0b0"},
+  "w453838390": {"style": "stone", "wall_color": "#cdc6b4"},
+  "w297823085": {"wall_color": "#d8c6a4", "shops": true},
+  "w297819018": {"wall_color": "#e0d3b8"},
+  "w297823083": {"wall_color": "#d6bda2"},
+  "w1457152044": {"wall_color": "#cfc6b2", "shops": true},
+  "w297823090": {"wall_color": "#dcc9a0"},
+  "w297819021": {"style": "ribbon", "wall_color": "#d3c9b6"},
+  "w453838389": {"wall_color": "#e3d6bd", "roof_color": "#9a4f3a", "roof": "gabled"},
+  "w166213619": {"wall_color": "#d9cdb6"},
+  "w347748077": {"wall_color": "#cfc8b8"},
+  "w219790858": {"wall_color": "#d6ccb8"}
+}

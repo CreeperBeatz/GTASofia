@@ -1,0 +1,11 @@
+{
+  "w1158488514": {"arch": "panel"},
+  "w166219116": {"insulated": 1, "window": "white"},
+  "w166219151": {"insulated": 0.35},
+  "w166219153": {"insulated": 0.6},
+  "w166219210": {"insulated": 0.5, "balcony": "open"},
+  "w303545862": {"wall_color": "#d9bd7c"},
+  "w303545861": {"wall_color": "#e6dcc4"},
+  "w303545865": {"style": "sage"},
+  "w1243698263": {"wall_color": "#e9e7e0"}
+}

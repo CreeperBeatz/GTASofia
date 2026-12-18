@@ -1,0 +1,33 @@
+{
+  "w175966867": {"arch": "house", "wall_color": "#e8dcbc", "roof": "gabled", "window": "white"},
+  "w175966877": {"arch": "house", "wall_color": "#d9c9a8", "roof": "hipped", "window": "white"},
+  "w175966895": {"arch": "house", "wall_color": "#cbb08e", "roof": "gabled", "window": "brown"},
+  "w1313234705": {"arch": "house", "wall_color": "#d3b49c", "roof": "gabled"},
+  "w175966876": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w175966920": {"arch": "house", "wall_color": "#cfc4ae", "roof": "hipped"},
+  "w175966869": {"arch": "house", "wall_color": "#d9bd7c", "roof": "gabled"},
+  "w417725721": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "window": "brown"},
+  "w417725727": {"arch": "house", "wall_color": "#c4c0b2", "roof": "gabled"},
+  "w417725788": {"arch": "house", "wall_color": "#d8cbb0", "roof": "hipped"},
+  "w1489956436": {"arch": "house", "wall_color": "#e2c98a", "roof": "gabled", "window": "white"},
+  "w175966878": {"arch": "house", "wall_color": "#e0d5b8", "roof": "gabled", "window": "white"},
+  "w417725716": {"arch": "house", "wall_color": "#cbb08e", "roof": "gabled"},
+  "w175966918": {"arch": "house", "wall_color": "#d6c3b0", "roof": "gabled"},
+  "w175966886": {"arch": "house", "wall_color": "#e8d9b8", "roof": "gabled"},
+  "w175966856": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled", "window": "brown"},
+
+  "w175966874": {"arch": "brick", "wall_color": "#d3b87f", "roof": "gabled", "window": "white"},
+  "w175966888": {"arch": "brick", "wall_color": "#d7b6ad", "roof": "gabled"},
+  "w175966879": {"arch": "brick", "wall_color": "#e0d5b8", "roof": "flat", "window": "brown"},
+  "w175966862": {"arch": "brick", "wall_color": "#c2c3bd", "roof": "flat"},
+  "w175966860": {"arch": "brick", "wall_color": "#dcc98f", "roof": "flat", "window": "white"},
+
+  "w417725749": {"arch": "modern", "wall_color": "#e4ded2", "accent": "#8a9a8c", "base": "none", "window": "white"},
+  "w175966921": {"arch": "modern", "wall_color": "#d9cbb0", "accent": "#a8705a", "base": "none"},
+  "w1313234707": {"arch": "modern", "wall_color": "#e0d5b8", "accent": "#9a8f7a", "base": "none", "window": "brown"},
+
+  "w175966868": {"arch": "public", "wall_color": "#e2d4a2", "roof": "flat"},
+
+  "w1489956419": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b0aca0", "levels": 2},
+  "w1489958814": {"arch": "utility", "style": "shed", "roof": "gable"}
+}

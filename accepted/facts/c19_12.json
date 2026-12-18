@@ -1,0 +1,135 @@
+{
+"w299379259": {
+"wall_color": "#ddd8c0",
+"window": "white",
+"shops": false
+},
+"w299374578": {
+"wall_color": "#d2d7d1",
+"balcony": "open",
+"window": "dark",
+"shops": true
+},
+"w299375393": {
+"wall_color": "#afa99e",
+"balcony": "open",
+"window": "white",
+"shops": false
+},
+"w299353958": {
+"balcony": "open",
+"window": "white",
+"shops": true
+},
+"w299378334": {
+"wall_color": "#c4bbb0",
+"window": "white"
+},
+"w299376896": {
+"balcony": "open",
+"window": "white",
+"shops": false
+},
+"w692485608": {
+"wall_color": "#ddcda1",
+"wall_color2": "#ede8df",
+"balcony": "open",
+"window": "white",
+"shops": false
+},
+"w299376903": {
+"shops": false
+},
+"w299374586": {
+"wall_color": "#cfc1c1",
+"window": "white",
+"shops": false,
+"insulated": 1.0
+},
+"w299376891": {
+"wall_color": "#cac4bb",
+"window": "white",
+"shops": true
+},
+"w299379260": {
+"wall_color": "#877e73",
+"window": "white",
+"shops": false
+},
+"w299375388": {
+"wall_color": "#dedbd3",
+"window": "white",
+"shops": false,
+"insulated": 1.0
+},
+"w299375387": {
+"wall_color": "#d7af8c",
+"window": "white",
+"shops": true
+},
+"w691784547": {
+"wall_color": "#b0ac9f",
+"window": "white",
+"shops": false
+},
+"w691784548": {
+"wall_color": "#b4aa9d",
+"wall_color2": "#cac5bc",
+"window": "white",
+"shops": false
+},
+"w299374585": {
+"wall_color": "#a8aaaa",
+"balcony": "open",
+"shops": true
+},
+"w691876886": {
+"wall_color": "#b37c67",
+"balcony": "open",
+"window": "white",
+"shops": false,
+"insulated": 1.0
+},
+"w690811556": {
+"window": "white",
+"shops": false
+},
+"w299287009": {
+"wall_color": "#8c8574",
+"window": "white",
+"shops": false
+},
+"w299378337": {
+"wall_color": "#b4ada9",
+"window": "white",
+"shops": false
+},
+"w299286665": {
+"balcony": "open",
+"window": "white",
+"shops": false
+},
+"w692485611": {
+"wall_color": "#d3d7da",
+"window": "white",
+"shops": false
+},
+"w299353957": {
+"wall_color": "#d4d0cd",
+"balcony": "open",
+"window": "white",
+"shops": false
+},
+"w299375394": {
+"window": "white",
+"shops": false
+},
+"w299375395": {
+"wall_color": "#e1d79c",
+"roof": "gabled",
+"roof_color": "#8b4513",
+"balcony": "none",
+"window": "white",
+"shops": false
+}
+}

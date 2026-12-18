@@ -1,0 +1,9 @@
+{
+  "w16348652": {"wall_color": "#b7b1a3", "window": "white"},
+  "w224329415": {"wall_color": "#d3ccba", "wall_color2": "#9d927c", "balcony": "mixed"},
+  "w166109732": {"style": "super", "accent": "#b23a30"},
+  "w166110250": {"wall_color": "#c8c1ae", "accent": "#41694e"},
+  "w363477894": {"wall_color": "#d9d2c0", "accent": "#8a4a2e"},
+  "w306226864": {"wall_color": "#cdd3cd", "accent": "#7c6248"},
+  "m2824019054": {"roof": "gabled", "wall_color": "#e7e2d4", "roof_color": "#96503c"}
+}

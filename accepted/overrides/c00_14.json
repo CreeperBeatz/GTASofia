@@ -1,0 +1,6 @@
+{
+  "w259434654": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b6b1a3", "wall_color2": "#8f8b80", "roof_color": "#7d7466", "doors": true},
+  "w1324133836": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b0aba0", "wall_color2": "#8a8578", "roof_color": "#71787a", "doors": true},
+  "w167324690": {"wall_color": "#e0d6c0", "roof_color": "#93503b", "window": "white"},
+  "w426227046": {"arch": "utility", "style": "shed", "wall_color": "#b3aea2", "roof_color": "#6f7a76"}
+}

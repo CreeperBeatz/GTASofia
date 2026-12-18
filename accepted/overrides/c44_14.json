@@ -1,0 +1,16 @@
+{
+  "w258881973": {
+    "arch": "house",
+    "wall_color": "#e0cfa0",
+    "roof": "gabled",
+    "roof_color": "#9a4f3a",
+    "window": "white"
+  },
+  "w413030317": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#cfc9bc",
+    "window": "white",
+    "insulated": 0.1
+  }
+}

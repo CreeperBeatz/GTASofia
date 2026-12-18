@@ -1,0 +1,35 @@
+{
+  "_comment": "c49_20 (Vasil Levski East, Tangenta/Letostruy/Gen Inzov): old village houses get lime-wash tones and tile roofs instead of flat white slabs; the 1954 apartment (w178271777) and the two bare blank boxes (w178271942, w178271958) get plaster + pitched roofs; garage colonies get garage style with doors; the tangenta corner shops and the fuel-station hall get calm commercial colours.",
+
+  "w178271777": {"roof": "gabled", "roof_color": "#9a5a40", "wall_color": "#e6dcc4", "window": "white"},
+  "w178271942": {"arch": "house", "roof": "gabled", "roof_color": "#8a5f43", "wall_color": "#d9c9a8", "window": "white"},
+  "w178271958": {"roof": "hipped", "roof_color": "#7d6a5a", "wall_color": "#e0d4ba"},
+  "w178271927": {"roof": "hipped"},
+  "w178271900": {"roof": "gabled"},
+  "w178271758": {"roof": "gabled", "wall_color": "#ece4d2"},
+  "w178271920": {"wall_color": "#e8d9b8"},
+  "w178271830": {"wall_color": "#e0cfa0"},
+  "w448217961": {"wall_color": "#d9c9a8"},
+  "w448217968": {"wall_color": "#ece4d2"},
+  "w448217922": {"wall_color": "#e0d5b8"},
+  "w448217955": {"wall_color": "#e8d9b8"},
+  "w448217908": {"wall_color": "#e6dcc4"},
+  "w448217832": {"wall_color": "#e0cfa0"},
+  "w448217898": {"wall_color": "#ece4d2"},
+  "w448217826": {"wall_color": "#e6dcc4"},
+  "w178271922": {"wall_color": "#d9c9a8"},
+  "w448217866": {"wall_color": "#c4c0b2"},
+  "w448217965": {"wall_color": "#b8b4aa"},
+  "w299122004": {"wall_color": "#c0bcb2"},
+  "w299122005": {"wall_color": "#d5c8ac"},
+  "w299122003": {"wall_color": "#ded5c2"},
+
+  "w448217896": {"style": "garage", "doors": true, "wall_color": "#b3aea2", "roof_color": "#878c8d"},
+  "w448217837": {"style": "garage", "doors": true, "wall_color": "#aca89e", "roof_color": "#84705a"},
+  "w448217829": {"style": "garage", "doors": true, "wall_color": "#bcb7aa", "roof_color": "#909595"},
+
+  "w299122009": {"wall_color": "#d6c8ad", "roof_color": "#77746c"},
+  "w1502544867": {"wall_color": "#c9c2b2"},
+  "w1502544868": {"style": "kiosk", "wall_color": "#b4b7b5"},
+  "w178271959": {"style": "hall", "wall_color": "#b3aea2", "roof_color": "#878c8d"}
+}

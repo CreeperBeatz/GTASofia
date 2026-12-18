@@ -1,0 +1,27 @@
+{
+"w166218072": {
+"wall_color": "#cec6be",
+"wall_color2": "#82725c",
+"window": "white"
+},
+"w166218162": {
+"window": "white"
+},
+"w166218160": {
+"wall_color": "#cbc7bd",
+"balcony": "mixed",
+"window": "white",
+"shops": false
+},
+"w312450689": {
+"wall_color": "#7c4d37",
+"balcony": "none",
+"window": "dark",
+"shops": false
+},
+"w312450688": {
+"wall_color": "#c8c4c0",
+"balcony": "none",
+"shops": false
+}
+}

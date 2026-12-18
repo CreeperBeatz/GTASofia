@@ -1,0 +1,4 @@
+{
+  "w1164058524": {"arch": "house", "wall_color": "#e6dcc2", "roof_color": "#9c503a", "window": "brown"},
+  "w402533238": {"arch": "brick", "wall_color": "#c9b189", "wall_color2": "#e6ddc8", "roof": "flat", "balcony": "mixed", "window": "brown", "insulated": 0.2}
+}

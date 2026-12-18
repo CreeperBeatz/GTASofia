@@ -1,0 +1,14 @@
+{
+  "w166930139": {
+    "arch": "panel",
+    "wall_color": "#b7b2a6",
+    "style": "bare",
+    "balcony": "mixed",
+    "window": "white",
+    "insulated": 0.3
+  },
+  "w218493942": {
+    "wall_color": "#cfc4ae",
+    "roof_color": "#8c4636"
+  }
+}

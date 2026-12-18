@@ -1,0 +1,114 @@
+{
+ "w405936344": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#d7b6ad",
+  "balcony": "open",
+  "window": "white",
+  "insulated": 0
+ },
+ "w405936343": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#e0d5b8",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w413936299": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#c2c3bd",
+  "balcony": "open",
+  "window": "brown",
+  "insulated": 0.5
+ },
+ "w405936342": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#dcc98f",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 1.0
+ },
+ "w413936305": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#cfc6b1",
+  "balcony": "open",
+  "window": "white",
+  "insulated": 1.0
+ },
+ "w413928673": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#d9cbb0",
+  "balcony": "mixed",
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w651714906": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#d3b87f",
+  "balcony": "open",
+  "window": "white",
+  "insulated": 0.25
+ },
+ "w413936301": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#e0d5b8",
+  "balcony": "mixed",
+  "window": "brown",
+  "insulated": 1.0
+ },
+ "w1175580477": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#c9c4b8",
+  "balcony": "open",
+  "window": "brown",
+  "insulated": 1.0
+ },
+ "w651714907": {
+  "arch": "modern",
+  "wall_color": "#ece9e1",
+  "accent": "#a85a44",
+  "balcony": "glazed"
+ },
+ "w413939065": {
+  "arch": "modern",
+  "wall_color": "#e6dfcd",
+  "wall_color2": "#93a08e",
+  "balcony": "mixed"
+ },
+ "w413936303": {
+  "arch": "modern",
+  "wall_color": "#ddd3bf",
+  "accent": "#84878a",
+  "balcony": "glazed"
+ },
+ "w638703869": {
+  "arch": "modern",
+  "wall_color": "#e2d8c8",
+  "wall_color2": "#b5825a",
+  "balcony": "mixed"
+ },
+ "w992024983": {
+  "arch": "modern",
+  "wall_color": "#f2efe7",
+  "accent": "#565c61",
+  "balcony": "glazed"
+ },
+ "m2013818036": {
+  "arch": "utility",
+  "style": "shed",
+  "roof": "flat"
+ },
+ "m2007118160": {
+  "arch": "utility",
+  "style": "shed",
+  "roof": "gable"
+ }
+}

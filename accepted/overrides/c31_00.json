@@ -1,0 +1,12 @@
+{
+  "w360073396": {"wall_color": "#a5735f"},
+  "w226057169": {"wall_color": "#b6b2a9"},
+  "w360073395": {"wall_color": "#c3bdae"},
+  "w225419360": {"wall_color": "#b4b8ba", "style": "bare"},
+  "w591657007": {"wall_color": "#c8c3b6", "style": "renovated"},
+  "w166204237": {"shops": true, "wall_color": "#c9c5b8"},
+  "w166204297": {"shops": true, "wall_color": "#b9c0c2"},
+  "w166204052": {"shops": true, "wall_color": "#c4b9a6"},
+  "w591657005": {"shops": true, "wall_color": "#c6c9bd"},
+  "w225419356": {"style": "block", "wall_color": "#c9c6bc"}
+}

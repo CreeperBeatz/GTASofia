@@ -1,0 +1,6 @@
+{
+  "w1424838282": {"arch": "utility", "style": "greenhouse"},
+  "w166112296": {"arch": "panel", "wall_color": "#c1bbae", "accent": "#7a8894", "balcony": "mixed", "insulated": 0.15, "window": "white"},
+  "w166112306": {"arch": "panel", "wall_color": "#b4afa3", "accent": "#5f7465", "balcony": "glazed", "insulated": 0.3, "window": "white"},
+  "r2213293": {"arch": "public", "wall_color": "#e2d9be", "accent": "#b06f58"}
+}

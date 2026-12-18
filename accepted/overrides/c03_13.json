@@ -1,0 +1,11 @@
+{"w312947529": {"arch": "retail", "style": "super", "wall_color": "#d6d4ca", "shops": true},
+ "w742336680": {"arch": "retail", "style": "pavilion", "wall_color": "#d9d2c0", "shops": true},
+ "w742336679": {"arch": "retail", "style": "pavilion", "wall_color": "#cfc8b8", "shops": true},
+ "w498940563": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled"},
+ "w447099720": {"wall_color": "#e6dcc4"},
+ "m7": {"wall_color": "#e0cfa0", "roof": "gabled"},
+ "w498940559": {"wall_color": "#d9bd7c"},
+ "w381829767": {"wall_color": "#e8d9b8"},
+ "w312947530": {"style": "garage", "wall_color": "#b3aea2"},
+ "m106": {"style": "shed", "wall_color": "#8a5f43", "roof": "gable"},
+ "m107": {"style": "shed", "wall_color": "#b0aca0", "roof": "mono"}}

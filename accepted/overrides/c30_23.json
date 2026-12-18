@@ -1,0 +1,67 @@
+{
+ "w166925716": {
+  "arch": "utility",
+  "style": "hall",
+  "wall_color": "#c4bda9",
+  "roof_color": "#84705a",
+  "doors": true
+ },
+ "w463278485": {
+  "arch": "utility",
+  "style": "hall",
+  "wall_color": "#b3aea2",
+  "roof_color": "#71787a"
+ },
+ "w463283179": {
+  "arch": "utility",
+  "style": "hall",
+  "wall_color": "#bcb7aa",
+  "roof_color": "#7d7466"
+ },
+ "w166926589": {
+  "arch": "utility",
+  "wall_color": "#b9b5aa",
+  "roof_color": "#6f7a76"
+ },
+ "w166921831": {
+  "arch": "utility",
+  "wall_color": "#b0aca0",
+  "roof_color": "#71787a"
+ },
+ "w315686035": {
+  "arch": "utility",
+  "wall_color": "#b3aea2",
+  "roof_color": "#7d7466"
+ },
+ "w315686033": {
+  "arch": "utility",
+  "style": "hall",
+  "wall_color": "#aca89e",
+  "roof_color": "#6f7a76"
+ },
+ "w315686018": {
+  "arch": "brick",
+  "wall_color": "#d5b878",
+  "wall_color2": "#ece6d6",
+  "roof": "flat",
+  "window": "white"
+ },
+ "w315686000": {
+  "arch": "house",
+  "wall_color": "#ece6d6",
+  "roof": "gabled",
+  "roof_color": "#a65a41"
+ },
+ "w315686006": {
+  "arch": "house",
+  "wall_color": "#d9c9a8",
+  "roof": "gabled",
+  "roof_color": "#9a4f3a"
+ },
+ "w315686052": {
+  "arch": "house",
+  "wall_color": "#cfa98f",
+  "roof": "gabled",
+  "roof_color": "#8c4636"
+ }
+}

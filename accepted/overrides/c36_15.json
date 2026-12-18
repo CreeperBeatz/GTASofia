@@ -1,0 +1,21 @@
+{
+ "w166204779": {"insulated": 0.4, "window": "brown"},
+ "w166205250": {},
+ "w166205476": {"insulated": 0.3},
+ "w166205644": {"style": "cream"},
+ "w166205762": {"insulated": 0.5, "window": "brown"},
+ "w166205873": {"style": "grey"},
+ "w166205909": {"style": "ochre", "insulated": 0.2},
+ "w166204846": {"insulated": 0.25},
+ "w166204882": {},
+ "w166204890": {"insulated": 0.35},
+ "w166204901": {"style": "cream"},
+ "w166204932": {"style": "pink"},
+ "w166205057": {"insulated": 0.3},
+ "w166204974": {"insulated": 0.3},
+ "w1243163126": {"arch": "modern"},
+ "w245803774": {"style": "ribbon"},
+ "w245801301": {"balcony": "glazed"},
+ "w245801298": {"balcony": "mixed"},
+ "w245801294": {"accent": "#a85a44"}
+}

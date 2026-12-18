@@ -1,0 +1,16 @@
+{
+  "m2782213839": {
+    "arch": "house",
+    "wall_color": "#c9b28c",
+    "roof": "hipped",
+    "window": "brown",
+    "style": "old village house, sun-faded ochre plaster over brick, tile hip roof"
+  },
+  "m2781413853": {
+    "arch": "house",
+    "wall_color": "#ddd3ba",
+    "roof": "gabled",
+    "window": "white",
+    "style": "small lime-washed cottage, gabled tile roof"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "w166930654": {"arch": "panel", "wall_color": "#e3d9c0", "accent": "#b0563c", "insulated": 1, "balcony": "mixed", "window": "white", "style": "painted"},
+  "w166930805": {"arch": "panel", "wall_color": "#c6c0b2", "insulated": 0.3, "balcony": "mixed", "window": "white", "style": "bare"},
+  "w166930809": {"arch": "panel", "wall_color": "#ccd5d8", "accent": "#4a6f8e", "insulated": 1, "balcony": "glazed", "window": "dark", "style": "painted"},
+  "w166930853": {"arch": "panel", "wall_color": "#d2c6ad", "insulated": 0.2, "balcony": "mixed", "window": "brown", "style": "painted"},
+
+  "w1049716306": {"arch": "house", "wall_color": "#e9e0cb", "roof": "gabled", "window": "brown"},
+  "w1049716307": {"arch": "house", "wall_color": "#ddcfae", "roof": "hipped", "window": "white"},
+  "w1049716309": {"arch": "house", "wall_color": "#d6c5a2", "roof": "hipped", "window": "brown"},
+  "w1049716311": {"arch": "house", "wall_color": "#e4d9c0", "roof": "gabled", "window": "white"},
+  "w1049716314": {"arch": "house", "wall_color": "#e7e0d0", "roof": "hipped"},
+  "w182492119": {"arch": "house", "wall_color": "#d9cbb0", "roof": "gabled", "window": "brown"},
+
+  "w1049716308": {"arch": "modern", "wall_color": "#efe9d9", "accent": "#c07a4a", "balcony": "mixed", "window": "dark"},
+  "w1306105662": {"arch": "modern", "wall_color": "#ece5d4", "accent": "#b98a5a", "balcony": "mixed"},
+  "w1306105663": {"arch": "modern", "wall_color": "#e2d8c2", "accent": "#8a9aa5", "balcony": "mixed"},
+
+  "w1049716310": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#ddd2b8"},
+  "w1306105661": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#d8cdb4"},
+  "w1049716313": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#cfc4ab"},
+
+  "m2167125218": {"arch": "utility", "style": "garage", "roof": "gable"},
+  "w1306105664": {"arch": "utility", "style": "construction", "wall_color": "#bcb7aa"},
+  "w182492333": {"arch": "utility", "style": "hall", "roof": "mono", "wall_color": "#b0aca0"},
+  "w1049716329": {"arch": "utility", "style": "substation"}
+}

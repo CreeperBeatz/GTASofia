@@ -1,0 +1,27 @@
+{
+  "_comment": "c34_24 Hadzhi Dimitar north edge: 1979-85 EPKs-BS69 slabs (79-82, 69, 128), 2008-10 flats on Washburn, Fantastico + market rows on MakGahan/Doncho Vatah",
+
+  "w166930919": {"arch": "panel", "wall_color": "#c2bcae", "accent": "#8b95a0", "window": "brown", "balcony": "mixed", "insulated": 0.25},
+  "w166930941": {"arch": "panel", "wall_color": "#b9b7ad", "window": "white", "balcony": "mixed", "insulated": 0.4},
+  "w166930961": {"arch": "panel", "wall_color": "#cfc3a6", "window": "brown", "balcony": "mixed", "insulated": 0.2},
+  "w166930985": {"arch": "panel", "wall_color": "#b5b0a4", "accent": "#7d94a3", "window": "dark", "balcony": "mixed", "insulated": 0.35},
+  "w166930868": {"arch": "panel", "wall_color": "#c8c0ae", "accent": "#93a08e", "window": "white", "balcony": "mixed", "insulated": 0.3},
+  "w166928086": {"arch": "panel", "wall_color": "#cbbfa4", "window": "brown", "balcony": "mixed", "insulated": 0.3},
+
+  "w315556644": {"arch": "modern", "wall_color": "#ece9e1", "wall_color2": "#d08a4c", "accent": "#5c6165", "window": "dark", "balcony": "mixed", "base": "clinker"},
+  "w1337255754": {"arch": "modern", "wall_color": "#e6dfcd", "wall_color2": "#c9c4b8", "accent": "#a85a44", "window": "white", "balcony": "glazed"},
+  "w1337255755": {"arch": "modern", "wall_color": "#d9d2c3", "accent": "#93a08e", "window": "brown", "balcony": "mixed"},
+  "w1337255756": {"arch": "modern", "wall_color": "#f0ece1", "wall_color2": "#b84a36", "accent": "#5c6165", "window": "dark", "balcony": "glazed", "base": "stone"},
+  "r6987307":    {"arch": "modern", "wall_color": "#ddd3bf", "window": "white", "balcony": "mixed", "insulated": 0.3},
+  "w315556650":  {"arch": "modern", "wall_color": "#e2d8c8", "accent": "#b5825a", "window": "dark", "balcony": "mixed"},
+
+  "w146320877": {"arch": "retail", "style": "super", "wall_color": "#d8d5cb", "shops": true},
+  "w315556642": {"arch": "retail", "style": "market", "wall_color": "#cbc4b2", "shops": true},
+  "w315693206": {"arch": "retail", "style": "pavilion", "wall_color": "#c9c2b0", "shops": true},
+  "w453049587": {"arch": "retail", "wall_color": "#d3c9b4", "shops": true},
+  "w462602702": {"arch": "retail", "wall_color": "#c8c0ae", "shops": true},
+  "w462602704": {"arch": "retail", "wall_color": "#cfc8b6", "shops": true},
+  "w462602707": {"arch": "retail", "wall_color": "#d0c8b4", "shops": true},
+  "w462602709": {"arch": "retail", "wall_color": "#c6bfae", "shops": true},
+  "w315556654": {"arch": "retail", "wall_color": "#d6ccb6", "shops": true}
+}

@@ -1,0 +1,11 @@
+{
+  "w1563611750": {"arch": "retail", "style": "market"},
+  "w1119529257": {"arch": "utility", "style": "garage"},
+  "w1119529259": {"arch": "utility", "style": "garage"},
+  "w1119529260": {"arch": "utility", "style": "garage"},
+  "w1119529261": {"arch": "utility", "style": "garage"},
+  "w1459176737": {"arch": "retail", "style": "kiosk"},
+  "w315991825": {"style": "mall", "accent": "#5f7465"},
+  "w167325611": {"insulated": 0.3, "wall_color": "#9a8f80", "window": "white", "balcony": "glazed"},
+  "w166930082": {"insulated": 0.15, "wall_color": "#8a7f70", "window": "dark", "balcony": "mixed"}
+}

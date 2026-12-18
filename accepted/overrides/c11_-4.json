@@ -1,0 +1,13 @@
+{
+  "w1381636035": {
+    "arch": "modern",
+    "style": "cream",
+    "shops": true,
+    "window": "brown",
+    "base": "none",
+    "wall_color": "#ddd3bf"
+  },
+  "w1174225242": {
+    "arch": "public"
+  }
+}

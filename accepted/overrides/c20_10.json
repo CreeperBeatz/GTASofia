@@ -1,0 +1,12 @@
+{
+  "w27773757": {
+    "arch": "public",
+    "wall_color": "#d8cdb2",
+    "roof_color": "#9a5a42"
+  },
+  "w531427466": {
+    "arch": "retail",
+    "style": "block",
+    "wall_color": "#c9c3b2"
+  }
+}

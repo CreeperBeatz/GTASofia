@@ -1,0 +1,31 @@
+{
+  "w674816355": {
+    "arch": "utility",
+    "style": "carport",
+    "roof_color": "#9e3a30"
+  },
+  "w198457304": {
+    "arch": "utility",
+    "style": "hall"
+  },
+  "w26666555": {
+    "arch": "utility",
+    "style": "hall"
+  },
+  "w198453765": {
+    "arch": "utility",
+    "style": "hall"
+  },
+  "w1144517909": {
+    "arch": "utility",
+    "style": "garage"
+  },
+  "w1056714103": {
+    "arch": "retail",
+    "style": "market"
+  },
+  "w766427113": {
+    "arch": "retail",
+    "style": "block"
+  }
+}

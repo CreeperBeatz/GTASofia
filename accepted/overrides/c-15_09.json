@@ -1,0 +1,32 @@
+{
+  "_comment": "Gorna Banya NE villa district: 1950-2010 single-family houses on gravel streets. Lime-wash cream/ochre for the old ones, clean white/cream for 2000s villas, tile roofs everywhere (flat or metal roofs read as unfinished), painted-over brick for the grey half-finished boxes. Small 26-36 m2 boxes along the streets are garages.",
+
+  "w176067189": {"roof": "hipped", "wall_color": "#d9c9a8"},
+  "w176067208": {"roof": "gabled", "wall_color": "#e8e2d2", "roof_color": "#6d564d"},
+  "w176067209": {"roof": "gabled"},
+  "w176067220": {"wall_color": "#e4ddcb", "roof": "hipped", "roof_color": "#6d564d"},
+  "w176067229": {"wall_color": "#e6e0d0", "roof": "hipped", "roof_color": "#6d564d"},
+  "w176067235": {"roof": "gabled", "wall_color": "#d6c3b0"},
+  "w176067244": {"roof": "gabled", "wall_color": "#ddd0b8"},
+  "w176067262": {"wall_color": "#e8e2d2"},
+  "w176067319": {"wall_color": "#e9e1cd"},
+  "w176067331": {"roof": "hipped"},
+  "w176067335": {"roof": "gabled"},
+  "w176067350": {"roof": "gabled"},
+  "w176067361": {"wall_color": "#e6dcc4"},
+  "w176067372": {"wall_color": "#ded4c0", "roof": "hipped"},
+  "w176067377": {"roof": "gabled"},
+  "w399128866": {"wall_color": "#ece6d6", "roof": "hipped", "roof_color": "#6d564d"},
+  "w399128876": {"wall_color": "#ddd2bc"},
+  "w399128878": {"roof": "gabled"},
+  "w441533617": {"wall_color": "#e2d8c2", "roof": "hipped"},
+  "w441695838": {"wall_color": "#d8cbb2"},
+  "w441695859": {"wall_color": "#e0d5b8"},
+  "w441695861": {"wall_color": "#d9cbb0"},
+
+  "m1524220240": {"style": "garage"},
+  "m1524720346": {"style": "garage"},
+  "m1525820320": {"style": "garage"},
+  "m1530820300": {"style": "garage"},
+  "m1537420277": {"style": "garage"}
+}

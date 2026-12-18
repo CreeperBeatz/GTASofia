@@ -1,0 +1,13 @@
+{
+  "w603654647": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#cbc4b2",
+    "flags": false
+  },
+  "w603654648": {
+    "arch": "retail",
+    "wall_color": "#d9d2c0",
+    "shops": true
+  }
+}

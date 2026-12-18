@@ -1,0 +1,127 @@
+{
+ "w174638102": {
+  "arch": "house",
+  "wall_color": "#e6dcc4",
+  "window": "white"
+ },
+ "w416772459": {
+  "arch": "house",
+  "wall_color": "#d9c9a8",
+  "accent": "#cbb08e"
+ },
+ "w174639321": {
+  "arch": "house",
+  "wall_color": "#c4c0b2"
+ },
+ "w174639320": {
+  "arch": "house",
+  "wall_color": "#ece4d2"
+ },
+ "w174638104": {
+  "arch": "house",
+  "wall_color": "#e8d9b8"
+ },
+ "w260092722": {
+  "arch": "house",
+  "wall_color": "#e0cfa0"
+ },
+ "w260092723": {
+  "arch": "house",
+  "wall_color": "#d9c9a8"
+ },
+ "w1242769574": {
+  "arch": "modern",
+  "wall_color": "#cfc3a6",
+  "balcony": "mixed"
+ },
+ "w753635244": {
+  "arch": "brick",
+  "style": "ochre",
+  "wall_color2": "#e8e2d2",
+  "balcony": "mixed"
+ },
+ "w753635242": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "wall_color2": "#e8e2d2",
+  "balcony": "mixed"
+ },
+ "w1242769573": {
+  "arch": "brick",
+  "wall_color": "#cfa98f",
+  "balcony": "open"
+ },
+ "w894565118": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "wall_color2": "#e3ddca",
+  "balcony": "mixed"
+ },
+ "w416772418": {
+  "arch": "brick",
+  "style": "red",
+  "balcony": "open"
+ },
+ "w1254825719": {
+  "arch": "brick",
+  "wall_color": "#b87e66",
+  "balcony": "open"
+ },
+ "w1254825720": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "balcony": "open"
+ },
+ "w753635245": {
+  "arch": "modern",
+  "wall_color": "#d9d2c3",
+  "base": "clinker"
+ },
+ "w174640201": {
+  "arch": "modern",
+  "wall_color": "#e0d5b8",
+  "accent": "#93a08e",
+  "wall_color2": "#c9c4b8"
+ },
+ "w1254825721": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "balcony": "open"
+ },
+ "w753635243": {
+  "arch": "modern",
+  "wall_color": "#e2d8c8",
+  "base": "stone"
+ },
+ "w416772438": {
+  "arch": "modern",
+  "wall_color": "#c9c4b8"
+ },
+ "w166213805": {
+  "arch": "panel",
+  "style": "painted",
+  "wall_color": "#d9cbb0",
+  "accent": "#8d8172",
+  "shops": true,
+  "balcony": "mixed"
+ },
+ "w640667774": {
+  "arch": "office",
+  "style": "stone",
+  "wall_color": "#c9bfa2"
+ },
+ "w908098147": {
+  "arch": "modern",
+  "wall_color": "#cfc3a6",
+  "balcony": "mixed"
+ },
+ "w908098146": {
+  "arch": "modern",
+  "wall_color": "#e0d5b8",
+  "balcony": "mixed"
+ },
+ "w1177229400": {
+  "arch": "modern",
+  "wall_color": "#ddd3bf"
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "w310766258": {"arch": "utility", "style": "hall", "wall_color": "#b7bcb1", "roof": "flat", "roof_color": "#8b908e", "doors": true},
+  "w1000363076": {"arch": "brick", "wall_color": "#c9c0a8", "wall_color2": "#e0d9c6", "roof": "flat", "balcony": "none", "shops": false, "window": "brown"},
+  "w26665913": {"arch": "brick", "wall_color": "#b9b3a1", "wall_color2": "#d8d2c0", "roof": "flat", "balcony": "none", "shops": false, "window": "dark"},
+  "w26667333": {"arch": "utility", "style": "hall", "wall_color": "#c8c2b1", "roof": "flat", "roof_color": "#90948f", "doors": true}
+}

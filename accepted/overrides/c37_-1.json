@@ -1,0 +1,6 @@
+{
+  "w89456134": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b9b5aa", "window": "dark"},
+  "w169382976": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b3aea2", "window": "dark"},
+  "w169382965": {"arch": "utility", "style": "hall", "roof": "gable", "shops": true},
+  "w1126003123": {"arch": "utility", "style": "kiosk", "wall_color": "#c9b896"}
+}

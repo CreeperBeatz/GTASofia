@@ -1,0 +1,12 @@
+{
+  "w174497821": {"arch": "modern", "roof": "flat"},
+  "w170845158": {"roof": "flat"},
+  "w170845178": {"roof": "flat"},
+  "w174497758": {"roof": "gabled", "wall_color": "#e6dcc4", "window": "white"},
+  "w394222120": {"roof": "gabled", "wall_color": "#d9c9a8", "window": "white"},
+  "m1700417762": {"wall_color": "#d9c9a8", "window": "white"},
+  "w170844995": {"roof": "gabled"},
+  "w170844916": {"roof": "gabled"},
+  "w170845087": {"roof_color": "#8d8a82"},
+  "w170845239": {"wall_color": "#e0cfa0"}
+}

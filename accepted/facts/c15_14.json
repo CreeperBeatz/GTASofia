@@ -1,0 +1,38 @@
+{
+"w272077942": {
+"wall_color": "#e1d7b0"
+},
+"w303029919": {
+"window": "dark",
+"shops": true
+},
+"w303029916": {
+"wall_color": "#e0d082",
+"wall_color2": "#8f2527",
+"balcony": "open",
+"window": "white"
+},
+"w303029852": {
+"wall_color": "#a57261",
+"wall_color2": "#ded4cb",
+"balcony": "mixed",
+"window": "white",
+"shops": true,
+"insulated": 1.0
+},
+"w302428905": {
+"balcony": "none",
+"window": "white"
+},
+"w303029863": {
+"wall_color": "#e1dabe",
+"balcony": "open",
+"window": "dark",
+"shops": false
+},
+"w303027701": {
+"wall_color": "#c0b09e",
+"balcony": "open",
+"shops": false
+}
+}

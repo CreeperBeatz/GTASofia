@@ -1,0 +1,69 @@
+{
+ "w399121905": {
+  "arch": "retail",
+  "wall_color": "#d6d0c2",
+  "accent": "#8d3a2f"
+ },
+ "w176477419": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w399121921": {
+  "wall_color": "#d9c9a8",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w533187552": {
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w533187549": {
+  "wall_color": "#d3b49c",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w533187550": {
+  "wall_color": "#cbb08e",
+  "roof": "hipped",
+  "window": "dark"
+ },
+ "m1533721227": {
+  "wall_color": "#e0cfa0",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w533187545": {
+  "wall_color": "#e8d9b8",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w533187546": {
+  "wall_color": "#cfc9bc",
+  "roof": "gabled"
+ },
+ "w533187547": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w399121902": {
+  "style": "shed",
+  "roof_color": "#7d7466"
+ },
+ "w399121892": {
+  "style": "shed",
+  "roof_color": "#6f7a76"
+ },
+ "w532787508": {
+  "style": "shed",
+  "roof_color": "#84705a"
+ },
+ "w1014569655": {
+  "arch": "utility",
+  "style": "hall",
+  "roof": "flat",
+  "wall_color": "#c9c2b2",
+  "roof_color": "#8a8578"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "w162015504": {
+  "roof": "flat",
+  "wall_color": "#cfc4ae"
+ },
+ "w208373533": {
+  "roof": "flat",
+  "wall_color": "#e0d5b8"
+ },
+ "w208373364": {
+  "roof": "flat",
+  "wall_color": "#d9bd7c"
+ },
+ "w170730349": {
+  "style": "hotel",
+  "wall_color": "#d8d1c2"
+ },
+ "w170730355": {
+  "arch": "retail",
+  "shops": true
+ },
+ "w170730344": {
+  "shops": true
+ },
+ "w404477425": {
+  "roof": "flat",
+  "wall_color": "#e4ded2"
+ },
+ "w170730412": {
+  "roof": "flat",
+  "wall_color": "#d9d2c2"
+ },
+ "w404477403": {
+  "wall_color": "#e6dcc4"
+ },
+ "w1199469939": {
+  "wall_color": "#ece4d2"
+ },
+ "w404477404": {
+  "wall_color": "#d9c9a8"
+ },
+ "w170731621": {
+  "wall_color": "#e8d9b8"
+ },
+ "w170730307": {
+  "wall_color": "#d3b49c"
+ },
+ "w170730446": {
+  "wall_color": "#cbb08e"
+ },
+ "w170730375": {
+  "wall_color": "#e0cfa0"
+ },
+ "w170730377": {
+  "wall_color": "#e2c98a"
+ },
+ "w170730293": {
+  "wall_color": "#d8ad7e"
+ },
+ "w170730282": {
+  "wall_color": "#e6dcc4"
+ },
+ "w170730342": {
+  "wall_color": "#c4c0b2"
+ },
+ "w170730257": {
+  "wall_color": "#f0ebdc"
+ },
+ "w404477427": {
+  "wall_color": "#ece4d2"
+ },
+ "w484367063": {
+  "wall_color": "#b0aca2"
+ }
+}

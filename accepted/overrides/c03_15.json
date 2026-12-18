@@ -1,0 +1,8 @@
+{
+  "w167324735": {"style": "ribbon", "wall_color": "#c9c2b0", "roof_color": "#8b9094"},
+  "w444829845": {"wall_color": "#b3aea2", "roof_color": "#8d9296"},
+  "w444829832": {"style": "hall", "roof": "mono", "roof_color": "#7c8288"},
+  "w444829833": {"style": "hall", "roof_color": "#7c6a54"},
+  "w444829835": {"style": "shed", "roof_color": "#6f7a70"},
+  "w444829843": {"wall_color": "#d9cfb6", "roof_color": "#96604a"}
+}

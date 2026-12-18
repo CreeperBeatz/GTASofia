@@ -1,0 +1,20 @@
+{
+  "w166923192": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "flat",
+    "wall_color": "#c6c3b6",
+    "roof_color": "#8b8a86",
+    "doors": true
+  },
+  "w26667230": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#c4bda9",
+    "roof_color": "#7d7466"
+  },
+  "w26673039": {
+    "arch": "utility",
+    "style": "shed"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "w871384296": {
+    "arch": "brick",
+    "wall_color": "#7f9c72"
+  },
+  "w166922754": {
+    "arch": "brick",
+    "wall_color": "#c9c2b2"
+  },
+  "m2390423043": {
+    "arch": "utility"
+  }
+}

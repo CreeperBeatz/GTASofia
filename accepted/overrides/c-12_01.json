@@ -1,0 +1,4 @@
+{
+  "w226214635": {"arch": "modern", "wall_color": "#e4d5b6", "wall_color2": "#8c8f92", "accent": "#565c61", "balcony": "mixed", "window": "dark", "roof": "flat"},
+  "w226214633": {"arch": "retail", "wall_color": "#d6c8ad", "shops": true}
+}

@@ -1,0 +1,22 @@
+{
+  "w1119528349": {
+    "arch": "modern",
+    "wall_color": "#e2d7ba",
+    "wall_color2": "#cfc4a8",
+    "accent": "#84878a",
+    "balcony": "mixed",
+    "window": "dark",
+    "insulated": 0.2,
+    "roof_color": "#8b8a86"
+  },
+  "w166218653": {
+    "arch": "modern",
+    "wall_color": "#d8d1c2",
+    "wall_color2": "#c6bfb0",
+    "accent": "#93a08e",
+    "balcony": "glazed",
+    "window": "white",
+    "insulated": 0.35,
+    "roof_color": "#7f7e78"
+  }
+}

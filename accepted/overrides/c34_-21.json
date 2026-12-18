@@ -1,0 +1,21 @@
+{
+  "m2512414348": {
+    "arch": "house",
+    "wall_color": "#e7ddc6",
+    "roof": "hipped",
+    "window": "white"
+  },
+  "m2514014359": {
+    "arch": "house",
+    "wall_color": "#d9bd92",
+    "roof": "gabled",
+    "window": "brown"
+  },
+  "m2512114342": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#8f9a8e",
+    "roof": "mono",
+    "roof_color": "#7d6b55"
+  }
+}

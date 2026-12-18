@@ -1,0 +1,12 @@
+{
+  "w26666450": {"arch": "tower", "wall_color": "#9d9484", "balcony": "mixed"},
+  "w317600383": {"arch": "tower", "style": "renovated", "wall_color": "#d9cfb6"},
+  "w26668911": {"style": "garage", "wall_color": "#b5aea0"},
+  "w26665818": {"shops": true},
+  "w1244089449": {"wall_color": "#e4d8bd", "roof_color": "#9a4f3a"},
+  "w26668808": {"wall_color": "#dfd2b2", "roof_color": "#a05540", "levels": 3},
+  "m1859224531": {"wall_color": "#e6dcc6"},
+  "w26649716": {"wall_color": "#d9c9a8"},
+  "w26672716": {"wall_color": "#cfc4ae"},
+  "w26650603": {"wall_color": "#e2d6ba"}
+}

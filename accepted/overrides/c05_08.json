@@ -1,0 +1,18 @@
+{
+  "w96886467": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof_color": "#5f6a6e", "doors": true},
+  "w116951800": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a", "roof_color": "#6f7a76", "roof": "gable", "doors": true},
+  "w116951809": {"arch": "utility", "style": "shed", "wall_color": "#b3aea2", "roof_color": "#7d7466", "roof": "mono", "doors": true},
+  "w116951802": {"arch": "utility", "style": "shed", "wall_color": "#9d9a92", "roof_color": "#84705a", "doors": true},
+  "w116951797": {"arch": "utility", "style": "shed", "wall_color": "#b0aca0", "roof_color": "#71787a", "doors": true},
+  "w116951807": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa", "roof_color": "#7d7466", "doors": true},
+  "w116951798": {"arch": "utility", "style": "shed", "wall_color": "#a8a49a", "roof_color": "#6f7a76", "doors": true},
+  "w116951801": {"arch": "utility", "style": "shed", "wall_color": "#b3aea2", "roof_color": "#84705a", "doors": true},
+  "w117055143": {"arch": "brick", "wall_color": "#c08a72", "accent": "#e3ddca", "roof": "flat", "balcony": "mixed", "window": "white", "insulated": 0.2},
+  "w117055150": {"arch": "brick", "wall_color": "#dcc98f", "accent": "#e8e2d2", "roof": "flat", "balcony": "open", "window": "brown", "insulated": 0.3},
+  "w117055154": {"arch": "brick", "wall_color": "#c2c3bd", "accent": "#ddd6c2", "roof": "flat", "balcony": "glazed", "window": "white", "insulated": 0.4},
+  "w931816065": {"arch": "panel", "wall_color": "#b5b5b0", "balcony": "mixed", "window": "white", "insulated": 0.3, "style": "bare"},
+  "w1110177793": {"arch": "panel", "wall_color": "#c5beb3", "balcony": "glazed", "window": "brown", "insulated": 0.5, "style": "bare"},
+  "w931816068": {"arch": "panel", "wall_color": "#b7b2a6", "balcony": "mixed", "window": "white", "insulated": 0.35},
+  "w931816069": {"wall_color": "#b0aca2", "balcony": "glazed", "window": "dark", "insulated": 0.25},
+  "m247": {"arch": "house", "wall_color": "#e0d5b8", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"}
+}

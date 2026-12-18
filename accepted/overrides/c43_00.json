@@ -1,0 +1,8 @@
+{
+  "w166110903": {"arch": "brick", "wall_color": "#c9b48e", "roof_color": "#8f4a38", "window": "white"},
+  "w166110883": {"arch": "brick", "wall_color": "#d1bd9b", "roof_color": "#93503c", "window": "white"},
+  "w166110881": {"arch": "brick", "wall_color": "#c4ab89", "roof_color": "#8a4836", "window": "white"},
+  "w166111340": {"arch": "panel", "wall_color": "#c8c0ac", "balcony": "mixed", "window": "white", "insulated": 0.2},
+  "w224200560": {"arch": "panel", "wall_color": "#c9c0aa", "shops": true, "balcony": "mixed", "window": "brown", "insulated": 0.2},
+  "w166111365": {"arch": "tower", "wall_color": "#b2aca0", "balcony": "mixed", "window": "dark", "style": "bare", "shops": true}
+}

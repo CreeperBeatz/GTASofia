@@ -1,0 +1,33 @@
+{
+  "w207578041": {"arch": "panel", "wall_color": "#b8b3a7", "balcony": "mixed", "window": "white", "insulated": 0.25},
+  "w26649881": {"arch": "modern", "wall_color": "#e8dfc8", "wall_color2": "#9aa0a2", "balcony": "glazed", "window": "dark", "base": "clinker"},
+  "w745124888": {"arch": "brick", "wall_color": "#d6c7a5", "balcony": "mixed", "window": "white"},
+  "w501073371": {"arch": "brick", "wall_color": "#cd9f7c", "balcony": "mixed", "window": "white"},
+  "w551944455": {"arch": "brick", "wall_color": "#c9b896", "window": "white", "insulated": 0.2},
+
+  "w501073355": {"arch": "public", "height": 8.5, "levels": 2, "roof": "gabled", "wall_color": "#e9e1cd", "roof_color": "#7d8286", "accent": "#d6cbb8"},
+
+  "w1435028182": {"arch": "public", "roof": "gabled", "roof_color": "#9c5f49", "wall_color": "#e7dba9", "accent": "#f2ecdc"},
+
+  "w26670661": {"arch": "utility", "style": "garage"},
+  "w26670823": {"arch": "utility", "style": "hall"},
+  "w26667706": {"arch": "utility", "style": "hall"},
+  "w26667708": {"arch": "utility", "style": "hall"},
+  "w745124890": {"arch": "utility", "style": "shed"},
+  "w501073370": {"arch": "utility", "style": "shed"},
+  "w26668744": {"arch": "utility", "style": "shed"},
+
+  "w26667323": {"arch": "house", "wall_color": "#ece6d6", "roof": "gabled", "window": "brown"},
+  "w26667437": {"arch": "house", "wall_color": "#e2d3ae", "roof": "gabled", "window": "white"},
+  "w26666606": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "window": "white"},
+  "w26668188": {"arch": "house", "wall_color": "#d5d2c8", "roof": "hipped", "window": "white"},
+  "w26671994": {"arch": "house", "wall_color": "#c9b896", "roof": "gabled", "window": "brown"},
+  "w26672966": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "window": "white"},
+  "w26665950": {"arch": "house", "wall_color": "#dcc9a4", "roof": "hipped", "window": "white"},
+  "w26670596": {"arch": "house", "wall_color": "#e8e0cc", "roof": "hipped", "window": "white"},
+
+  "m1885924430": {"arch": "utility", "style": "garage"},
+  "m1882624452": {"arch": "utility", "style": "garage"},
+  "m1886224460": {"arch": "utility", "style": "shed"},
+  "m1893524514": {"arch": "utility", "style": "shed"}
+}

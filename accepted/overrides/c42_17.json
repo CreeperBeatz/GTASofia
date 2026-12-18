@@ -1,0 +1,7 @@
+{
+  "w106413811": {"arch": "utility", "style": "hall", "roof": "sawtooth", "height": 9.5, "doors": true},
+  "w106413773": {"arch": "utility", "style": "hall", "roof": "sawtooth", "doors": true},
+  "w106413774": {"arch": "utility", "style": "hall", "roof": "gable", "doors": true},
+  "w106413816": {"arch": "utility", "style": "hall", "roof": "gable", "doors": true},
+  "m2666521933": {"arch": "utility", "style": "shed"}
+}

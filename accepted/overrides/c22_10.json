@@ -1,0 +1,19 @@
+{
+  "w531632831": {"style": "ribbon", "wall_color": "#c9d0d4", "wall_color2": "#8f9aa0", "window": "dark", "sign": "ОББ"},
+  "w531632830": {"arch": "modern", "shops": true, "wall_color": "#e3ddd0", "balcony": "glazed", "window": "dark"},
+  "w302660082": {"arch": "brick", "wall_color": "#c2c3bd", "roof": "flat", "balcony": "open", "window": "white", "insulated": 0.2},
+  "w572750655": {"shops": true, "wall_color": "#dcc98f", "balcony": "open", "window": "white", "style": "1959 ochre block, ground-floor dentists and insurance"},
+  "w302660092": {"shops": true, "wall_color": "#d7b6ad", "balcony": "open", "window": "brown", "insulated": 0.3},
+  "w531632829": {"wall_color": "#e0cfa0", "balcony": "open", "window": "white", "insulated": 0.15},
+  "w302657700": {"wall_color": "#cfc9bc", "balcony": "mixed", "window": "white", "insulated": 0.3},
+  "w302657702": {"wall_color": "#c99a80", "balcony": "open", "window": "brown"},
+  "w302660090": {"wall_color": "#b9c2b0", "balcony": "open", "window": "white", "insulated": 0.2},
+  "w166215048": {"wall_color": "#d8ad7e", "balcony": "mixed", "window": "white", "insulated": 0.25},
+  "w207738521": {"wall_color": "#e2c98a", "balcony": "open", "window": "white"},
+  "w302660083": {"wall_color": "#cd9f7c", "balcony": "open", "window": "brown", "insulated": 0.4},
+  "w572750657": {"wall_color": "#e6dcc4", "balcony": "open", "window": "white"},
+  "w302660088": {"shops": true, "wall_color": "#c3ccd2", "balcony": "open", "window": "white", "insulated": 0.3},
+  "w302660080": {"arch": "brick", "wall_color": "#aeaba2", "roof": "flat", "balcony": "none", "window": "white"},
+  "m2260520434": {"arch": "utility", "style": "garage"},
+  "m2270620474": {"arch": "utility", "style": "shed"}
+}

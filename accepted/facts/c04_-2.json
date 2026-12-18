@@ -1,0 +1,24 @@
+{
+"w313432018": {
+"wall_color": "#d7c5ca",
+"wall_color2": "#e5e5e5",
+"balcony": "open",
+"window": "white",
+"shops": false,
+"insulated": 1.0
+},
+"w313252109": {
+"roof": "gabled",
+"roof_color": "#5a3835",
+"balcony": "open",
+"shops": false,
+"insulated": 1.0
+},
+"w313431983": {
+"wall_color": "#d6b985",
+"window": "white"
+},
+"w313432033": {
+"shops": false
+}
+}

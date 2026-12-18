@@ -1,0 +1,4 @@
+{
+  "w207086240": {"arch": "office", "style": "curtain", "wall_color": "#414a50", "wall_color2": "#9db4c0", "roof_color": "#8b8a86"},
+  "w467648189": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#cfc4ae", "roof_color": "#8b8a86", "accent": "#8a4a3a"}
+}

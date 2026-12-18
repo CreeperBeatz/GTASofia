@@ -1,0 +1,6 @@
+{
+  "w75612454": {"wall_color": "#d9cbb0", "wall_color2": "#c9bda0", "accent": "#7d715c"},
+  "w166217947": {"arch": "brick", "wall_color": "#b57560", "wall_color2": "#e3ddca", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w166218015": {"arch": "brick", "wall_color": "#e0d5b8", "wall_color2": "#ddd6c2"},
+  "w166218057": {"wall_color": "#a97a62", "wall_color2": "#e3ddca"}
+}

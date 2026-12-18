@@ -1,0 +1,56 @@
+{
+  "_comment": "c00_-10 Boyana East: villa quarter of 1-3 floor houses (1960-2005) on sett lanes, пл.Сборище with Боянско ханче, garage rows. Pre-1975 houses get lime-wash cream/ochre, later ones sun-faded grey-beige.",
+
+  "w171185350": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "window": "brown"},
+  "w171185347": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled"},
+  "w171185328": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled"},
+  "w171185389": {"arch": "house", "wall_color": "#e8d9b8", "window": "brown"},
+  "w402259410": {"arch": "house", "wall_color": "#cfc6b1", "roof": "hipped"},
+  "w171185315": {"arch": "house", "wall_color": "#c4c0b2", "roof": "hipped"},
+  "w171185379": {"arch": "house", "wall_color": "#d3b49c"},
+  "w170741618": {"arch": "house", "wall_color": "#b8ab97", "roof": "hipped"},
+  "w170741624": {"arch": "house", "wall_color": "#e2c98a", "roof": "gabled", "window": "white"},
+  "w170741612": {"arch": "house", "wall_color": "#c4bda9", "roof": "flat"},
+  "w171185405": {"arch": "house", "wall_color": "#bcb7aa", "roof": "gabled"},
+
+  "w170741709": {"arch": "house", "wall_color": "#ece4d2", "roof": "hipped", "window": "white"},
+  "w170741711": {"arch": "house", "wall_color": "#e6dcc4"},
+  "w1459137809": {"arch": "house", "wall_color": "#c9c2b4", "roof": "hipped"},
+  "w170741720": {"arch": "house", "wall_color": "#cbb08e"},
+  "w170741664": {"arch": "house", "wall_color": "#b8ab97", "window": "brown"},
+  "w170741600": {"arch": "house", "wall_color": "#d9d2c0", "roof": "flat", "window": "brown"},
+
+  "w171185331": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped", "window": "white"},
+  "w171185368": {"arch": "house", "wall_color": "#cfc6b1"},
+  "w171185370": {"arch": "house", "wall_color": "#c4c0b2", "roof": "gabled"},
+  "w171185289": {"arch": "house", "wall_color": "#c9c2b4", "roof": "flat", "window": "brown"},
+  "w171185365": {"arch": "house", "wall_color": "#d6c3b0"},
+
+  "w171185340": {"arch": "house", "wall_color": "#e8d9b8", "roof": "gabled"},
+  "w170741704": {"arch": "house", "wall_color": "#cfd3cd", "roof": "flat"},
+  "w170741611": {"arch": "house", "wall_color": "#c8bfae"},
+
+  "w171185387": {"arch": "house", "wall_color": "#c3c9c2", "roof": "hipped"},
+  "w171185309": {"arch": "house", "wall_color": "#bfb6a6"},
+  "w400341491": {"arch": "house", "wall_color": "#c4c0b2"},
+  "w171185362": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled"},
+
+  "w1119415043": {"arch": "brick", "wall_color": "#d3b49c", "roof": "flat", "window": "white", "balcony": "open"},
+  "w171185380": {"arch": "brick", "wall_color": "#d9c9a4", "roof": "flat", "window": "white"},
+
+  "w1286690615": {"arch": "modern", "wall_color": "#ece7da", "accent": "#8aa06a", "balcony": "none", "window": "white"},
+  "w1286690616": {"arch": "modern", "wall_color": "#e9e3d5", "accent": "#c07a4a", "balcony": "mixed"},
+
+  "w171185321": {"arch": "retail", "style": "pavilion", "wall_color": "#d6cfc0", "shops": true},
+  "w1286690620": {"arch": "retail", "style": "kiosk"},
+  "w1286690613": {"arch": "retail", "style": "eat", "shops": false, "wall_color": "#d8cbb0", "accent": "#7a4a32", "roof_color": "#9a5a40"},
+
+  "w171185397": {"arch": "utility", "style": "garage", "wall_color": "#b0aca0", "roof": "gable"},
+  "m1839616522": {"arch": "utility", "style": "garage", "roof": "gable"},
+  "w402260045": {"arch": "utility", "style": "garage", "wall_color": "#a8a49a", "roof": "gable"},
+  "w402260046": {"arch": "utility", "style": "shed", "roof": "gable"},
+  "w402260047": {"arch": "utility", "style": "shed", "wall_color": "#b6b0a3"},
+  "w171185403": {"arch": "utility", "style": "garage", "roof": "gable"},
+  "w402262811": {"arch": "utility", "style": "shed", "roof": "gable"},
+  "w263949214": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof": "gable"}
+}

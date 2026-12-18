@@ -1,0 +1,10 @@
+{
+  "w23056573": {"arch": "tower", "style": "bare", "wall_color": "#b9af9c", "wall_color2": "#c6bca9", "roof_color": "#57524c", "window": "white"},
+  "w23056562": {"arch": "panel", "style": "painted", "wall_color": "#c9bfad", "wall_color2": "#d3c9b6", "roof_color": "#55504a", "insulated": 0.3},
+  "w23056543": {"arch": "panel", "style": "bare", "wall_color": "#b7ad99", "wall_color2": "#c2b8a4", "roof_color": "#55504a", "window": "white"},
+  "w312322945": {"arch": "utility", "style": "shed", "wall_color": "#b0a494", "roof_color": "#8d887e"},
+  "w312322937": {"arch": "utility", "style": "shed", "wall_color": "#a89c8c", "roof_color": "#918c82"},
+  "w167325332": {"arch": "tower", "style": "bare", "wall_color": "#c3b9a4", "wall_color2": "#cfc5b0", "roof_color": "#57524c"},
+  "w312328782": {"arch": "modern", "style": "box", "wall_color": "#b3aa9a", "wall_color2": "#a89f90", "accent": "#8a8378", "base": "#9a9184", "roof_color": "#6b6e72", "window": "dark", "insulated": 0},
+  "w1409650339": {"arch": "house", "wall_color": "#e0d6bf", "wall_color2": "#d6ccb4", "roof_color": "#a34e35", "roof": "gabled", "window": "brown"}
+}

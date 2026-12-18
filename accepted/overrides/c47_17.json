@@ -1,0 +1,46 @@
+{
+  "_comment": "c47_17 Hristo Botev NW: village mahala. Small building=yes/service outbuildings are village sheds, not kiosks; big houses get tile roofs instead of metal/flat; bare concrete 'half finished' houses on the lanes get a lime-wash tint; 2-3 storey bare brick near the street gets painted.",
+
+  "w471979281": {"style": "shed"},
+  "w471979293": {"style": "shed"},
+  "w473172852": {"style": "shed"},
+  "m2773921825": {"style": "shed"},
+  "m2773921851": {"style": "shed"},
+  "m2771121864": {"style": "shed"},
+  "m2760621870": {"style": "shed"},
+  "m2767921871": {"style": "shed"},
+  "m2774721926": {"style": "shed"},
+  "w391989052": {"style": "shed"},
+  "w391989070": {"style": "shed"},
+
+  "w471979274": {"roof": "gabled"},
+  "w391989051": {"roof": "hipped"},
+  "w471979272": {"roof": "gabled", "wall_color": "#e6dcc4"},
+  "w471979406": {"roof": "hipped"},
+
+  "w391989057": {"roof": "hipped"},
+  "w471979379": {"roof": "gabled"},
+  "w473173676": {"roof": "hipped"},
+  "w391989123": {"roof": "gabled"},
+  "m2766121858": {"roof": "gabled"},
+  "m2771021907": {"roof": "gabled"},
+  "w391989074": {"roof": "hipped"},
+  "m2762821922": {"roof": "gabled"},
+  "w391989084": {"roof": "gabled"},
+  "w471979402": {"roof": "gabled"},
+  "w391989099": {"roof": "hipped"},
+
+  "m2764821808": {"wall_color": "#e6dcc4"},
+  "w391989093": {"wall_color": "#d9c9a8"},
+  "w391989113": {"wall_color": "#ece4d2"},
+  "w473173645": {"wall_color": "#d3b49c"},
+  "w178279085": {"wall_color": "#e0cfa0"},
+  "w391989071": {"wall_color": "#e6dcc4", "roof": "gabled"},
+  "w391989105": {"wall_color": "#d9bd7c"},
+  "w391989068": {"wall_color": "#e8d9b8"},
+  "w473172848": {"wall_color": "#d9c9a8"},
+
+  "w178278947": {"wall_color": "#d9c9a8"},
+  "w178279016": {"wall_color": "#e0cfa0"},
+  "w299115608": {"wall_color": "#ece4d2"}
+}

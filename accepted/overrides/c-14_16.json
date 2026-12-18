@@ -1,0 +1,5 @@
+{
+  "m1547121636": {"arch": "utility", "style": "shed", "wall_color": "#b0aca0", "roof_color": "#84705a", "roof": "gable"},
+  "w244089040": {"arch": "house", "wall_color": "#e0d3b4", "roof": "gabled", "window": "white"},
+  "w167323674": {"arch": "house", "wall_color": "#cfa98f", "roof": "gabled", "window": "brown"}
+}

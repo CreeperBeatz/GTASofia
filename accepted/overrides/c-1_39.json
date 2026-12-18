@@ -1,0 +1,14 @@
+{
+  "w26668948": {
+    "style": "guard",
+    "wall_color": "#cfc8b8",
+    "roof_color": "#878c8d",
+    "doors": true
+  },
+  "m1804126391": {
+    "style": "shed",
+    "roof": "gable",
+    "wall_color": "#b9b5aa",
+    "roof_color": "#7d7466"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "w174775621": {"wall_color": "#a35b47", "roof_color": "#8a4a38", "window": "white"},
+  "w174782409": {"wall_color": "#9c6a50", "window": "white"},
+  "w437363061": {"shops": true, "window": "white"},
+  "w174782497": {"arch": "modern", "style": "box"},
+  "w174782515": {"style": "cream"},
+  "w174782399": {"style": "sage"},
+  "w174782386": {"style": "box"}
+}

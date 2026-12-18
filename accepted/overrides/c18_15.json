@@ -1,0 +1,322 @@
+{
+ "_comment": "c18_15 Centre/Krasno Selo North: 1960s-80s brick co-op blocks along bul. Gen. Skobelev and Laiosh Kosjut, old houses south (Buzludzha / Lyulin planina), a few panel blocks and 1990s infill. Muted sun-faded plaster, red brick, shops on the boulevards.",
+ "w299038899": {
+  "arch": "house",
+  "wall_color": "#e0d5b8",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w299038902": {
+  "arch": "house",
+  "wall_color": "#d3b87f",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w686559090": {
+  "arch": "brick",
+  "wall_color": "#d3b87f",
+  "roof": "flat",
+  "balcony": "open",
+  "insulated": 0.2,
+  "window": "white"
+ },
+ "w299043297": {
+  "arch": "brick",
+  "wall_color": "#c2c3bd",
+  "roof": "flat",
+  "balcony": "mixed",
+  "window": "brown"
+ },
+ "w686719377": {
+  "arch": "brick",
+  "wall_color": "#d7b6ad",
+  "roof": "flat",
+  "balcony": "open"
+ },
+ "w299043295": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w686719376": {
+  "arch": "brick",
+  "wall_color": "#b9c4ae",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w299043302": {
+  "arch": "brick",
+  "wall_color": "#c9b896",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true
+ },
+ "w299043298": {
+  "arch": "brick",
+  "wall_color": "#e4ded2",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "dark"
+ },
+ "w686341633": {
+  "arch": "brick",
+  "wall_color": "#b57560",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true,
+  "window": "white"
+ },
+ "w299043303": {
+  "arch": "brick",
+  "wall_color": "#c9b896",
+  "roof": "flat",
+  "balcony": "open"
+ },
+ "w299038908": {
+  "arch": "brick",
+  "wall_color": "#d7b6ad",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w299038906": {
+  "arch": "brick",
+  "wall_color": "#d3b87f",
+  "roof": "flat",
+  "balcony": "open"
+ },
+ "w686341632": {
+  "arch": "brick",
+  "wall_color": "#aa6a52",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w686341631": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true,
+  "window": "white"
+ },
+ "w299042256": {
+  "arch": "brick",
+  "wall_color": "#c2c3bd",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w298902876": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true
+ },
+ "w298902878": {
+  "arch": "brick",
+  "wall_color": "#b87e66",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true
+ },
+ "w298904451": {
+  "arch": "brick",
+  "wall_color": "#cfc9bc",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true,
+  "window": "white"
+ },
+ "w298904459": {
+  "arch": "brick",
+  "wall_color": "#aa6a52",
+  "roof": "flat",
+  "balcony": "open"
+ },
+ "w686190014": {
+  "arch": "brick",
+  "wall_color": "#d7b6ad",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w1339124202": {
+  "arch": "modern",
+  "wall_color": "#e6dfcd",
+  "window": "white",
+  "shops": true
+ },
+ "w298904448": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white"
+ },
+ "w299042254": {
+  "arch": "brick",
+  "wall_color": "#c9b896",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w299042251": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true
+ },
+ "w299042248": {
+  "arch": "brick",
+  "wall_color": "#b57560",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white"
+ },
+ "w299042257": {
+  "arch": "office",
+  "wall_color": "#cfc6b1",
+  "window": "dark"
+ },
+ "w299042253": {
+  "style": "painted",
+  "wall_color": "#c2bcae",
+  "insulated": 0.5,
+  "balcony": "mixed"
+ },
+ "w299042249": {
+  "wall_color": "#b7b2a6",
+  "insulated": 0.3,
+  "balcony": "mixed"
+ },
+ "w298904458": {
+  "arch": "brick",
+  "wall_color": "#c2c3bd",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true,
+  "window": "white"
+ },
+ "w298904449": {
+  "arch": "brick",
+  "wall_color": "#aa6a52",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true
+ },
+ "w298799421": {
+  "arch": "brick",
+  "wall_color": "#b87e66",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true
+ },
+ "w298799422": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true
+ },
+ "w266315315": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true,
+  "window": "white"
+ },
+ "w685736908": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "roof": "flat",
+  "balcony": "open",
+  "shops": true
+ },
+ "w228238240": {
+  "arch": "brick",
+  "wall_color": "#c9b896",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white"
+ },
+ "w298906561": {
+  "arch": "brick",
+  "wall_color": "#9c6350",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white"
+ },
+ "w298906563": {
+  "arch": "house",
+  "wall_color": "#d9cbb0",
+  "roof": "gabled",
+  "shops": true
+ },
+ "w299125619": {
+  "arch": "brick",
+  "wall_color": "#cfc9bc",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true,
+  "window": "white"
+ },
+ "w685974914": {
+  "arch": "house",
+  "wall_color": "#e0d5b8",
+  "roof": "hipped",
+  "shops": true
+ },
+ "w685974918": {
+  "arch": "house",
+  "wall_color": "#c2c3bd",
+  "roof": "hipped"
+ },
+ "w298906567": {
+  "arch": "office",
+  "wall_color": "#cfc6b1",
+  "window": "dark"
+ },
+ "w298904454": {
+  "arch": "brick",
+  "wall_color": "#aa6a52",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w298904464": {
+  "arch": "brick",
+  "wall_color": "#b9c4ae",
+  "roof": "flat",
+  "balcony": "open"
+ },
+ "w298904453": {
+  "arch": "brick",
+  "wall_color": "#cfc6b1",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "white"
+ },
+ "w298904456": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "open",
+  "window": "brown"
+ },
+ "w298904460": {
+  "arch": "brick",
+  "wall_color": "#c2c3bd",
+  "roof": "flat",
+  "balcony": "mixed"
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "w166111270": {"arch": "modern", "wall_color": "#e0d8c6", "accent": "#a85a44", "balcony": "mixed", "window": "white", "base": "clinker"},
+  "w166111298": {"arch": "modern", "wall_color": "#ddd3bf", "wall_color2": "#e6dfcd", "accent": "#93a08e", "balcony": "mixed", "window": "white", "shops": true, "base": "clinker"},
+  "w166111315": {"arch": "panel", "style": "painted", "wall_color": "#c9c4b8", "wall_color2": "#d8d2c0", "balcony": "mixed", "window": "brown", "shops": true, "insulated": 0.2}
+}

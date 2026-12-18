@@ -1,0 +1,58 @@
+{
+ "w260240125": {
+  "arch": "tower",
+  "style": "renovated",
+  "wall_color": "#d8d5cd",
+  "balcony": "glazed",
+  "window": "dark",
+  "shops": true
+ },
+ "w174644355": {
+  "arch": "modern",
+  "wall_color": "#e0d5b8",
+  "base": "clinker"
+ },
+ "w531203160": {
+  "arch": "brick",
+  "wall_color": "#d3b87f",
+  "wall_color2": "#e8e2d2",
+  "shops": true,
+  "balcony": "mixed"
+ },
+ "w416791037": {
+  "arch": "panel",
+  "style": "painted",
+  "wall_color": "#cfc6b1",
+  "shops": true,
+  "balcony": "mixed"
+ },
+ "w1351624460": {
+  "arch": "brick",
+  "wall_color": "#cfa98f",
+  "balcony": "open"
+ },
+ "w416791096": {
+  "arch": "modern",
+  "wall_color": "#cfc3a6",
+  "balcony": "mixed"
+ },
+ "w174644405": {
+  "arch": "modern",
+  "wall_color": "#ddd3bf",
+  "balcony": "glazed"
+ },
+ "w417111388": {
+  "arch": "house",
+  "wall_color": "#e6dcc4"
+ },
+ "w1491528533": {
+  "arch": "office",
+  "style": "ribbon",
+  "wall_color": "#cfc8b8"
+ },
+ "w1254825721": {
+  "arch": "brick",
+  "wall_color": "#d9cbb0",
+  "balcony": "open"
+ }
+}

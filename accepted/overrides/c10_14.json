@@ -1,0 +1,6 @@
+{
+  "w854140261": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8", "window": "dark", "sign": "ИНСТИТУТ ПО МАРКЕТИНГ"},
+  "w167324304": {"arch": "utility", "style": "hall", "doors": true, "wall_color": "#b3aea2", "roof": "sawtooth"},
+  "w312224799": {"arch": "house", "wall_color": "#d6cbb2", "roof_color": "#8a5a44", "window": "brown"},
+  "w586525354": {"arch": "retail", "wall_color": "#d3ccb8", "accent": "#458d73", "roof_color": "#458d73", "shops": true}
+}

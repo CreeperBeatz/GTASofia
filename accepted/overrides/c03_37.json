@@ -1,0 +1,14 @@
+{
+  "w519431754": {
+    "roof": "gabled",
+    "wall_color": "#e7dfcb",
+    "roof_color": "#8a5040",
+    "window": "white"
+  },
+  "w519431616": {
+    "roof": "gabled",
+    "wall_color": "#d8c8a8",
+    "roof_color": "#9a6a4a",
+    "window": "brown"
+  }
+}

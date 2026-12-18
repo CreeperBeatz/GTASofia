@@ -1,0 +1,36 @@
+{
+ "w96657878": {
+  "wall_color": "#e8e4d8",
+  "roof_color": "#9a4f3a"
+ },
+ "w259049653": {
+  "shops": true,
+  "wall_color": "#c3bcae",
+  "window": "brown",
+  "insulated": 0.5
+ },
+ "w166218581": {
+  "shops": true
+ },
+ "w286676362": {
+  "shops": true,
+  "wall_color": "#d7b6ad",
+  "roof": "hipped"
+ },
+ "w259048854": {
+  "shops": true
+ },
+ "w166215625": {
+  "wall_color": "#d2c8b2"
+ },
+ "w859965115": {
+  "wall_color": "#c8bfa9",
+  "balcony": "open"
+ },
+ "w166214191": {
+  "wall_color": "#d6ccb6"
+ },
+ "w166204361": {
+  "wall_color": "#e0dccd"
+ }
+}

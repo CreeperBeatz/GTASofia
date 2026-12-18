@@ -1,0 +1,63 @@
+{
+  "w26650492": {
+    "arch": "modern",
+    "wall_color": "#ded6c3",
+    "wall_color2": "#c9c0aa",
+    "accent": "#9a5a44",
+    "roof_color": "#8f463a",
+    "window": "dark"
+  },
+  "w766419048": {
+    "arch": "panel",
+    "wall_color": "#ebe4d3",
+    "accent": "#4a6f8e",
+    "balcony": "glazed",
+    "insulated": 1.0,
+    "window": "dark"
+  },
+  "w317659774": {
+    "arch": "brick",
+    "wall_color": "#c9a86e",
+    "accent": "#e2d7ba",
+    "roof": "flat",
+    "balcony": "mixed",
+    "window": "white"
+  },
+  "w317659713": {
+    "arch": "panel",
+    "style": "bare",
+    "wall_color": "#b8b4a7",
+    "balcony": "mixed",
+    "insulated": 0.15,
+    "window": "brown"
+  },
+  "w766089781": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#d6cfbd",
+    "flags": false
+  },
+  "w766427107": {
+    "arch": "office",
+    "style": "plain",
+    "sign": "ГЕНЕРАЛИ"
+  },
+  "w766427112": {
+    "arch": "retail",
+    "style": "kiosk"
+  },
+  "w766427117": {
+    "arch": "modern",
+    "wall_color": "#d2c9b4",
+    "accent": "#8a5a44"
+  },
+  "m1731325734": {
+    "arch": "modern",
+    "wall_color": "#d6ccb6",
+    "wall_color2": "#a4543e"
+  },
+  "w26650301": {
+    "arch": "utility",
+    "style": "substation"
+  }
+}

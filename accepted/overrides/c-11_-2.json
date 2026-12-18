@@ -1,0 +1,45 @@
+{
+  "_comment": "c-11_-2 Knyazhevo north-east hillside: old lime-wash village houses (1-2 fl, tile roofs), 1980s 3-4 fl plastered blocks on Voyvoda Mogila / Kominiti, small 1970-90s apartment houses, garage and shed colonies. Muted plaster, dusty tile, lime-wash for the old ones.",
+
+  "w442498454": {"arch": "brick", "wall_color": "#c8c2b0", "wall_color2": "#a29c8c", "roof": "flat", "balcony": "open", "window": "white"},
+  "w442498322": {"arch": "brick", "wall_color": "#bfc0b2", "wall_color2": "#97988c", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w442498275": {"arch": "brick", "wall_color": "#cfc8b6", "wall_color2": "#a8a294", "roof": "flat", "window": "white"},
+
+  "w364579969": {"arch": "brick", "wall_color": "#d6ccb6", "wall_color2": "#aca392", "roof": "flat", "balcony": "glazed", "window": "white"},
+  "w442498378": {"arch": "brick", "wall_color": "#c2beb0", "wall_color2": "#9a968a", "roof": "flat", "balcony": "mixed", "window": "brown"},
+  "w442498410": {"arch": "brick", "wall_color": "#d3c6ac", "wall_color2": "#a99e88", "roof": "flat", "balcony": "open", "window": "white"},
+  "w442498262": {"arch": "brick", "wall_color": "#c9c0ae", "roof": "flat", "balcony": "none", "window": "white"},
+  "w442498377": {"arch": "brick", "wall_color": "#d2c9b6", "roof": "flat", "balcony": "open", "window": "white"},
+  "w442498405": {"arch": "brick", "wall_color": "#b9bcb2", "roof": "flat", "window": "dark"},
+  "w442498431": {"arch": "brick", "wall_color": "#cfc6b0", "roof": "flat", "balcony": "glazed", "window": "white"},
+  "w442498485": {"arch": "brick", "wall_color": "#d6c8b0", "roof": "flat", "window": "brown"},
+  "w442498495": {"arch": "brick", "wall_color": "#c4c2b6", "roof": "flat", "window": "white"},
+
+  "w364580694": {"arch": "house", "wall_color": "#d8d0bc", "roof": "hipped", "window": "brown"},
+  "w442498301": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#9a4f3a", "window": "brown"},
+  "w442498270": {"arch": "house", "wall_color": "#cfc4ae", "roof": "gabled", "window": "brown"},
+  "w442498489": {"arch": "house", "wall_color": "#d8cdb8", "roof": "hipped", "window": "white"},
+  "w442498274": {"arch": "house", "wall_color": "#e3ddcb", "roof": "gabled", "roof_color": "#9a4f3a", "window": "brown"},
+  "w442498556": {"arch": "house", "wall_color": "#d9cfba", "roof": "hipped", "window": "brown"},
+  "w442498542": {"arch": "house", "wall_color": "#ece4d2", "roof": "gabled", "window": "brown"},
+  "w364580781": {"arch": "house", "wall_color": "#d6ccb4", "roof": "gabled", "window": "white"},
+  "w442498559": {"arch": "house", "wall_color": "#cfc8b8", "roof": "gabled", "window": "brown"},
+  "w442498477": {"arch": "house", "wall_color": "#e2d9c4", "roof": "hipped", "window": "white"},
+
+  "w442498345": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "brown"},
+  "w442498367": {"arch": "house", "wall_color": "#d3b49c", "roof": "gabled", "window": "white"},
+  "w442498464": {"arch": "house", "wall_color": "#c4c0b2", "roof": "hipped", "window": "brown"},
+  "w442498511": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "window": "white"},
+  "w364579865": {"arch": "house", "wall_color": "#ece4d2", "roof": "gabled", "window": "brown"},
+  "w364580713": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped", "window": "white"},
+  "w442498463": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled", "window": "brown"},
+  "w442498476": {"arch": "house", "wall_color": "#cbb08e", "roof": "gabled", "window": "white"},
+  "w442498351": {"arch": "house", "wall_color": "#d6c3b0", "roof": "gabled", "window": "brown"},
+
+  "w442498439": {"arch": "utility", "style": "shed", "wall_color": "#a8a49a", "roof": "gable", "roof_color": "#7d7466"},
+  "w442498350": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa", "roof": "gable", "roof_color": "#84705a"},
+  "w442498365": {"arch": "utility", "style": "shed", "wall_color": "#b0aca0", "roof": "gable", "roof_color": "#71787a"},
+  "w442498312": {"arch": "utility", "style": "shed", "wall_color": "#9d9a92", "roof": "gable", "roof_color": "#7d7466"},
+  "w442498284": {"arch": "utility", "style": "shed", "wall_color": "#b3aea2", "roof": "gable", "roof_color": "#6f7a76"},
+  "w442498320": {"arch": "utility", "style": "shed", "wall_color": "#a8a49a", "roof": "gable", "roof_color": "#84705a"}
+}

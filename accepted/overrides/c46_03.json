@@ -1,0 +1,6 @@
+{
+  "w383165066": {"style": "hall", "roof": "flat", "wall_color": "#b1ada1", "roof_color": "#8b9090"},
+  "w166109926": {"style": "hall", "roof": "flat", "wall_color": "#a5a199", "roof_color": "#878c8d"},
+  "w166110751": {"arch": "brick", "wall_color": "#c8bca6", "balcony": "mixed", "window": "white"},
+  "w166110016": {"wall_color": "#c9b98f"}
+}

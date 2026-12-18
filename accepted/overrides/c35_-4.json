@@ -1,0 +1,41 @@
+{
+  "w345567235": {
+    "arch": "panel",
+    "wall_color": "#cfc5b0",
+    "wall_color2": "#c2b69c",
+    "balcony": "mixed",
+    "window": "brown",
+    "insulated": 0.25,
+    "roof": "flat",
+    "roof_color": "#87847c"
+  },
+  "r2162798": {
+    "style": "hotel",
+    "sign": "ВИТОША ПАРК",
+    "wall_color": "#ded4c0",
+    "roof_color": "#7f7e78",
+    "flags": true
+  },
+  "w161464858": {
+    "style": "ribbon",
+    "sign": "БАКУ 5А",
+    "wall_color": "#cfc8b8",
+    "window": "dark"
+  },
+  "w161464855": {
+    "arch": "modern",
+    "roof": "flat",
+    "roof_color": "#8b8a86",
+    "shops": true,
+    "balcony": "glazed",
+    "base": "clinker",
+    "window": "dark"
+  },
+  "w161464860": {
+    "arch": "retail",
+    "style": "eat",
+    "wall_color": "#d9cfba",
+    "accent": "#8a4a3a",
+    "shops": true
+  }
+}

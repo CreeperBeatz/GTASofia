@@ -1,0 +1,33 @@
+{
+  "w263316662": {
+    "arch": "office",
+    "style": "curtain",
+    "sign": "Астрал",
+    "shops": true
+  },
+  "w263614482": {
+    "arch": "retail",
+    "style": "eat",
+    "wall_color": "#d8cdb4",
+    "shops": true
+  },
+  "w264435293": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "flat",
+    "wall_color": "#b3aea2",
+    "doors": true
+  },
+  "m2927820940": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#bcb7aa"
+  },
+  "w264561690": {
+    "arch": "modern",
+    "wall_color": "#e0d8c6",
+    "accent": "#84878a",
+    "balcony": "mixed",
+    "window": "white"
+  }
+}

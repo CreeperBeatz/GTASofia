@@ -1,0 +1,8 @@
+{
+  "w623820650": {"shops": true, "style": "pavilion", "wall_color": "#d9d2c0"},
+  "w623820653": {"shops": true, "style": "pavilion", "wall_color": "#cfd3cd"},
+  "w623820651": {"shops": true, "style": "kiosk", "wall_color": "#c9c2b4"},
+  "w96493799": {"wall_color": "#d9d4c2"},
+  "m2246223945": {"wall_color": "#e6dcc2", "roof": "gabled"},
+  "w1162971354": {"arch": "utility", "style": "hall", "roof_color": "#8f9398"}
+}

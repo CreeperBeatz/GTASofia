@@ -1,0 +1,11 @@
+{
+  "w88690612": {
+    "arch": "retail",
+    "style": "super",
+    "wall_color": "#d3d0c4",
+    "accent": "#a63d32",
+    "roof_color": "#8b8a86",
+    "shops": true,
+    "height": 6.5
+  }
+}

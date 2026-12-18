@@ -1,0 +1,9 @@
+{
+  "w166920186": {"arch": "utility", "style": "hall", "wall_color": "#b6b2a6", "roof_color": "#84705a"},
+  "w464544997": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a"},
+  "w464544990": {"arch": "retail", "wall_color": "#d3cfc2", "accent": "#31588c"},
+  "w464544988": {"arch": "retail", "wall_color": "#c9c4b4", "accent": "#a63d32"},
+  "w464544979": {"arch": "house", "wall_color": "#d8c9a8", "roof": "hipped"},
+  "m2214125048": {"arch": "house", "wall_color": "#e0cfa0"},
+  "m2211025159": {"arch": "house", "wall_color": "#c9b896"}
+}

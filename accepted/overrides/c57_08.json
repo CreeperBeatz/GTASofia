@@ -1,0 +1,6 @@
+{
+  "_comment": "Two long workshops and the three-storey warehouse all got the broken sawtooth roof from arch/utility (see review.json): pinned to gable (the long sheds) and flat (the warehouse). The construction site w1429938238 keeps its archetype - it is a real building site.",
+  "w167326775": {"roof": "gable", "wall_color": "#b3aea2"},
+  "w167327013": {"roof": "gable", "wall_color": "#9d9a92"},
+  "w339447581": {"roof": "flat", "wall_color": "#bcb7aa", "roof_color": "#909595"}
+}

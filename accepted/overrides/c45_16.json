@@ -1,0 +1,245 @@
+{
+ "w473889642": {
+  "wall_color": "#d9c9a8",
+  "roof": "gabled",
+  "window": "brown",
+  "roof_color": "#7f4a3c"
+ },
+ "w473889565": {
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w473889596": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w473889580": {
+  "roof": "hipped",
+  "window": "white",
+  "wall_color": "#c6bba6"
+ },
+ "w473889681": {
+  "roof": "gabled",
+  "wall_color": "#e6dcc4"
+ },
+ "w473889592": {
+  "roof": "gabled"
+ },
+ "w473889663": {
+  "roof": "flat",
+  "wall_color": "#bfb4a0"
+ },
+ "w473889684": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w473889651": {
+  "roof": "flat",
+  "window": "white"
+ },
+ "w473889557": {
+  "roof": "gabled"
+ },
+ "w473889561": {
+  "roof": "hipped"
+ },
+ "w473889568": {
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w473889572": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w473889575": {
+  "roof": "gabled"
+ },
+ "w473889623": {
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w473889590": {
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w473889578": {
+  "roof": "hipped"
+ },
+ "w473889610": {
+  "roof": "gabled"
+ },
+ "w473889673": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w473889649": {
+  "roof": "gabled",
+  "window": "brown",
+  "wall_color": "#a89c8c"
+ },
+ "w473889614": {
+  "window": "brown",
+  "insulated": 0.3,
+  "wall_color": "#bfb4a0"
+ },
+ "w473889607": {
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w473889554": {
+  "window": "dark",
+  "insulated": 0.5
+ },
+ "w473889675": {
+  "roof": "hipped",
+  "window": "brown",
+  "insulated": 0.4
+ },
+ "w473889645": {
+  "window": "dark",
+  "insulated": 0.5
+ },
+ "w473889678": {
+  "window": "dark",
+  "insulated": 0.4
+ },
+ "w473889581": {
+  "arch": "modern",
+  "window": "brown",
+  "balcony": "glazed",
+  "insulated": 0.4
+ },
+ "w473889574": {
+  "arch": "modern",
+  "window": "brown",
+  "balcony": "glazed",
+  "insulated": 0.4
+ },
+ "w473889634": {
+  "arch": "modern",
+  "window": "brown",
+  "balcony": "glazed",
+  "insulated": 0.4
+ },
+ "w473889658": {
+  "arch": "modern",
+  "window": "dark",
+  "balcony": "glazed",
+  "insulated": 0.3
+ },
+ "m2734021641": {
+  "roof": "hipped",
+  "wall_color": "#e0cfa0",
+  "window": "white"
+ },
+ "w473889655": {
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w473889563": {
+  "wall_color": "#cfc9b8",
+  "window": "brown",
+  "roof": "flat"
+ },
+ "w473889677": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w473889628": {
+  "roof": "gabled"
+ },
+ "w473889606": {
+  "roof": "gabled",
+  "wall_color": "#b9ac97"
+ },
+ "w473889644": {
+  "roof": "gabled"
+ },
+ "w473889652": {
+  "roof": "hipped"
+ },
+ "w473889669": {
+  "roof": "gabled"
+ },
+ "w473889647": {
+  "roof": "gabled"
+ },
+ "w473889640": {
+  "roof": "gabled",
+  "roof_color": "#77675d"
+ },
+ "w473889667": {
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w473889682": {
+  "roof": "hipped",
+  "wall_color": "#b9ac97"
+ },
+ "w473889683": {
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w473889662": {
+  "roof": "gabled",
+  "wall_color": "#b0a493"
+ },
+ "w473889609": {
+  "roof": "hipped"
+ },
+ "w473889564": {
+  "roof": "gabled",
+  "wall_color": "#c6bba6"
+ },
+ "w473889573": {
+  "roof": "gabled",
+  "wall_color": "#b0a493"
+ },
+ "m2724921600": {
+  "roof": "gabled",
+  "wall_color": "#b9ac97"
+ },
+ "m2729621604": {
+  "roof": "hipped"
+ },
+ "m2724721616": {
+  "roof": "gabled"
+ },
+ "m2723521620": {
+  "roof": "hipped"
+ },
+ "m2729321629": {
+  "roof": "gabled",
+  "wall_color": "#c6bba6"
+ },
+ "m2726421642": {
+  "roof": "gabled"
+ },
+ "w473889626": {
+  "roof": "hipped",
+  "wall_color": "#a89c8c"
+ },
+ "w473889618": {
+  "roof": "gabled",
+  "roof_color": "#77675d"
+ },
+ "w473889593": {
+  "roof": "gabled",
+  "wall_color": "#bfb4a0"
+ },
+ "w473889579": {
+  "roof": "gabled",
+  "wall_color": "#b0a493"
+ },
+ "w473889621": {
+  "roof": "gabled",
+  "roof_color": "#7f4a3c"
+ },
+ "m2726321774": {
+  "roof": "hipped"
+ },
+ "w473889551": {
+  "wall_color": "#a89c8c"
+ }
+}

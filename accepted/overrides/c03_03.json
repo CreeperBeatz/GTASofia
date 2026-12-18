@@ -1,0 +1,11 @@
+{
+  "w166214607": {"style": "bare", "wall_color": "#a5a094", "wall_color2": "#97938a", "balcony": "mixed", "window": "brown"},
+  "w166217948": {"style": "bare", "wall_color": "#b0aa9e", "wall_color2": "#a19c90", "balcony": "mixed", "window": "white"},
+  "w166218017": {"style": "bare", "wall_color": "#9c988e", "wall_color2": "#918d84", "balcony": "open", "window": "brown"},
+  "w166219010": {"style": "renovated", "insulated": 1, "wall_color": "#c9c0ab", "wall_color2": "#b8b0a0", "accent": "#8a9a94", "balcony": "glazed", "window": "white"},
+  "w1125413802": {"style": "bare", "wall_color": "#a8a294", "wall_color2": "#9b968a", "balcony": "open", "window": "brown"},
+  "w1263872104": {"arch": "modern", "wall_color": "#c8bda6", "wall_color2": "#b3a88f", "balcony": "mixed", "window": "brown", "roof": "flat", "shops": false},
+  "w363225999": {"style": "block", "shops": true, "wall_color": "#d3ccba", "accent": "#8a8f86"},
+  "w313223041": {"style": "stone", "wall_color": "#c9c3b4", "sign": "SAG Engineering"},
+  "m168": {"style": "shed", "roof": "gable", "wall_color": "#b9b5aa", "roof_color": "#7d7466"}
+}

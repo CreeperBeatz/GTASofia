@@ -1,0 +1,8 @@
+{
+  "w208386810": {"style": "curtain", "wall_color2": "#a4bac2"},
+  "r2213287": {"style": "hall", "wall_color": "#c0bbb0", "roof_color": "#8d8578"},
+  "w166110304": {"style": "ribbon", "wall_color": "#cfc8b8"},
+  "w405016479": {"style": "eat", "shops": true},
+  "w336056762": {"arch": "office", "style": "ribbon", "wall_color": "#c8c0ae"},
+  "m2806718392": {"wall_color": "#d8cbaa", "roof_color": "#9a4f3a"}
+}

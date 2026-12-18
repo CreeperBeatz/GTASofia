@@ -1,0 +1,22 @@
+{
+  "w169808451": {"wall_color": "#d9caa6", "roof": "flat", "balcony": "mixed", "window": "brown", "insulated": 0.35},
+  "w1310920950": {"style": "hotel", "wall_color": "#ded4c0", "canopy": true},
+  "w483774689": {"style": "eat", "shops": true},
+  "w1332145772": {"arch": "retail", "style": "eat"},
+  "w170745744": {"shops": true},
+  "w170730310": {"arch": "brick", "wall_color": "#cfc9b8", "roof": "flat", "balcony": "open", "window": "white"},
+  "w170730350": {"wall_color": "#e8e2d2", "window": "brown"},
+  "w169808347": {"roof": "flat", "wall_color": "#eae4d4", "window": "dark"},
+  "w483774694": {"roof": "gabled", "window": "brown", "wall_color": "#e6e0d0"},
+  "w170718682": {"wall_color": "#d6cbb2"},
+  "w169808404": {"wall_color": "#e0d2ae"},
+  "w483774698": {"wall_color": "#d3c0a8"},
+  "w170718695": {"wall_color": "#d9cdae"},
+  "w170718693": {"wall_color": "#e3d6b6"},
+  "w170718698": {"wall_color": "#d7c4a6"},
+  "w170718672": {"wall_color": "#d2c6ae"},
+  "w170718676": {"wall_color": "#dccfae"},
+  "w170730348": {"wall_color": "#d9c9a6"},
+  "w170730343": {"wall_color": "#e0d0ac"},
+  "w484364196": {"wall_color": "#c9c3b2"}
+}

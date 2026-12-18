@@ -1,0 +1,8 @@
+{
+  "r17490424": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#cfc8b8", "window": "brown"},
+  "w416478014": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#c8bfae"},
+  "w303511860": {"arch": "utility", "style": "carport"},
+  "w166920346": {"arch": "utility", "style": "carport", "roof_color": "#c3c7c8"},
+  "w393503394": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa"},
+  "m2507922760": {"arch": "house", "roof": "gable", "roof_color": "#8a5f43", "wall_color": "#d9d2c0", "window": "white"}
+}

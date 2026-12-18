@@ -1,0 +1,110 @@
+{
+ "_comment": "Nadezhda 2 West c13_38: blk.261/262 are 1987/88 prefab slabs; the west and south are the old village rows (1939-63 houses, red tile roofs); Chudomir street carries the shop row; garages and the service shed serve the block courtyards.",
+ "w70210749": {
+  "arch": "panel",
+  "wall_color": "#c6bca6",
+  "balcony": "mixed",
+  "window": "brown",
+  "insulated": 0.35
+ },
+ "w70210741": {
+  "arch": "panel",
+  "wall_color": "#b1ada2",
+  "balcony": "glazed",
+  "window": "white",
+  "insulated": 0.15,
+  "accent": "#8f5f48"
+ },
+ "w1339214790": {
+  "wall_color": "#d8c49a",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w1013833849": {
+  "shops": true,
+  "style": "pavilion",
+  "wall_color": "#d9d2c0"
+ },
+ "w1049269913": {
+  "shops": true,
+  "style": "kiosk"
+ },
+ "w1049269910": {
+  "shops": true,
+  "style": "eat",
+  "wall_color": "#c8bfae"
+ },
+ "w1049269904": {
+  "shops": true,
+  "style": "pavilion"
+ },
+ "m2089826180": {
+  "shops": true,
+  "style": "kiosk"
+ },
+ "w349914956": {
+  "shops": true,
+  "style": "market"
+ },
+ "w1013833856": {
+  "style": "garage"
+ },
+ "w1339214792": {
+  "style": "garage"
+ },
+ "w403919278": {
+  "style": "garage"
+ },
+ "w1049398338": {
+  "wall_color": "#e0cfa0",
+  "roof": "gabled"
+ },
+ "w1049398337": {
+  "wall_color": "#e6dcc4"
+ },
+ "w1049398339": {
+  "wall_color": "#d9c9a8"
+ },
+ "w1013833851": {
+  "wall_color": "#d9c9a8"
+ },
+ "w1049269934": {
+  "wall_color": "#e2c98a"
+ },
+ "w1049269928": {
+  "wall_color": "#cbb08e"
+ },
+ "w1013833855": {
+  "wall_color": "#cfc9bc"
+ },
+ "w1013833854": {
+  "wall_color": "#e6dcc4"
+ },
+ "w1339214791": {
+  "wall_color": "#d3b49c"
+ },
+ "w1049269931": {
+  "wall_color": "#e0d5b8"
+ },
+ "w1049269912": {
+  "wall_color": "#d8ad7e"
+ },
+ "w1049269922": {
+  "wall_color": "#e6dcc4"
+ },
+ "w1049269905": {
+  "wall_color": "#ece6d6"
+ },
+ "w1049269930": {
+  "wall_color": "#e9e2d0"
+ },
+ "w1013833850": {
+  "wall_color": "#d8ad7e"
+ },
+ "w1049269909": {
+  "wall_color": "#cfc9bc"
+ },
+ "w1338924830": {
+  "wall_color": "#e2d8c8"
+ }
+}

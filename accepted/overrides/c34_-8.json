@@ -1,0 +1,14 @@
+{
+  "w170124669": {"arch": "brick", "wall_color": "#d8c8a6", "wall_color2": "#cbb894", "roof": "flat", "balcony": "mixed", "window": "white", "shops": true},
+  "w170124649": {"arch": "brick", "wall_color": "#c9a084", "wall_color2": "#b98f74", "roof": "flat", "balcony": "open", "window": "brown", "shops": true},
+  "w170124632": {"arch": "brick", "wall_color": "#e3d9c2", "roof": "flat", "balcony": "mixed", "window": "dark"},
+  "w170124666": {"arch": "brick", "wall_color": "#cfc9bc", "wall_color2": "#bdb6a8", "roof": "flat", "balcony": "mixed", "window": "white", "shops": true},
+  "w170124654": {"arch": "brick", "wall_color": "#b9c2b0", "roof": "flat", "balcony": "open", "window": "white"},
+  "w170124648": {"arch": "brick", "wall_color": "#d3b87f", "roof": "flat", "balcony": "mixed", "window": "brown"},
+  "w614282371": {"arch": "brick", "wall_color": "#c99a80", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w614282372": {"arch": "brick", "wall_color": "#c3ccd2", "roof": "flat", "balcony": "open", "window": "dark"},
+  "w385967470": {"arch": "brick", "wall_color": "#d6c49a", "roof": "flat", "balcony": "mixed", "window": "brown"},
+  "w385967469": {"arch": "brick", "wall_color": "#c5beb3", "roof": "flat", "balcony": "open", "window": "white"},
+  "m2513916904": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "m2503916926": {"arch": "utility", "style": "shed"}
+}

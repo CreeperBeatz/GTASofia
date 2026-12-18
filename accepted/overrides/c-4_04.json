@@ -1,0 +1,13 @@
+{
+  "w498621144": {"arch": "retail", "style": "super", "shops": true, "wall_color": "#d8d5cb", "accent": "#8c8f92"},
+  "w218455251": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#d6c8ad"},
+  "w218455253": {"arch": "modern", "shops": true, "wall_color": "#e4d5b6", "window": "dark", "levels": 2},
+  "w167323599": {"arch": "brick", "wall_color": "#d3b98c", "wall_color2": "#c0a276", "balcony": "mixed", "window": "white"},
+  "w167324746": {"arch": "brick", "wall_color": "#c9a87c", "window": "white", "roof": "flat"},
+  "w312677017": {"arch": "house", "wall_color": "#e9e2d2", "window": "dark", "roof": "hipped"},
+  "w1277923762": {"arch": "house", "wall_color": "#ddc9a0"},
+  "w176770589": {"arch": "house", "wall_color": "#d9d2c0"},
+  "w176777852": {"arch": "house", "wall_color": "#cfc3a6", "window": "brown"},
+  "m1747319305": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2"},
+  "w1436678934": {"arch": "utility", "style": "shed"}
+}

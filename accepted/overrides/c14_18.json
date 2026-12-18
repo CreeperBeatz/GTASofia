@@ -1,0 +1,11 @@
+{
+  "w427891376": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#d6c8ad"},
+  "w312217025": {"arch": "office", "style": "ribbon", "shops": true},
+  "w23056538": {"arch": "public", "wall_color": "#dcc9a4", "accent": "#b06f58", "roof_color": "#8a8f8c"},
+  "w427891389": {"arch": "public", "wall_color": "#d8cdb4", "accent": "#6d8f72"},
+  "w23056522": {"arch": "tower", "style": "bare", "balcony": "open", "insulated": 0.25, "window": "white"},
+  "w23056524": {"arch": "tower", "style": "renovated", "balcony": "glazed", "insulated": 0.55, "window": "white"},
+  "w312215627": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#cbc9bc"},
+  "w312215633": {"arch": "house", "wall_color": "#e2c98a", "roof": "gabled", "roof_color": "#8c4636"},
+  "w312215630": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#7f4a3c"}
+}

@@ -1,0 +1,66 @@
+{
+ "_comment": "c35_22: kv. Hadschi Dimitar: 1961-63 four-floor brick co-op rows along Ostrovo (169-174), 1984 8-floor block 57A, 1984 panel block 138 on Zlatitsa, shops on Todorini kutchi.",
+ "w166928685": {
+  "wall_color": "#c9a878",
+  "roof": "flat",
+  "window": "white"
+ },
+ "w23179836": {
+  "wall_color": "#d3c5a2",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w23179850": {
+  "wall_color": "#c4b6a0",
+  "roof": "gabled"
+ },
+ "w166928704": {
+  "wall_color": "#b8ac98",
+  "roof": "flat",
+  "window": "brown"
+ },
+ "w166928674": {
+  "wall_color": "#c9a494",
+  "roof": "flat"
+ },
+ "w166928651": {
+  "wall_color": "#cbb086",
+  "roof": "hipped"
+ },
+ "w23179843": {
+  "wall_color": "#c8bca4",
+  "window": "white"
+ },
+ "w315558768": {
+  "wall_color": "#d0b98f",
+  "shops": true,
+  "roof": "flat"
+ },
+ "w166928268": {
+  "wall_color2": "#a8a294",
+  "balcony": "glazed"
+ },
+ "w166926795": {
+  "style": "block",
+  "shops": true,
+  "wall_color": "#c9c2b2"
+ },
+ "w626244787": {
+  "arch": "retail",
+  "style": "plain",
+  "shops": true,
+  "wall_color": "#c9c2b2"
+ },
+ "w464067122": {
+  "style": "kiosk",
+  "wall_color": "#cfc6b2"
+ },
+ "w1036544917": {
+  "style": "kiosk",
+  "wall_color": "#c9c0ac"
+ },
+ "w315556641": {
+  "wall_color": "#ddd2b6",
+  "roof": "hipped"
+ }
+}

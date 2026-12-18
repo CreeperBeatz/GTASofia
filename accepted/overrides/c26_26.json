@@ -1,0 +1,22 @@
+{
+  "w166921924": {"style": "hall", "roof": "flat", "wall_color": "#a8a49a", "roof_color": "#909595"},
+  "w106644746": {"style": "hall", "roof": "gable", "roof_color": "#7d7466", "wall_color": "#bcb7aa"},
+  "w106644771": {"style": "hall", "roof": "gable", "roof_color": "#84705a"},
+  "w106644773": {"style": "garage"},
+  "w106644763": {"style": "hall", "roof": "flat", "roof_color": "#878c8d"},
+  "w106644758": {"style": "garage"},
+  "w106644750": {"style": "shed", "wall_color": "#8a5f43"},
+  "w166924375": {"style": "hall", "roof": "flat", "roof_color": "#909595"},
+  "w166921199": {"style": "hall", "roof": "gable"},
+  "w166926528": {"style": "garage"},
+  "w166925651": {"style": "hall", "roof": "gable", "roof_color": "#6f7a76"},
+  "w166920965": {"style": "shed"},
+  "w362848636": {"style": "garage"},
+  "m2355623770": {"arch": "house"},
+  "w651724634": {"style": "garage"},
+  "w651724638": {"style": "hall", "roof": "flat"},
+  "w651724639": {"style": "garage"},
+  "w651724640": {"style": "shed"},
+  "w1524903019": {"style": "shed"},
+  "w166923200": {"shops": true, "accent": "#8a5f43"}
+}

@@ -1,0 +1,5 @@
+{
+  "w256815345": {"arch": "panel", "wall_color": "#b6ae9e", "balcony": "mixed", "insulated": 0.35, "window": "white"},
+  "w166217823": {"arch": "modern", "wall_color": "#dcd5c4", "wall_color2": "#9aa7ad", "accent": "#8b7c62", "balcony": "mixed", "base": "clinker"},
+  "w256814131": {"arch": "retail", "wall_color": "#c7c2b6", "accent": "#b0503c"}
+}

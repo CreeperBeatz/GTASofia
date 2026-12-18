@@ -1,0 +1,46 @@
+{
+  "_comment": "c24_10 Centre/Sredets-west: former village quarter. 1920s-60s lime-wash houses, 1953-79 plastered brick co-op blocks (3-6 fl), a 1989 panel block, 1997-99 infill. Narrow streets, gardens behind, no big shops.",
+
+  "w1583904348": {"arch": "brick", "wall_color": "#d8c9a8", "roof": "flat", "balcony": "open", "window": "white"},
+  "w1583904349": {"arch": "brick", "wall_color": "#cfa396", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1585002874": {"arch": "brick", "wall_color": "#d3b87f", "roof": "hipped", "balcony": "open", "window": "white"},
+  "w258405664": {"arch": "brick", "wall_color": "#c9b896", "roof": "flat", "balcony": "mixed","window": "white"},
+  "w258405670": {"arch": "brick", "wall_color": "#c8bfae", "roof": "flat", "balcony": "open", "window": "white"},
+  "w258405671": {"arch": "brick", "wall_color": "#d7b6ad", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w258405672": {"arch": "brick", "wall_color": "#e0d5b8", "roof": "hipped", "balcony": "open", "window": "white"},
+  "w258405674": {"arch": "brick", "wall_color": "#cbbfa8", "roof": "flat", "balcony": "mixed", "window": "white", "insulated": 0.3},
+  "w293188851": {"arch": "brick", "wall_color": "#d9cbb0", "roof": "flat", "balcony": "open","window": "white"},
+  "w293188854": {"arch": "brick", "wall_color": "#c2c3bd", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w302684882": {"arch": "brick", "wall_color": "#d3c5a5", "roof": "flat", "balcony": "open","window": "white"},
+
+  "w166214842": {"arch": "brick", "wall_color": "#c9bfa9", "roof": "flat", "balcony": "glazed", "window": "brown"},
+  "w257502549": {"arch": "brick", "wall_color": "#d6ccb4", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1583904351": {"arch": "brick", "wall_color": "#c4b8a2", "roof": "flat", "balcony": "mixed","window": "brown"},
+  "w166216868": {"arch": "brick", "wall_color": "#d9c9a8", "roof": "flat", "balcony": "mixed", "insulated": 0.4, "window": "brown"},
+  "w166217012": {"arch": "brick", "wall_color": "#cfc4ad", "roof": "flat", "balcony": "mixed", "insulated": 0.35, "window": "brown"},
+  "w293188849": {"arch": "brick", "wall_color": "#d7b6ad", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w293188844": {"arch": "brick", "wall_color": "#c8c2b0", "roof": "flat", "balcony": "mixed", "insulated": 0.5, "window": "brown"},
+  "w293188847": {"arch": "brick", "wall_color": "#d3b87f", "roof": "hipped", "balcony": "open", "window": "white"},
+  "w258405667": {"arch": "brick", "wall_color": "#d9cbb0", "roof": "hipped", "balcony": "open", "window": "white"},
+  "w844604022":  {"arch": "brick", "wall_color": "#c2c3bd", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w258405666": {"arch": "brick", "wall_color": "#cbbfa8", "roof": "flat", "balcony": "open", "window": "brown"},
+
+  "w166216388": {"arch": "panel", "style": "painted", "wall_color": "#cfc8b8", "insulated": 0.3, "window": "white"},
+
+  "w166216893": {"arch": "modern", "wall_color": "#ddd5c2", "wall_color2": "#b06a50", "balcony": "glazed", "shops": true, "window": "dark"},
+  "w166214516": {"arch": "modern", "wall_color": "#d8d0bc", "balcony": "mixed", "shops": true, "window": "dark"},
+  "w293188843": {"arch": "modern", "wall_color": "#e0d8c4", "wall_color2": "#9aa88f", "balcony": "glazed", "window": "dark"},
+  "w258405669": {"arch": "modern", "wall_color": "#c9ccd0", "balcony": "mixed", "window": "dark"},
+
+  "w253347472": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "window": "white"},
+  "w293188848": {"arch": "house", "wall_color": "#ece4d2", "roof": "gabled", "window": "white"},
+  "w257502551": {"arch": "house", "wall_color": "#d9bd7c", "roof": "gabled", "window": "white"},
+  "w293188842": {"arch": "house", "wall_color": "#f0ebdc", "roof": "hipped", "window": "white"},
+  "w257502550": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "window": "white"},
+  "w258405668": {"arch": "house", "wall_color": "#ece4d2", "roof": "hipped", "window": "white"},
+  "w293188857": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w274429820": {"arch": "house", "wall_color": "#d8ad7e", "roof": "hipped", "window": "white"},
+  "w255733474": {"arch": "house", "wall_color": "#f0ebdc", "roof": "gabled", "window": "white"},
+
+  "w360430732": {"arch": "retail", "style": "kiosk", "wall_color": "#c3c9c2"}
+}

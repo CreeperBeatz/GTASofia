@@ -1,0 +1,45 @@
+{
+ "_comment": "c59_-22 Gorublyane south, Искър street + forest edge. Old 1957 apartment (w175981279) warm lime-wash; 1970s-80s ochre/beige; newer greyer. Muted, sun-faded, no two neighbours alike.",
+ "w175981279": {
+  "wall_color": "#e0cfa0",
+  "roof": "gabled",
+  "roof_color": "#72554b",
+  "window": "white"
+ },
+ "w1491072099": {
+  "wall_color": "#d9c9a8",
+  "roof": "gabled",
+  "roof_color": "#7b5c4f",
+  "window": "white"
+ },
+ "m3005414165": {
+  "wall_color": "#c4c0b2",
+  "roof": "gabled",
+  "roof_color": "#6e6a64",
+  "window": "dark"
+ },
+ "w175981280": {
+  "wall_color": "#d3b49c",
+  "roof": "gabled",
+  "roof_color": "#6d564d",
+  "window": "white"
+ },
+ "w175981308": {
+  "wall_color": "#cfc8b8",
+  "roof": "gabled",
+  "roof_color": "#6e6a64",
+  "window": "white"
+ },
+ "w219490620": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled",
+  "roof_color": "#7e6052",
+  "window": "brown"
+ },
+ "w417725711": {
+  "wall_color": "#aca89e",
+  "roof": "gabled",
+  "roof_color": "#726b62",
+  "window": "dark"
+ }
+}

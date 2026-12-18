@@ -1,0 +1,6 @@
+{
+  "w218470580": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b0aca0", "wall_color2": "#9d9a92", "doors": true},
+  "w175189158": {"arch": "utility", "style": "hall", "roof": "sawtooth", "wall_color": "#a8a49a", "doors": true},
+  "w175189138": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#bcb7aa", "doors": true},
+  "w239566972": {"arch": "house", "roof": "hipped", "wall_color": "#d3ccb8", "window": "brown"}
+}

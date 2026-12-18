@@ -1,0 +1,10 @@
+{
+  "w166205099": {"window": "dark", "insulated": 0.2},
+  "w166205102": {"window": "dark", "insulated": 0.35, "style": "renovated"},
+  "w306179888": {"balcony": "mixed", "window": "brown"},
+  "w251640236": {"arch": "brick", "roof": "flat", "wall_color": "#cbb493"},
+  "w251640235": {"arch": "brick"},
+  "w251640226": {"style": "bare brick village house"},
+  "w299123706": {"roof": "hipped"},
+  "w166203801": {"wall_color2": "#9db28c"}
+}

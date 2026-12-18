@@ -1,0 +1,20 @@
+{
+"w166217285": {
+"wall_color": "#cfb785"
+},
+"w166217568": {
+"wall_color": "#cbc1b7",
+"balcony": "open",
+"window": "white",
+"shops": false
+},
+"w514606339": {
+"wall_color": "#c9ab81",
+"window": "white",
+"shops": true
+},
+"w514606340": {
+"wall_color": "#d8bd87",
+"balcony": "open"
+}
+}

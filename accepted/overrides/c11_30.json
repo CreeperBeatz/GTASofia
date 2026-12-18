@@ -1,0 +1,7 @@
+{
+  "w155039757": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8", "wall_color2": "#bdb9ae", "sign": "ЕЛЕКТРОН"},
+  "w155039747": {"arch": "office", "style": "ribbon", "wall_color": "#c8bfa8", "sign": "ИНКОМС"},
+  "w155040455": {"arch": "utility", "style": "hall", "wall_color": "#b0aca0", "roof_color": "#909595", "roof": "flat", "doors": false},
+  "w393507764": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa", "roof_color": "#7d7466"},
+  "w393507767": {"arch": "utility", "style": "shed", "wall_color": "#aca89e", "roof_color": "#6f7a76"}
+}

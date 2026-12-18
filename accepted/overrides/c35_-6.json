@@ -1,0 +1,19 @@
+{
+  "w169383035": {
+    "arch": "public",
+    "wall_color": "#cfc3a4",
+    "window": "brown",
+    "roof": "flat"
+  },
+  "w169382993": {
+    "arch": "public",
+    "wall_color": "#c6bfa8",
+    "window": "white"
+  },
+  "w169382964": {
+    "arch": "public",
+    "wall_color": "#d2cbb8",
+    "window": "dark",
+    "roof": "flat"
+  }
+}

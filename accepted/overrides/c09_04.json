@@ -1,0 +1,23 @@
+{
+  "w166217578": {"arch": "modern", "shops": true, "wall_color": "#e2d8c8", "wall_color2": "#cfc3a6", "accent": "#a85a44", "balcony": "mixed", "window": "white", "insulated": 0.2},
+  "w166217453": {"arch": "modern", "shops": true, "wall_color": "#ddd3bf", "accent": "#93a08e", "balcony": "glazed", "window": "brown"},
+  "w166217288": {"shops": true, "wall_color": "#e6dfcd", "balcony": "mixed", "window": "white", "insulated": 0.15},
+  "w446004344": {"arch": "modern", "shops": true, "wall_color": "#cfc3a6", "accent": "#84878a", "balcony": "open", "window": "white"},
+  "w166216695": {"arch": "modern", "shops": true, "wall_color": "#e9dcc6", "balcony": "mixed", "window": "brown"},
+  "w508523925": {"arch": "modern", "shops": true, "wall_color": "#ece9e1", "balcony": "mixed", "window": "white"},
+  "w313320284": {"arch": "modern", "shops": true, "wall_color": "#c9c4b8", "balcony": "open", "window": "brown", "insulated": 0.3},
+  "w1548346691": {"arch": "modern", "shops": true, "wall_color": "#d9d2c3", "balcony": "glazed", "window": "white"},
+  "w227097919": {"arch": "modern", "shops": true, "wall_color": "#e4d5b6", "balcony": "glazed", "window": "white"},
+  "w1560869243": {"shops": true, "wall_color": "#d9d2c3", "window": "dark", "balcony": "mixed"},
+  "w1220152110": {"shops": true, "wall_color": "#e2d8c8", "window": "brown"},
+  "w166215207": {"shops": true, "wall_color": "#ece9e1", "balcony": "mixed"},
+  "w1324610859": {"shops": true, "wall_color": "#ece9e1", "balcony": "glazed", "window": "white"},
+  "w313320297": {"wall_color": "#d3b87f", "window": "brown", "balcony": "open"},
+  "w227097916": {"shops": true, "wall_color": "#c99a80", "window": "brown"},
+  "w1028463426": {"wall_color": "#c2c3bd", "window": "white"},
+  "w313320285": {"roof_color": "#9a4f3a", "wall_color": "#e6dcc4", "window": "brown"},
+  "w313320295": {"roof_color": "#a65a41", "wall_color": "#e0cfa0", "window": "brown"},
+  "w166219273": {"shops": true},
+  "w227097913": {"shops": true, "style": "eat"},
+  "w1462621883": {"shops": true}
+}

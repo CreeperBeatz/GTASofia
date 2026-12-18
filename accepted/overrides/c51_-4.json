@@ -1,0 +1,5 @@
+{
+  "w1308402810": {"arch": "brick", "wall_color": "#c8a071", "accent": "#e6dfcd", "roof": "flat", "balcony": "mixed", "window": "brown", "insulated": 0.2},
+  "w221985714": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8", "shops": true},
+  "w405393865": {"arch": "utility", "style": "shed", "wall_color": "#b9b5aa", "roof_color": "#7d7466"}
+}

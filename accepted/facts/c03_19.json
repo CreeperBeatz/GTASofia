@@ -1,0 +1,14 @@
+{
+"w409612441": {
+"balcony": "none",
+"shops": false
+},
+"w409612425": {
+"wall_color": "#8d6f51",
+"roof": "gabled",
+"roof_color": "#454545",
+"balcony": "none",
+"window": "white",
+"shops": true
+}
+}

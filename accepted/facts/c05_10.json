@@ -1,0 +1,11 @@
+{
+"m84": {
+"wall_color": "#d1cdc5",
+"wall_color2": "#4e6073",
+"roof": "gabled",
+"roof_color": "#5f5f5f",
+"balcony": "none",
+"window": "dark",
+"shops": false
+}
+}

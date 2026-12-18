@@ -1,0 +1,18 @@
+{
+  "w464771970": {
+    "arch": "modern",
+    "style": "box",
+    "wall_color": "#cfc9bd",
+    "accent": "#6b6e72",
+    "balcony": "none",
+    "shops": false,
+    "window": "dark",
+    "roof": "flat"
+  },
+  "w464771971": {
+    "arch": "brick",
+    "wall_color": "#a9705a",
+    "balcony": "none",
+    "window": "white"
+  }
+}

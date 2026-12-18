@@ -1,0 +1,5 @@
+{
+  "w316520744": {"arch": "tower", "shops": true, "wall_color": "#cfc5b0", "accent": "#9b9080", "balcony": "mixed", "window": "dark", "insulated": 0.3},
+  "w167325265": {"arch": "panel", "wall_color": "#bfb9aa", "wall_color2": "#a9a396", "balcony": "mixed", "window": "white", "insulated": 0.55},
+  "w167325274": {"arch": "panel", "wall_color": "#c6beac", "balcony": "mixed", "window": "brown", "insulated": 0.25}
+}

@@ -1,0 +1,22 @@
+{
+  "w166215965": {"arch": "brick", "wall_color": "#d8c8a2", "roof": "flat", "shops": true, "balcony": "open", "window": "white"},
+  "w166214589": {"arch": "modern", "wall_color": "#e5ddca", "accent": "#a8563e", "shops": true, "balcony": "mixed"},
+  "w449003144": {"arch": "brick", "wall_color": "#cfc0a0", "roof": "flat", "shops": true, "balcony": "none", "window": "white"},
+  "w836403217": {"arch": "panel", "wall_color": "#ddd2ba", "style": "painted", "shops": true, "window": "brown", "balcony": "mixed"},
+  "w362475891": {"arch": "modern", "wall_color": "#e8e2d2", "accent": "#565c61", "shops": true, "balcony": "glazed"},
+  "w259445887": {"arch": "brick", "wall_color": "#d2ba90", "roof": "flat", "shops": true, "balcony": "open", "window": "white"},
+  "w166218710": {"arch": "tower", "wall_color": "#d6cfc0", "balcony": "glazed", "window": "dark", "shops": true},
+  "w166218925": {"arch": "tower", "wall_color": "#cfc8b8", "balcony": "mixed", "window": "dark"},
+  "w302056639": {"arch": "brick", "wall_color": "#c9b48e", "roof": "flat", "window": "white", "balcony": "open"},
+  "w302056640": {"arch": "brick", "wall_color": "#d5c49e", "roof": "flat", "window": "brown", "balcony": "none"},
+  "w302056648": {"arch": "brick", "wall_color": "#cdb894", "roof": "flat", "window": "white", "balcony": "open"},
+  "w302056638": {"arch": "brick", "wall_color": "#d0bc96", "roof": "flat", "window": "white", "balcony": "mixed"},
+  "w302501023": {"arch": "brick", "wall_color": "#d8c6a0", "roof": "flat", "window": "brown", "balcony": "none"},
+  "w259445871": {"arch": "brick", "wall_color": "#c8b28c", "roof": "flat", "window": "white", "balcony": "open"},
+  "w166215806": {"arch": "brick", "wall_color": "#d3bf9a", "roof": "flat", "window": "white", "balcony": "open"},
+  "w166216835": {"arch": "brick", "wall_color": "#ccb890", "roof": "flat", "window": "brown", "balcony": "mixed"},
+  "w263633577": {"arch": "brick", "wall_color": "#d9c9a6", "roof": "flat", "window": "white", "balcony": "none"},
+  "w263633578": {"arch": "house", "wall_color": "#e4dac2", "roof": "gabled", "roof_color": "#8a5a46", "window": "white"},
+  "w302056642": {"arch": "house", "wall_color": "#e8dec6", "roof": "gabled", "roof_color": "#7d5142", "window": "brown"},
+  "w397716220": {"arch": "house", "wall_color": "#e0d6bc", "roof": "hipped", "roof_color": "#8a5a46", "window": "white"}
+}

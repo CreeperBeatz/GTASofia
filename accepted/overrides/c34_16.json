@@ -1,0 +1,113 @@
+{
+ "_comment": "c34_16: dense Oborishte SE quarter. 1943 wedge block (w166216220) carries 8 ground-floor shops on Oborishte/Cherkovna/Drumev; Victoria restaurant was mis-typed office; Oborishte 52 is tagged yellow brick with a cafe; the garage rows stay utility but read as garages; interwar houses on Aleko Konstantinov / Oborishte get tile roofs.",
+ "w166216220": {
+  "shops": true,
+  "window": "white",
+  "wall_color2": "#e6dcc4"
+ },
+ "w184622426": {
+  "shops": true
+ },
+ "w259471942": {
+  "shops": true
+ },
+ "w301557241": {
+  "wall_color": "#d9bd7c",
+  "shops": true,
+  "window": "white"
+ },
+ "w871586098": {
+  "style": "kiosk",
+  "wall_color": "#b9c2b0"
+ },
+ "w306315636": {
+  "arch": "retail",
+  "style": "eat",
+  "wall_color": "#c99a80",
+  "shops": true
+ },
+ "w609680664": {
+  "wall_color": "#cfc9bc",
+  "accent": "#8c8f92",
+  "balcony": "mixed"
+ },
+ "w609680668": {
+  "insulated": 0.6,
+  "window": "white"
+ },
+ "w299103217": {
+  "wall_color": "#e9dcc6"
+ },
+ "w397813241": {
+  "window": "dark"
+ },
+ "w301557238": {
+  "roof": "gabled",
+  "roof_color": "#8c4636",
+  "wall_color": "#e6dcc4"
+ },
+ "w301557239": {
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "wall_color": "#d9bd7c"
+ },
+ "w301557240": {
+  "roof": "gabled",
+  "roof_color": "#7f4a3c",
+  "wall_color": "#e0cfa0"
+ },
+ "w301557246": {
+  "roof": "hipped",
+  "roof_color": "#96503c",
+  "wall_color": "#cfc9bc"
+ },
+ "w299103216": {
+  "roof": "gabled",
+  "roof_color": "#8c4636",
+  "wall_color": "#e6dcc4"
+ },
+ "w299103210": {
+  "roof": "gabled",
+  "roof_color": "#9a4f3a"
+ },
+ "w219825654": {
+  "roof": "hipped"
+ },
+ "w871436226": {
+  "style": "garage"
+ },
+ "w397813237": {
+  "style": "garage"
+ },
+ "w397812406": {
+  "style": "garage"
+ },
+ "w397812407": {
+  "style": "garage"
+ },
+ "w871437617": {
+  "style": "garage"
+ },
+ "w397813243": {
+  "style": "garage"
+ },
+ "w397813244": {
+  "style": "garage"
+ },
+ "w397813245": {
+  "style": "garage"
+ },
+ "w397813247": {
+  "style": "garage"
+ },
+ "w397812404": {
+  "style": "garage"
+ },
+ "w397813248": {
+  "style": "garage"
+ },
+ "w299103202": {
+  "arch": "retail",
+  "wall_color": "#e0cfa0"
+ }
+}

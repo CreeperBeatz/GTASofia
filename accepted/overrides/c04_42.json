@@ -1,0 +1,5 @@
+{
+  "m1907926934": {"arch": "utility", "style": "shed", "wall_color": "#a79b8b", "roof_color": "#7b6f60"},
+  "m1902426971": {"arch": "house", "wall_color": "#dccdaa", "wall_color2": "#c9b896", "roof": "gabled", "roof_color": "#95533b", "window": "brown"},
+  "m1904026995": {"arch": "house", "wall_color": "#d3cbba", "wall_color2": "#bfb6a4", "roof": "hipped", "roof_color": "#8d5a44", "window": "white"}
+}

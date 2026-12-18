@@ -1,0 +1,10 @@
+{
+  "w155039985": {"arch": "office", "style": "ribbon", "wall_color": "#ccd0ca", "wall_color2": "#7e8489", "roof_color": "#868b8d", "window": "dark"},
+  "w155039775": {"arch": "office", "style": "ribbon", "wall_color": "#d2d5cf", "wall_color2": "#878d92", "roof_color": "#8a8f91", "window": "dark"},
+  "w155039756": {"style": "hall", "wall_color": "#b5b9b4", "roof_color": "#787f82"},
+  "w155039746": {"style": "hall", "wall_color": "#c1c4be", "roof_color": "#81878a"},
+  "w166925172": {"style": "hall", "wall_color": "#bdc0b9", "roof_color": "#7e8486"},
+  "w166922055": {"style": "hall", "wall_color": "#c7c9c1", "roof_color": "#83898a"},
+  "w166922324": {"style": "hall", "wall_color": "#b1b5af", "roof_color": "#7a8083"},
+  "w166923302": {"arch": "utility", "style": "hall", "wall_color": "#c9cbc0", "roof_color": "#898e89"}
+}

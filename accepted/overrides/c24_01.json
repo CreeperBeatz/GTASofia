@@ -1,0 +1,7 @@
+{
+  "w632302275": {"style": "ribbon", "wall_color": "#c7bfae", "shops": true},
+  "w144394766": {"style": "ribbon", "wall_color": "#d3cab5", "shops": true},
+  "w385182847": {"style": "ribbon", "wall_color": "#ccc5b4", "shops": true},
+  "w166213718": {"style": "hotel", "wall_color": "#ddd2bc", "roof_color": "#8f8a84"},
+  "w362860403": {"arch": "house", "roof": "hipped", "wall_color": "#ddd0b8", "roof_color": "#9a4f3a"}
+}

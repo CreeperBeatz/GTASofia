@@ -1,0 +1,43 @@
+{
+  "_comment": "c15_20 Vazrazhdane-centre wedge: 1950s brick rows + towers on bul. Aleksandar Stamboliyski (tram), 2008-09 flats on Odrin, old house quarter by Ovcho pole lane, workshops/garages in the yards, one big office on bul. Todor Alexandrov.",
+
+  "w23056345": {"arch": "brick", "wall_color": "#d3b87f", "shops": true, "balcony": "mixed", "window": "brown", "insulated": 0.2},
+  "w312343016": {"arch": "brick", "wall_color": "#e0d5b8", "shops": true, "window": "brown", "roof": "flat"},
+  "w1275050841": {"arch": "retail", "style": "pavilion", "wall_color": "#cfc9bc"},
+  "w312343554": {"arch": "retail", "style": "kiosk"},
+  "w167324741": {"arch": "brick", "wall_color": "#d9cbb0", "balcony": "mixed", "window": "brown", "insulated": 0.35},
+  "w167324708": {"arch": "brick", "wall_color": "#c08a72", "shops": true, "balcony": "open", "window": "white"},
+  "w740111579": {"arch": "retail", "style": "eat", "wall_color": "#e6dcc4", "roof": "gabled"},
+  "w312343985": {"arch": "modern", "wall_color": "#e9dcc6", "wall_color2": "#d08a4c", "shops": true, "balcony": "mixed", "window": "dark"},
+  "w312343993": {"arch": "tower", "wall_color": "#8d8172", "style": "bare", "balcony": "mixed", "shops": true, "window": "white", "insulated": 0.15},
+  "w312343548": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof": "flat"},
+  "w312343014": {"arch": "house", "wall_color": "#d8ad7e", "roof_color": "#a65a41", "window": "brown"},
+
+  "w312343997": {"arch": "brick", "wall_color": "#dcc98f", "shops": true, "balcony": "open", "window": "brown"},
+  "w1274483841": {"arch": "modern", "wall_color": "#e4d5b6", "shops": true, "balcony": "glazed", "window": "brown"},
+  "w1274483843": {"arch": "modern", "wall_color": "#c9d4da", "wall_color2": "#7a6149", "shops": true, "balcony": "mixed"},
+  "w1274483842": {"arch": "house", "wall_color": "#cfc9bc", "roof": "gabled", "window": "brown"},
+  "w312343991": {"arch": "modern", "wall_color": "#e9dcc6", "wall_color2": "#a8483a", "shops": true, "balcony": "mixed"},
+  "w312343544": {"arch": "retail", "style": "block", "wall_color": "#cbc9bc", "shops": true},
+  "w1274492981": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa"},
+  "w312343537": {"arch": "house", "wall_color": "#e6dcc4"},
+  "w669578145": {"arch": "tower", "wall_color": "#999080", "balcony": "mixed", "shops": true, "window": "white"},
+  "w312343545": {"arch": "house", "wall_color": "#d9cbb0"},
+
+  "w1274492982": {"arch": "house", "wall_color": "#e6dcc4", "roof_color": "#b0664a"},
+  "w312342504": {"arch": "house", "wall_color": "#f0ebdc", "roof": "gabled", "roof_color": "#8c4636", "window": "brown"},
+  "w312343541": {"arch": "retail", "style": "plain", "wall_color": "#d6c8ad", "shops": true},
+  "w669578149": {"arch": "panel", "wall_color": "#b7b2a6", "balcony": "mixed", "shops": true, "window": "white", "insulated": 0.25},
+  "w1274492978": {"arch": "retail", "style": "block", "wall_color": "#ccd2cc", "shops": true},
+  "w312342525": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa"},
+
+  "w312343996": {"arch": "brick", "wall_color": "#c2c3bd", "shops": true, "window": "dark", "balcony": "open"},
+  "w1274483847": {"arch": "modern", "wall_color": "#f2efe7", "wall_color2": "#8c8f92", "shops": true, "balcony": "mixed"},
+  "w312343989": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a"},
+  "w1274483849": {"arch": "retail", "style": "kiosk"},
+  "w668607020": {"arch": "retail", "style": "kiosk"},
+  "w1274483850": {"arch": "retail", "style": "kiosk"},
+
+  "w1274492972": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8", "window": "dark"},
+  "w312343998": {"arch": "house", "wall_color": "#e0cfa0", "roof_color": "#9a4f3a"}
+}

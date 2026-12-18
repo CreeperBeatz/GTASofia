@@ -1,0 +1,5 @@
+{
+  "w465250096": {"arch": "utility", "style": "hall", "wall_color": "#c2bba7", "roof_color": "#8b8a86", "roof": "flat", "doors": true},
+  "w465250097": {"arch": "utility", "style": "shed", "wall_color": "#8a948b", "roof_color": "#6f7a76"},
+  "w465250098": {"arch": "utility", "style": "garage", "wall_color": "#b6b1a5", "roof_color": "#909595", "doors": true}
+}

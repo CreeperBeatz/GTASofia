@@ -1,0 +1,9 @@
+{
+  "w166204270": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8"},
+  "w166203465": {"arch": "office", "style": "stone", "sign": "МУЗЕЙ НА СОЦИАЛИСТИЧЕСКОТО ИЗКУСТВО", "wall_color": "#c9bfa2"},
+  "w166204150": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b3aea2"},
+  "w963165400": {"arch": "public", "wall_color": "#d8d2c0", "roof": "flat"},
+  "w166203399": {"arch": "utility", "style": "hall", "doors": true, "roof": "flat", "wall_color": "#a8a49a"},
+  "m2573718724": {"arch": "retail", "style": "eat", "wall_color": "#c9c2b2"},
+  "w1432595858": {"arch": "retail", "style": "kiosk", "wall_color": "#b9b5aa"}
+}

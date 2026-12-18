@@ -1,0 +1,171 @@
+{
+ "_comment": "c32_14 Centre/Sredets East: interwar villa quarter + 4-6 floor plastered apartment rows along Цар Иван Асен II, Ивац войвода, Добромир Хриз, Хан Омуртаг. Muted sun-faded lime plaster, ochre and dusty pink; shops on the main-street rows; open balconies on the 1920-30s blocks, patchwork insulation on a few 1950-60s ones.",
+ "w223721180": {
+  "wall_color": "#e0cfa0",
+  "shops": true,
+  "window": "white"
+ },
+ "w286672259": {
+  "wall_color": "#cfc9bc",
+  "insulated": 0.35
+ },
+ "w286672279": {
+  "wall_color": "#d9bd7c",
+  "shops": true
+ },
+ "w286672275": {
+  "wall_color": "#e6dcc4",
+  "shops": true
+ },
+ "w278568358": {
+  "wall_color": "#d3b49c",
+  "shops": true
+ },
+ "w286674106": {
+  "wall_color": "#e2c98a",
+  "shops": true,
+  "balcony": "open"
+ },
+ "w867047717": {
+  "wall_color": "#b7c7a8",
+  "shops": true,
+  "insulated": 0.3
+ },
+ "w672939309": {
+  "wall_color": "#cfc9bc",
+  "shops": true,
+  "insulated": 0.35
+ },
+ "w278567055": {
+  "wall_color": "#d9c9a8",
+  "shops": true,
+  "balcony": "open"
+ },
+ "w286674158": {
+  "balcony": "open"
+ },
+ "w867048685": {
+  "wall_color": "#d8ad7e",
+  "insulated": 0.3
+ },
+ "w286674101": {
+  "balcony": "open"
+ },
+ "w286674145": {
+  "balcony": "open"
+ },
+ "w286674163": {
+  "wall_color": "#e8d9b8",
+  "balcony": "open"
+ },
+ "w286674125": {
+  "wall_color": "#ddb9a4",
+  "balcony": "open"
+ },
+ "w329171980": {
+  "balcony": "open"
+ },
+ "w286674159": {
+  "wall_color": "#cfa98f",
+  "balcony": "open"
+ },
+ "w286674152": {
+  "balcony": "open"
+ },
+ "w286616889": {
+  "wall_color": "#aeaba2",
+  "balcony": "open"
+ },
+ "w286674147": {
+  "wall_color": "#e2c98a",
+  "balcony": "open"
+ },
+ "w286674138": {
+  "arch": "brick",
+  "wall_color": "#e6dcc4",
+  "window": "brown"
+ },
+ "w286674150": {
+  "wall_color": "#d9c9a8"
+ },
+ "w286616879": {
+  "wall_color": "#d9c9a8",
+  "roof": "hipped",
+  "roof_color": "#8c4636"
+ },
+ "w328667695": {
+  "wall_color": "#e6dcc4",
+  "window": "brown"
+ },
+ "w286674156": {
+  "wall_color": "#ece4d2"
+ },
+ "w286674128": {
+  "wall_color": "#d6cdb8"
+ },
+ "w328320661": {
+  "wall_color": "#d3b49c"
+ },
+ "w286674153": {
+  "wall_color": "#d8ad7e"
+ },
+ "w286674160": {
+  "wall_color": "#e2c98a"
+ },
+ "w286674130": {
+  "wall_color": "#cfa98f"
+ },
+ "w286674109": {
+  "wall_color": "#ece4d2"
+ },
+ "w286673080": {
+  "wall_color": "#e6dcc4"
+ },
+ "w286674165": {
+  "wall_color": "#d9bd7c"
+ },
+ "w286674167": {
+  "wall_color": "#d3b49c"
+ },
+ "w286674157": {
+  "wall_color": "#d8ad7e"
+ },
+ "w286674166": {
+  "wall_color": "#ece4d2"
+ },
+ "w286674111": {
+  "wall_color": "#e2c98a"
+ },
+ "w286674113": {
+  "wall_color": "#e6dcc4",
+  "window": "brown"
+ },
+ "w286674107": {
+  "wall_color": "#cfa98f"
+ },
+ "w286674104": {
+  "wall_color": "#cfc9bc"
+ },
+ "w286674119": {
+  "wall_color": "#d9bd7c"
+ },
+ "w286674099": {
+  "wall_color": "#ece4d2"
+ },
+ "w286674168": {
+  "wall_color": "#d8ad7e"
+ },
+ "w286674141": {
+  "wall_color": "#e6dcc4"
+ },
+ "w286674096": {
+  "wall_color": "#d3b49c"
+ },
+ "w286674131": {
+  "wall_color": "#e9e7e0",
+  "window": "dark"
+ },
+ "w286674155": {
+  "wall_color": "#b9c2b0"
+ }
+}

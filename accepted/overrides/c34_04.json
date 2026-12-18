@@ -1,0 +1,14 @@
+{
+  "w113514912": {"arch": "office", "style": "curtain", "sign": "Интерпред"},
+  "w563850967": {"arch": "retail", "style": "eat", "wall_color": "#d3ccba"},
+  "w166205287": {"arch": "panel", "shops": true, "insulated": 0.4, "wall_color": "#c8c0ae"},
+  "w166205897": {"arch": "panel", "balcony": "mixed", "shops": true, "insulated": 0.2},
+  "w432472864": {"arch": "brick", "shops": true, "wall_color": "#c9b9a0"},
+  "w432472867": {"arch": "brick", "wall_color": "#c2b096"},
+  "w432472866": {"arch": "house", "roof_color": "#9a4f3a"},
+  "w313638914": {"arch": "house", "wall_color": "#d8d0bc"},
+  "w631801946": {"arch": "utility", "style": "carport", "roof_color": "#4f70a2"},
+  "w631801943": {"arch": "utility", "style": "carport", "roof_color": "#4f70a2"},
+  "w631801940": {"arch": "utility", "style": "carport", "roof_color": "#4f70a2"},
+  "w166204134": {"arch": "retail", "style": "eat", "wall_color": "#d3ccba", "accent": "#8a4a3a"}
+}

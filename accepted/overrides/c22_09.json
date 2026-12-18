@@ -1,0 +1,18 @@
+{
+  "w157691260": {"wall_color": "#c9d7d0", "accent": "#efe9d8", "roof": "flat"},
+  "w779052213": {"wall_color": "#c6c0b2", "balcony": "mixed", "insulated": 0.4},
+  "w166217142": {"arch": "panel", "wall_color": "#b6b1a5", "balcony": "mixed"},
+  "w166215501": {"wall_color": "#d9c9a4", "balcony": "mixed"},
+  "w285388333": {"wall_color": "#d8c8a6"},
+  "w285388334": {"wall_color": "#c7b795"},
+  "w285388339": {"wall_color": "#e0d3b0"},
+  "w285388338": {"wall_color": "#c9b896"},
+  "w285388336": {"wall_color": "#d6c5a0"},
+  "w285388337": {"wall_color": "#cfc39f"},
+  "w302657704": {"arch": "brick"},
+  "w302657699": {"arch": "brick"},
+  "w302657710": {"arch": "brick"},
+  "w285388335": {"style": "garage"},
+  "w572750673": {"wall_color": "#ece4d2"},
+  "w302647322": {"wall_color": "#e8e0cc"}
+}

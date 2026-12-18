@@ -1,0 +1,8 @@
+{
+  "w522373164": {"wall_color": "#a96a52", "shops": true, "balcony": "open", "window": "white", "insulated": 0.25},
+  "w255975840": {"wall_color": "#c9c6bc", "wall_color2": "#8fa3ad", "roof_color": "#9aa0a4"},
+  "w65153916": {"style": "hall", "wall_color": "#a8a49a", "roof_color": "#8b8a86", "doors": true},
+  "w432762256": {"style": "substation", "wall_color": "#b9b5aa"},
+  "w432762259": {"style": "garage", "wall_color": "#b0aca0", "doors": true},
+  "m2462918740": {"style": "shed", "wall_color": "#b3aea2"}
+}

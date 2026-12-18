@@ -1,0 +1,73 @@
+{
+  "w299101355": {
+    "arch": "modern",
+    "wall_color": "#cfc8b8",
+    "wall_color2": "#b0a894",
+    "accent": "#a89f8c",
+    "roof_color": "#a0a29a",
+    "balcony": "mixed",
+    "window": "white",
+    "shops": true,
+    "base": "#8d8578"
+  },
+  "w247014951": {
+    "arch": "brick",
+    "wall_color": "#a86a4e",
+    "accent": "#c9c2b2",
+    "roof": "gabled",
+    "roof_color": "#8a5f43",
+    "window": "white"
+  },
+  "w299101350": {
+    "arch": "tower",
+    "wall_color": "#bcb7aa",
+    "wall_color2": "#a09a8c",
+    "accent": "#8d8578",
+    "roof_color": "#93989a",
+    "balcony": "glazed",
+    "window": "dark",
+    "style": "renovated"
+  },
+  "w1149834666": {
+    "arch": "brick",
+    "wall_color": "#ab8a5f",
+    "accent": "#d8d0be",
+    "roof": "flat",
+    "roof_color": "#909595",
+    "window": "white"
+  },
+  "m2557922001": {
+    "arch": "retail",
+    "style": "eat",
+    "wall_color": "#cfc8b8",
+    "accent": "#8a6a4e",
+    "shops": true
+  },
+  "w247014508": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#c9c2b2",
+    "accent": "#7d7466"
+  },
+  "w247015255": {
+    "arch": "retail",
+    "style": "pavilion",
+    "wall_color": "#c4bda9",
+    "accent": "#6e7a72",
+    "shops": true
+  },
+  "w246149577": {
+    "arch": "utility",
+    "style": "carport",
+    "roof": "flat",
+    "wall_color": "#c8cbcc",
+    "roof_color": "#ced1d1"
+  },
+  "m2550022075": {
+    "arch": "utility",
+    "style": "substation",
+    "roof": "flat",
+    "wall_color": "#b3aea2",
+    "roof_color": "#93989a"
+  }
+}

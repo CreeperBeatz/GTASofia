@@ -1,0 +1,14 @@
+{
+  "w166213770": {
+    "style": "ribbon",
+    "wall_color": "#a8a49a",
+    "roof_color": "#6b6e72",
+    "flags": false,
+    "shops": false
+  },
+  "w166218917": {
+    "wall_color": "#b2ada1",
+    "insulated": 0.35,
+    "balcony": "mixed"
+  }
+}

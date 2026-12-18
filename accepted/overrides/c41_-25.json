@@ -1,0 +1,17 @@
+{
+  "w804317822": {"arch": "modern", "shops": true, "balcony": "mixed", "wall_color": "#e6dfcd", "wall_color2": "#cfc3a6"},
+  "w804317823": {"arch": "modern", "wall_color": "#ddd3bf", "accent": "#a85a44"},
+  "w804317824": {"arch": "modern", "wall_color": "#e2d8c8", "balcony": "glazed"},
+  "w804317825": {"arch": "modern", "wall_color": "#d9d2c3", "wall_color2": "#c9c4b8"},
+  "w804317826": {"arch": "modern", "wall_color": "#ece9e1", "balcony": "open"},
+  "w804317827": {"arch": "modern", "wall_color": "#cfc3a6", "shops": true},
+  "w804317834": {"arch": "modern", "wall_color": "#ddd3bf", "accent": "#93a08e"},
+  "w804317831": {"arch": "modern", "wall_color": "#d9d2c3"},
+  "w804317830": {"arch": "modern", "wall_color": "#e6dfcd"},
+
+  "w804317828": {"arch": "retail", "style": "plain"},
+  "w804317829": {"arch": "retail", "style": "plain", "shops": true},
+  "w1179774739": {"arch": "modern", "shops": true, "wall_color": "#e2d8c8"},
+
+  "m2646013483": {"arch": "utility", "style": "shed"}
+}

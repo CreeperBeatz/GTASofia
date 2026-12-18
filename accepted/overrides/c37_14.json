@@ -1,0 +1,23 @@
+{
+  "w166204866": {"roof": "flat", "insulated": 0.2, "window": "brown", "wall_color": "#b0644a"},
+  "w249912666": {"shops": true, "balcony": "mixed", "insulated": 0.25, "window": "brown"},
+  "w1149864211": {"shops": true, "insulated": 0.35, "window": "brown"},
+  "w246132477": {"shops": true, "window": "brown"},
+  "w246129832": {"shops": true},
+  "w249733090": {"shops": true, "insulated": 0.3},
+  "w249936865": {"wall_color": "#e9e4d4", "roof": "hipped", "style": "well-kept embassy villa, clean cream plaster, no shops"},
+  "w246116723": {"insulated": 0.45},
+  "w246124417": {"balcony": "mixed", "insulated": 0.3},
+  "w166204018": {"insulated": 0.25, "window": "brown"},
+  "w249733284": {"window": "brown"},
+  "w246132481": {"balcony": "glazed"},
+  "w1149864214": {"wall_color": "#d9d2c3", "window": "dark"},
+  "w1149864213": {"insulated": 0.3},
+  "w249732876": {"wall_color2": "#c9b896", "window": "brown"},
+  "w249911600": {"insulated": 0.4, "window": "brown"},
+  "w246129831": {"balcony": "mixed"},
+  "w249733281": {"window": "brown"},
+  "w246132478": {"wall_color": "#e4d5b6"},
+  "w249911975": {"insulated": 0.35},
+  "w246129484": {"style": "old village flat, lime-wash", "wall_color": "#e6dcc4"}
+}

@@ -1,0 +1,16 @@
+{
+  "w303541595": {"wall_color": "#e7ddc9", "roof_color": "#9a4f3a"},
+  "w303541588": {"wall_color": "#d9ccb4", "roof_color": "#8a4a38"},
+  "w303541563": {"wall_color": "#cfc5af", "roof": "hipped", "roof_color": "#7d5a4a"},
+  "w303541580": {"wall_color": "#e3d8c2", "window": "brown"},
+  "w303541593": {"wall_color": "#d8cdb6", "roof_color": "#a0563f"},
+  "w303541586": {"wall_color": "#e8dfcd", "roof": "gabled"},
+  "w303542299": {"wall_color": "#d5c7ae", "window": "brown"},
+  "w914815355": {"wall_color": "#ded2ba"},
+  "w330430956": {"wall_color": "#d6c7ae", "insulated": 0.3},
+  "w303541573": {"insulated": 0.6, "wall_color": "#ddd0bc"},
+  "w303541571": {"wall_color": "#d9d2c3"},
+  "w303542302": {"wall_color": "#e2d8c8"},
+  "w303542297": {"wall_color": "#cfc3a6"},
+  "w303541565": {"shops": true, "sign": "San Isidro"}
+}

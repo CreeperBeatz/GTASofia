@@ -1,0 +1,7 @@
+{
+  "w166205667": {"arch": "panel", "wall_color": "#b9b3a4", "balcony": "mixed", "insulated": 0.25, "window": "brown", "style": "bare"},
+  "w245179857": {"wall_color": "#c2bcac", "insulated": 0.35},
+  "w245179863": {"wall_color": "#ddd0b1", "roof_color": "#96543f", "window": "brown"},
+  "w465272315": {"wall_color": "#d2d4ce", "roof_color": "#8f8f8a"},
+  "w1370777705": {"wall_color": "#b3aea2"}
+}

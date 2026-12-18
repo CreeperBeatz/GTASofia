@@ -1,0 +1,12 @@
+{
+ "w1322826485": {
+  "arch": "retail",
+  "style": "eat",
+  "wall_color": "#d8cfb6",
+  "shops": true
+ },
+ "w1322940060": {
+  "arch": "utility",
+  "style": "kiosk"
+ }
+}

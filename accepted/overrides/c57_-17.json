@@ -1,0 +1,12 @@
+{
+  "w219499032": {"arch": "brick", "roof": "flat"},
+  "w175964213": {"arch": "brick", "roof": "flat"},
+  "w175962879": {"arch": "brick", "roof": "flat"},
+  "w219508859": {"arch": "brick", "roof": "flat", "wall_color": "#c7a189"},
+  "w219499659": {"arch": "brick", "roof": "flat"},
+  "w219499493": {"arch": "brick", "roof": "flat", "shops": true, "wall_color": "#c7a189"},
+  "w175964268": {"arch": "brick", "roof": "flat"},
+  "w440676201": {"arch": "brick", "roof": "flat", "wall_color": "#c7a189"},
+  "w175964247": {"arch": "modern"},
+  "w175964201": {"arch": "modern"}
+}

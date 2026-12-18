@@ -1,0 +1,40 @@
+{
+  "_comment": "c40_14 Христо Смирненски – север: shops where POIs exist, wrong archetypes fixed, muted colour variety on the visible 1990s-2000s blocks, old houses kept lime-washed.",
+
+  "w251477581": {"arch": "retail", "shops": true, "style": "eat"},
+  "m2635321388": {"arch": "utility", "style": "shed"},
+
+  "w166205470": {"shops": true},
+  "w251362230": {"shops": true, "wall_color": "#e9dcc6", "accent": "#8c8f92"},
+  "w251361318": {"shops": true, "balcony": "mixed"},
+  "w251360626": {"shops": true, "wall_color": "#e4d5b6", "balcony": "open"},
+  "w1181741147": {"shops": true},
+  "w1181741145": {"shops": true, "wall_color": "#e9dcc6", "balcony": "mixed"},
+  "w251360307": {"shops": true, "accent": "#7a6149"},
+  "w251356616": {"shops": true, "insulated": 0.4},
+
+  "w166204038": {"wall_color": "#e4d5b6", "accent": "#8c8f92", "balcony": "mixed"},
+  "w251478132": {"wall_color": "#f2efe7", "wall_color2": "#c9d4da", "balcony": "glazed"},
+  "w251478133": {"balcony": "glazed"},
+  "w251469461": {"wall_color": "#e9dcc6", "balcony": "open"},
+  "w251469950": {"wall_color": "#f2efe7", "accent": "#7a6149"},
+  "w251469951": {"wall_color2": "#c9d4da"},
+  "w251468841": {"wall_color": "#e4d5b6", "balcony": "mixed"},
+  "w251361573": {"wall_color": "#c9d4da", "balcony": "open"},
+  "w251480445": {"wall_color": "#e9dcc6", "balcony": "mixed"},
+  "w251478750": {"insulated": 0.5, "wall_color2": "#b9cf95"},
+  "w251478752": {"insulated": 0.5, "wall_color2": "#e6a98a"},
+  "w166204278": {"insulated": 0.35},
+  "w166204198": {"accent": "#565c61"},
+  "w251360308": {"wall_color": "#d08a4c", "insulated": 0.4},
+  "w251322412": {"arch": "brick"},
+
+  "w251473882": {"wall_color": "#e6dcc4", "roof": "gabled", "window": "brown"},
+  "w251363694": {"roof": "gabled"},
+  "w251324847": {"roof": "gabled"},
+  "w251468775": {"wall_color": "#ece6d6"},
+  "w251322713": {"wall_color": "#e8e4da", "window": "dark"},
+  "w1182002272": {"wall_color": "#d9bd7c"},
+  "w1182002270": {"window": "brown"},
+  "w251470499": {"window": "brown"}
+}

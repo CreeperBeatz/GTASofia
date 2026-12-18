@@ -1,0 +1,7 @@
+{
+  "w423231906": {"shops": true, "wall_color": "#d6d3ca"},
+  "m1657922051": {"wall_color": "#cbb08e", "roof": "flat", "window": "brown"},
+  "w542660298": {"wall_color": "#ece4d2", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"},
+  "w542660303": {"style": "shed", "wall_color": "#b3aea2"},
+  "w167324018": {"roof": "gable", "wall_color": "#a8a49a", "roof_color": "#7d7466"}
+}

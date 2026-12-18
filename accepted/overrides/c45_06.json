@@ -1,0 +1,11 @@
+{
+  "w385182069": {"arch": "utility", "style": "substation"},
+  "w225066077": {"arch": "utility", "style": "garage", "wall_color": "#b4ae9f", "roof_color": "#7d7466"},
+  "w1123181656": {"arch": "utility", "style": "carport"},
+  "w862846239": {"arch": "utility", "style": "carport"},
+  "w438467908": {"arch": "utility", "style": "carport"},
+  "m2720119697": {"arch": "retail", "style": "eat"},
+  "w385182068": {"arch": "retail", "style": "auto"},
+  "w1497493899": {"arch": "utility", "style": "kiosk"},
+  "w595419015": {"arch": "utility", "style": "shed"}
+}

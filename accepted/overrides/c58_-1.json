@@ -1,0 +1,13 @@
+{
+  "w167326642": {"arch": "retail", "style": "eat", "wall_color": "#d3ccb8", "accent": "#3c6e46"},
+  "w167326979": {"arch": "utility", "style": "hall", "wall_color": "#b0aca0", "roof_color": "#7d7466"},
+  "w167326738": {"arch": "utility", "style": "hall", "wall_color": "#b9b5aa", "roof_color": "#71787a"},
+  "w167326559": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a", "roof_color": "#5f6a6e"},
+  "w167326911": {"arch": "utility", "style": "hall", "wall_color": "#bcb7aa", "roof_color": "#84705a"},
+  "w167326944": {"arch": "utility", "style": "hall", "wall_color": "#9d9a92", "roof_color": "#7d7466"},
+  "w167326565": {"arch": "utility", "style": "hall", "wall_color": "#c4bda9", "roof_color": "#71787a"},
+  "w167326902": {"arch": "house", "wall_color": "#cfc3a6", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w467660929": {"arch": "house", "wall_color": "#ddd3bf", "roof": "gabled", "roof_color": "#8d4a35"},
+  "w467660937": {"arch": "house", "wall_color": "#cfc8b8", "roof": "gabled", "roof_color": "#a0563c"},
+  "w467660978": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof_color": "#6f7a76"}
+}

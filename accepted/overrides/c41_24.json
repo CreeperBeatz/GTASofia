@@ -1,0 +1,11 @@
+{
+  "w315552559": {"arch": "brick", "balcony": "mixed", "window": "white"},
+  "w315552555": {"balcony": "mixed"},
+  "w166927536": {"window": "dark"},
+  "w315552553": {"arch": "utility", "style": "garage", "doors": true},
+  "w315552561": {"roof": "gabled"},
+  "w1553398475": {"style": "kindergarten"},
+  "w166928740": {"style": "kindergarten"},
+  "w315552575": {"style": "shed"},
+  "w315552551": {"insulated": 0.5}
+}

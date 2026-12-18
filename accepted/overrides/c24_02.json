@@ -1,0 +1,4 @@
+{
+  "w814240303": {"arch": "office", "style": "curtain", "wall_color": "#9aa0a4", "accent": "#565c61", "window": "dark", "shops": false},
+  "r6094689": {"arch": "office", "style": "stone", "wall_color": "#d6cfc0", "wall_color2": "#a89f8d", "window": "dark", "shops": true, "canopy": true}
+}

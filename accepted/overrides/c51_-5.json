@@ -1,0 +1,8 @@
+{
+  "r6577951": {"arch": "office", "style": "ribbon", "wall_color": "#c4bda9"},
+  "w167326997": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b3aea2"},
+  "w167326372": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b8"},
+  "w167326686": {"arch": "office", "style": "ribbon", "wall_color": "#c9c2b2"},
+  "w166110080": {"arch": "retail", "style": "pavilion", "wall_color": "#c9c2b4", "shops": true},
+  "m2841417411": {"arch": "house", "wall_color": "#e6dcc4", "roof_color": "#9a4f3a"}
+}

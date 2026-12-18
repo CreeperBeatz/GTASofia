@@ -1,0 +1,419 @@
+{
+  "_comment": "c27_20 Krasno Selo NW: old 1905-39 houses west/centre, 1950-68 plastered blocks, 1990s-2000s offices on Chernomen and VL; tram runs along Knyaginya Dondukov blvd to the south, VL is a wide boulevard east.",
+  "w303659534": {
+    "arch": "house",
+    "wall_color": "#e6dcc4",
+    "roof_color": "#9a4f3a",
+    "window": "white",
+    "style": "old Dunav house, faded lime-wash"
+  },
+  "w303990191": {
+    "arch": "house",
+    "wall_color": "#ece4d2",
+    "window": "brown"
+  },
+  "w303990189": {
+    "arch": "house",
+    "wall_color": "#e0cfa0",
+    "window": "white",
+    "style": "1905 village house, ochre wash"
+  },
+  "w303990192": {
+    "arch": "house",
+    "wall_color": "#f0ebdc",
+    "window": "white"
+  },
+  "w303990194": {
+    "arch": "house",
+    "wall_color": "#d9bd7c",
+    "window": "brown",
+    "style": "1923 corner house"
+  },
+  "w303991075": {
+    "arch": "house",
+    "wall_color": "#e8d9b8",
+    "window": "white"
+  },
+  "w303991076": {
+    "arch": "house",
+    "wall_color": "#d8ad7e",
+    "window": "white",
+    "style": "1924 house, warm ochre"
+  },
+  "w303991074": {
+    "arch": "house",
+    "wall_color": "#ece4d2",
+    "window": "brown"
+  },
+  "w303991073": {
+    "arch": "house",
+    "wall_color": "#cbb08e",
+    "roof": "gabled",
+    "window": "white",
+    "style": "small 1952 house, low"
+  },
+  "w303990193": {
+    "arch": "house",
+    "wall_color": "#d9c9a8",
+    "window": "white",
+    "style": "1924 house with vacant ground shop"
+  },
+  "w1346388639": {
+    "arch": "house",
+    "wall_color": "#e2c98a",
+    "window": "white"
+  },
+  "w303991077": {
+    "arch": "house",
+    "wall_color": "#e6dcc4",
+    "window": "white"
+  },
+  "w303991072": {
+    "arch": "house",
+    "wall_color": "#d3b49c",
+    "window": "brown"
+  },
+  "w303991065": {
+    "arch": "house",
+    "wall_color": "#e0cfa0",
+    "window": "white",
+    "style": "1930 house, ROSITSA 19"
+  },
+  "w303991079": {
+    "arch": "brick",
+    "wall_color": "#d7b6ad",
+    "balcony": "none",
+    "window": "white",
+    "style": "1929 four-storey corner block, pink plaster, no balconies"
+  },
+  "w303990185": {
+    "arch": "house",
+    "wall_color": "#e4ded2",
+    "roof": "gabled",
+    "window": "white",
+    "style": "small single-storey shop house"
+  },
+  "w1346223198": {
+    "arch": "house",
+    "wall_color": "#ece4d2",
+    "window": "white",
+    "style": "1930s house, doctors on ground floor"
+  },
+  "w303991069": {
+    "arch": "house",
+    "wall_color": "#d9c9a8",
+    "window": "brown"
+  },
+  "w303991071": {
+    "arch": "house",
+    "wall_color": "#e8d9b8",
+    "window": "white"
+  },
+  "w1346223199": {
+    "arch": "house",
+    "wall_color": "#e0d5b8",
+    "window": "white"
+  },
+  "w1345202331": {
+    "arch": "house",
+    "wall_color": "#c4c0b2",
+    "window": "white",
+    "style": "grey 1960s house"
+  },
+  "w536504444": {
+    "arch": "house",
+    "wall_color": "#d9bd7c",
+    "window": "white",
+    "style": "1939 Chernomen 1 house"
+  },
+  "w166217509": {
+    "arch": "brick",
+    "wall_color": "#e0d5b8",
+    "balcony": "open",
+    "window": "white",
+    "style": "1925 three-storey block, cream plaster"
+  },
+  "w303659535": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#c8bca6",
+    "window": "dark",
+    "sign": "ОФИСИ"
+  },
+  "w303990350": {
+    "arch": "brick",
+    "wall_color": "#c2c3bd",
+    "balcony": "mixed",
+    "window": "white",
+    "shops": true,
+    "insulated": 0.4,
+    "style": "grey 1953 block, convenience store on the corner"
+  },
+  "w303990356": {
+    "arch": "brick",
+    "wall_color": "#d3b87f",
+    "balcony": "open",
+    "window": "white",
+    "insulated": 0.3,
+    "style": "ochre 1965 block"
+  },
+  "w255860902": {
+    "arch": "brick",
+    "wall_color": "#e0d5b8",
+    "balcony": "glazed",
+    "window": "white",
+    "insulated": 0.6,
+    "style": "1966 five-storey, glazed balconies, new insulation"
+  },
+  "w303990190": {
+    "arch": "brick",
+    "wall_color": "#d7b6ad",
+    "balcony": "open",
+    "window": "white",
+    "style": "1939 four-storey, pink plaster"
+  },
+  "w303990188": {
+    "arch": "brick",
+    "wall_color": "#dcc98f",
+    "roof": "gabled",
+    "balcony": "none",
+    "window": "brown",
+    "style": "1936 three-storey, yellow, pitched tile roof"
+  },
+  "w1346214477": {
+    "arch": "brick",
+    "wall_color": "#d9cbb0",
+    "balcony": "mixed",
+    "window": "white",
+    "style": "1957 block, Stara Planina 21"
+  },
+  "w1346214478": {
+    "arch": "brick",
+    "wall_color": "#cbb39c",
+    "balcony": "open",
+    "window": "brown",
+    "style": "1938 block, warm brown plaster"
+  },
+  "w303990184": {
+    "arch": "brick",
+    "wall_color": "#c2c3bd",
+    "balcony": "open",
+    "window": "white",
+    "insulated": 0.5,
+    "style": "1957 block, grey with insulation patches"
+  },
+  "w303991080": {
+    "arch": "brick",
+    "wall_color": "#b57560",
+    "balcony": "none",
+    "window": "white",
+    "shops": true,
+    "style": "1930 facing-brick block, Magnolia food on the corner"
+  },
+  "w303991081": {
+    "arch": "brick",
+    "wall_color": "#e0d5b8",
+    "balcony": "open",
+    "window": "white",
+    "style": "1910 four-storey, cream"
+  },
+  "w1346388631": {
+    "arch": "brick",
+    "wall_color": "#d9cbb0",
+    "balcony": "mixed",
+    "window": "brown",
+    "style": "1910 four-storey, beige"
+  },
+  "w303990183": {
+    "arch": "brick",
+    "wall_color": "#d7b6ad",
+    "balcony": "open",
+    "window": "white",
+    "style": "1928 five-storey on Vasil Levski, pink plaster",
+    "roof": "flat"
+  },
+  "w166217427": {
+    "arch": "brick",
+    "wall_color": "#e0d5b8",
+    "balcony": "mixed",
+    "window": "white",
+    "shops": true,
+    "style": "1956 six-storey, Ototon cafe on the corner",
+    "roof": "flat"
+  },
+  "w303991063": {
+    "arch": "brick",
+    "wall_color": "#c2c3bd",
+    "balcony": "open",
+    "window": "white",
+    "shops": true,
+    "insulated": 0.3,
+    "style": "1934 block, grey plaster, bakeries below",
+    "roof": "flat"
+  },
+  "w303991062": {
+    "arch": "house",
+    "wall_color": "#e6dcc4",
+    "window": "white",
+    "style": "1930 two-storey house at VL 103"
+  },
+  "w182464841": {
+    "arch": "brick",
+    "wall_color": "#c2c3bd",
+    "balcony": "glazed",
+    "window": "white",
+    "shops": true,
+    "insulated": 0.5,
+    "style": "1957 six-storey, glazed loggias, four shops below",
+    "roof": "flat"
+  },
+  "w1345183195": {
+    "arch": "brick",
+    "wall_color": "#d9cbb0",
+    "balcony": "mixed",
+    "window": "white",
+    "shops": true,
+    "style": "1957 seven-storey, Minimart below",
+    "roof": "flat"
+  },
+  "w166217338": {
+    "arch": "brick",
+    "wall_color": "#dcc98f",
+    "balcony": "open",
+    "window": "white",
+    "style": "VL 114 four-storey, yellow plaster",
+    "roof": "flat"
+  },
+  "w166216960": {
+    "arch": "brick",
+    "wall_color": "#e0d5b8",
+    "balcony": "glazed",
+    "window": "white",
+    "insulated": 0.3,
+    "style": "1968 six-storey, cream",
+    "roof": "flat"
+  },
+  "w303991522": {
+    "arch": "brick",
+    "wall_color": "#cbb39c",
+    "balcony": "open",
+    "window": "brown",
+    "style": "1938 four-storey VL 118, warm plaster",
+    "roof": "flat"
+  },
+  "w369584383": {
+    "arch": "brick",
+    "wall_color": "#c4c0b2",
+    "balcony": "mixed",
+    "window": "white",
+    "style": "1960 six-storey VL 120, grey",
+    "roof": "flat"
+  },
+  "w1426651612": {
+    "arch": "brick",
+    "wall_color": "#d9cbb0",
+    "balcony": "open",
+    "window": "dark",
+    "shops": true,
+    "style": "1950s long block on Knyaginya Dondukov, shops below",
+    "roof": "flat"
+  },
+  "w1426651613": {
+    "arch": "brick",
+    "wall_color": "#cfc6b1",
+    "balcony": "open",
+    "window": "dark",
+    "shops": true,
+    "style": "1950s long block, same family as 1612",
+    "roof": "flat"
+  },
+  "w608374770": {
+    "arch": "brick",
+    "wall_color": "#c2c3bd",
+    "balcony": "none",
+    "window": "dark",
+    "style": "1950s four-storey Dondukov, grey",
+    "roof": "flat"
+  },
+  "m2379522507": {
+    "arch": "brick",
+    "wall_color": "#d3b87f",
+    "balcony": "open",
+    "window": "white",
+    "insulated": 0.4,
+    "style": "1970s three-storey, ochre"
+  },
+  "w182465059": {
+    "arch": "modern",
+    "wall_color": "#cfc8b8",
+    "wall_color2": "#b0aca0",
+    "accent": "#8a8f8c",
+    "balcony": "glazed",
+    "window": "dark",
+    "style": "1999 four-storey, grey render"
+  },
+  "w536504438": {
+    "arch": "modern",
+    "wall_color": "#d8d2c4",
+    "accent": "#9a6a4e",
+    "balcony": "glazed",
+    "window": "dark",
+    "shops": true,
+    "style": "2002 six-storey, Caramel cafe below, terracotta accents"
+  },
+  "w303991520": {
+    "arch": "office",
+    "style": "curtain",
+    "wall_color": "#b2c4cc",
+    "window": "dark",
+    "sign": "ОФИСЕН ЦЕНТЪР"
+  },
+  "w303659539": {
+    "arch": "retail",
+    "style": "single-storey office-shop pavilion on Dondukov",
+    "wall_color": "#c9c2b2",
+    "shops": true
+  },
+  "w536504435": {
+    "arch": "retail",
+    "style": "two-storey restaurant, Chinese restaurant below",
+    "wall_color": "#b9b5aa",
+    "accent": "#7c4a35",
+    "shops": true
+  },
+  "w166213654": {
+    "arch": "public",
+    "wall_color": "#d9cda6",
+    "wall_color2": "#ccbda2",
+    "style": "1950s school, sand plaster"
+  },
+  "w303990186": {
+    "arch": "public",
+    "wall_color": "#e0d5b8",
+    "accent": "#b9c4ae",
+    "style": "kindergarten, cream and green"
+  },
+  "w303991064": {
+    "arch": "public",
+    "wall_color": "#cfc3a6",
+    "style": "low clinic building, Rositsa 21"
+  },
+  "w303991067": {
+    "arch": "public",
+    "wall_color": "#d8cdb4",
+    "window": "white",
+    "style": "1950 hospital ward, three storeys"
+  },
+  "w303991068": {
+    "arch": "public",
+    "wall_color": "#d8cdb4",
+    "window": "white",
+    "style": "1950 hospital block"
+  },
+  "m2372822423": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#a8a49a",
+    "roof_color": "#6f7a76"
+  }
+}

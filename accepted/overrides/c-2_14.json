@@ -1,0 +1,108 @@
+{
+ "w447086353": {
+  "arch": "house",
+  "wall_color": "#e4d5b6",
+  "wall_color2": "#f0ead8",
+  "roof_color": "#8c4636",
+  "window": "white"
+ },
+ "w167325035": {
+  "style": "hall",
+  "roof": "flat",
+  "wall_color": "#b9b5aa",
+  "roof_color": "#6f7a76",
+  "window": "dark"
+ },
+ "w447086350": {
+  "style": "hall",
+  "roof": "flat",
+  "wall_color": "#b3aea2",
+  "roof_color": "#7d7466"
+ },
+ "w447086355": {
+  "style": "shed",
+  "wall_color": "#bcb7aa",
+  "roof_color": "#7d7466"
+ },
+ "w447086377": {
+  "style": "shed",
+  "wall_color": "#b3aea2",
+  "roof_color": "#71787a"
+ },
+ "w447086369": {
+  "style": "shed",
+  "wall_color": "#a8a49a",
+  "roof_color": "#6f7a76"
+ },
+ "w447086362": {
+  "style": "shed",
+  "wall_color": "#bcb7aa",
+  "roof_color": "#7d7466"
+ },
+ "w447086347": {
+  "style": "shed",
+  "wall_color": "#b3aea2",
+  "roof_color": "#71787a"
+ },
+ "m1796121217": {
+  "style": "kiosk",
+  "wall_color": "#bcb7aa"
+ },
+ "w447086334": {
+  "style": "kiosk",
+  "wall_color": "#a8a49a"
+ },
+ "w447086382": {
+  "style": "kiosk",
+  "wall_color": "#b3aea2"
+ },
+ "w447086410": {
+  "style": "kiosk",
+  "wall_color": "#bcb7aa",
+  "roof_color": "#7d7466"
+ },
+ "w447086332": {
+  "wall_color": "#d9c9a8",
+  "roof_color": "#8c4636",
+  "window": "white"
+ },
+ "w447086333": {
+  "wall_color": "#d9c9a8",
+  "roof_color": "#8c4636",
+  "window": "white"
+ },
+ "w447086372": {
+  "wall_color": "#e4d5b6",
+  "roof_color": "#8c4636",
+  "window": "white"
+ },
+ "w447086374": {
+  "wall_color": "#d9c9a8",
+  "roof_color": "#9a4f3a"
+ },
+ "w447086367": {
+  "wall_color": "#cfc9bc",
+  "roof_color": "#8c4636"
+ },
+ "w447086363": {
+  "wall_color": "#d8ad7e",
+  "roof_color": "#a65a41"
+ },
+ "w447086391": {
+  "wall_color": "#e6dcc4",
+  "roof_color": "#8c4636",
+  "window": "white"
+ },
+ "w447086358": {
+  "wall_color": "#d3c9ae",
+  "roof_color": "#9a4f3a"
+ },
+ "w447086381": {
+  "wall_color": "#e0cfa0",
+  "roof_color": "#8c4636"
+ },
+ "w447086348": {
+  "wall_color": "#c8bda6",
+  "roof_color": "#a65a41"
+ }
+}

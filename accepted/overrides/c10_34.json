@@ -1,0 +1,10 @@
+{
+  "w166920090": {"arch": "retail", "style": "block", "wall_color": "#c8b895", "accent": "#8a7a5f", "shops": true},
+  "w427396458": {"style": "hall"},
+  "w427396405": {"style": "garage"},
+  "w24627853": {"insulated": 0.35},
+  "w58368179": {"insulated": 0.1},
+  "w24628196": {"style": "painted", "wall_color": "#eae4d4", "accent": "#5f7465", "insulated": 1.0},
+  "w427396448": {"wall_color": "#e0cfa0"},
+  "w427396433": {"wall_color": "#c4c0b2"}
+}

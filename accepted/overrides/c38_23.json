@@ -1,0 +1,35 @@
+{
+ "w166920301": {
+  "style": "ribbon",
+  "wall_color": "#d9d5c9",
+  "roof_color": "#8a9298"
+ },
+ "w464074252": {
+  "wall_color": "#c9bfa8",
+  "roof_color": "#8a4a3a",
+  "insulated": 0.35
+ },
+ "w464074251": {
+  "wall_color": "#ddd2b8",
+  "window": "brown"
+ },
+ "w166931102": {
+  "wall_color": "#cfa284",
+  "roof_color": "#8f4a38",
+  "window": "white"
+ },
+ "w166930927": {
+  "wall_color": "#d9c39c",
+  "roof_color": "#875040",
+  "window": "brown"
+ },
+ "w1271911677": {
+  "wall_color": "#e8e0cc",
+  "roof_color": "#9a4f3a"
+ },
+ "w315687936": {
+  "wall_color": "#dfd3b4",
+  "roof": "gabled",
+  "roof_color": "#93503c"
+ }
+}

@@ -1,0 +1,4 @@
+{
+  "w505679378": {"arch": "tower", "wall_color": "#b4a894", "wall_color2": "#c9bfa8", "balcony": "mixed", "insulated": 0.35, "window": "white"},
+  "w224324410": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#a8a49a", "roof_color": "#7a7f7c"}
+}

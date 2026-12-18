@@ -1,0 +1,16 @@
+{
+  "w166218519": {"arch": "brick", "roof": "flat", "wall_color": "#e0d5b8", "balcony": "mixed", "window": "white", "insulated": 0.2},
+  "w464708475": {"shops": true},
+  "w464708477": {"shops": true},
+  "w258410722": {"style": "garage", "doors": true},
+  "w258410683": {"roof": "flat", "wall_color": "#e4d5b6", "balcony": "mixed"},
+  "w258409553": {"roof": "flat", "wall_color": "#ddd3bf"},
+  "w258410731": {"roof": "flat", "wall_color": "#e6dfcd", "accent": "#93a08e"},
+  "w258410697": {"wall_color": "#e2d8c8", "accent": "#5c6165", "balcony": "mixed"},
+  "w258410733": {"arch": "brick", "wall_color": "#cfc6b1", "roof": "flat", "balcony": "none"},
+  "w258410709": {"wall_color": "#dcc98f", "insulated": 0.25},
+  "w258410694": {"wall_color": "#d7b6ad", "insulated": 0.3},
+  "w258410716": {"wall_color": "#c2c3bd", "insulated": 0.2},
+  "w1006821451": {"wall_color": "#e0d5b8"},
+  "w258410711": {"wall_color": "#d3b87f"}
+}

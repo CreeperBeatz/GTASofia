@@ -1,0 +1,16 @@
+{
+  "_comment": "Vitosha boulevard street wall (7-storey 1930s-50s blocks with ground shops) + Gurgyulyat corner + park edge. Ochre/cream/pink plaster, two brick blocks, flat roofs on the tall ones.",
+  "w297379753": {"wall_color": "#d3b87f", "shops": true, "roof": "flat", "insulated": 0.3},
+  "w297379760": {"wall_color": "#cfc6b1", "shops": true, "roof": "flat"},
+  "w297379756": {"wall_color": "#ddb9a4", "shops": true, "roof": "flat"},
+  "w297379764": {"wall_color": "#e0d5b8", "shops": true, "roof": "flat"},
+  "w297379763": {"wall_color": "#dcc98f", "shops": true, "roof": "flat"},
+  "w297376365": {"wall_color": "#d8c9a4", "shops": true, "roof": "flat"},
+  "w297376355": {"wall_color": "#b87e66", "shops": true, "roof": "flat"},
+  "w1424865378": {"wall_color": "#a97a62", "shops": true, "roof": "flat"},
+  "w297376359": {"wall_color": "#cfc9bc", "shops": true, "roof": "flat"},
+  "w297376358": {"wall_color": "#c8bfae", "shops": true, "roof": "flat"},
+  "w297376364": {"wall_color": "#d9bd7c", "shops": true},
+  "w297376356": {"wall_color": "#cd9f7c", "roof": "hipped"},
+  "w297374128": {"wall_color": "#b57560", "shops": true, "roof": "hipped"}
+}

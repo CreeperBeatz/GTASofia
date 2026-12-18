@@ -1,0 +1,46 @@
+{
+ "w96629891": {
+  "arch": "utility",
+  "style": "hall",
+  "roof": "flat",
+  "roof_color": "#6f7a76",
+  "wall_color": "#b4b8b4"
+ },
+ "w166921649": {
+  "arch": "office",
+  "style": "ribbon"
+ },
+ "w338767202": {
+  "arch": "brick",
+  "style": "cream"
+ },
+ "w1424446931": {
+  "arch": "brick"
+ },
+ "w385179396": {
+  "arch": "brick"
+ },
+ "w385177479": {
+  "arch": "house",
+  "wall_color": "#d9c8a4"
+ },
+ "w309093370": {
+  "arch": "house",
+  "wall_color": "#e2d5b2"
+ },
+ "w431573723": {
+  "arch": "public",
+  "wall_color": "#e5dcc3"
+ },
+ "w1357534519": {
+  "arch": "public"
+ },
+ "w385179390": {
+  "arch": "house",
+  "wall_color": "#e0d2b0"
+ },
+ "w309093372": {
+  "arch": "house",
+  "wall_color": "#d9cfae"
+ }
+}

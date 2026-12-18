@@ -1,0 +1,16 @@
+{
+  "_comment": "c34_15: Evlogi & Hristo Georgievski 82 university block + appeals-court complex (Cherkovna 75A/75B brick 1962/63), guardhouses at the gate, two old houses. Government/university get calm institutional plaster; the 1962 brick co-op blocks get their hipped tile roofs back; houses get warm lime-wash.",
+
+  "w259471945": {"arch": "public", "wall_color": "#e3d9bd", "wall_color2": "#cfc4a4", "roof": "flat", "window": "white", "style": "institutional"},
+  "w166214028": {"arch": "public", "wall_color": "#d9c188", "wall_color2": "#c2ab77", "roof": "flat", "window": "white"},
+  "w166216371": {"arch": "public", "wall_color": "#e0cfa0", "wall_color2": "#c9b98a", "roof": "flat", "window": "white"},
+
+  "w166214706": {"roof": "hipped", "roof_color": "#9a4f3a", "window": "white"},
+  "w166216886": {"roof": "hipped", "roof_color": "#a05540", "window": "white"},
+
+  "w306315041": {"roof": "gabled", "roof_color": "#8c4636", "wall_color": "#e6dcc4"},
+  "w868283491": {"roof": "hipped", "roof_color": "#96503c", "wall_color": "#d8ad7e"},
+
+  "w259471941": {"style": "guard", "wall_color": "#d9bd7c", "roof": "flat"},
+  "w1052431173": {"style": "guard", "wall_color": "#cfc9bc", "roof": "flat"}
+}

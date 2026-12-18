@@ -1,0 +1,21 @@
+{
+  "w166930898": {"arch": "panel", "wall_color": "#c2bbae", "wall_color2": "#b7b0a3", "balcony": "mixed", "window": "brown", "insulated": 0.4, "roof": "flat", "style": "Suhata reka bl. 71, 8-floor slab on Konstantin Fotinov"},
+  "w178279300": {"arch": "utility", "wall_color": "#b3b0a6", "wall_color2": "#a8a59b", "roof": "flat", "roof_color": "#8f8c84", "style": "old warehouse / workshop, 4 floors, grey"},
+  "w178267324": {"arch": "utility", "wall_color": "#aaa79d", "roof": "flat", "roof_color": "#8b8880", "style": "single-storey warehouse by the yard"},
+  "w178267407": {"arch": "retail", "shops": true, "wall_color": "#d8d4c8", "roof": "flat", "window": "dark", "style": "food store Konstantin Fotinov 111"},
+  "w253223452": {"arch": "retail", "shops": true, "wall_color": "#ccd2ce", "roof": "flat", "style": "small kiosk shop by Vitinya"},
+  "m2681322994": {"arch": "utility", "wall_color": "#b5b1a5", "roof": "flat", "style": "long low garage / workshop row on Vitinya"},
+  "w253223460": {"arch": "house", "wall_color": "#d9cba8", "roof": "hipped", "window": "white", "style": "three-storey corner house"},
+  "w301549241": {"arch": "house", "wall_color": "#e0d0a8", "roof": "hipped", "window": "white", "style": "large 1970 single-storey house"},
+  "w178267381": {"arch": "house", "wall_color": "#ddd2b4", "roof": "gabled", "window": "white", "style": "1954 house on 548th street"},
+  "w301549244": {"arch": "house", "wall_color": "#e4d6b0", "roof": "hipped", "window": "white", "style": "1957 house"},
+  "w253222334": {"arch": "house", "wall_color": "#d8c8a4", "roof": "gabled", "window": "brown", "style": "1956 house"},
+  "w253223430": {"arch": "house", "wall_color": "#cfc7b2", "roof": "hipped", "window": "white", "style": "1956 house"},
+  "w301549250": {"arch": "house", "wall_color": "#e2d2a6", "roof": "gabled", "window": "white", "style": "1957 house"},
+  "w178267432": {"arch": "house", "wall_color": "#d6cbb0", "roof": "hipped", "window": "white", "style": "1950 house, three storeys"},
+  "w178267373": {"arch": "house", "wall_color": "#ddc9a2", "roof": "gabled", "window": "white", "style": "Prof. Benyo Zonev 5"},
+  "w673463756": {"arch": "house", "wall_color": "#d5cbb4", "roof": "hipped", "window": "white", "style": "Prof. Benyo Zonev 22, 1963"},
+  "w673463752": {"arch": "house", "wall_color": "#d2c8ac", "roof": "gabled", "window": "brown", "style": "Prof. Benyo Zonev 5A"},
+  "w253222336": {"arch": "house", "wall_color": "#eae4d4", "roof": "hipped", "window": "white", "style": "1999 rebuilt two-storey house, clean plaster"},
+  "w407076706": {"arch": "utility", "wall_color": "#b4b0a5", "roof": "flat", "style": "Benyo Zonev 24A, garage"}
+}

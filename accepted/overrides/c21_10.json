@@ -1,0 +1,20 @@
+{
+  "w23149573": {
+    "arch": "office",
+    "style": "hotel",
+    "wall_color": "#d9d3c1",
+    "roof_color": "#8f8b81",
+    "flags": true,
+    "canopy": true
+  },
+  "w65176019": {
+    "arch": "retail",
+    "style": "eat",
+    "wall_color": "#ded8c9"
+  },
+  "m2259920582": {
+    "arch": "retail",
+    "style": "block",
+    "wall_color": "#cfc8b8"
+  }
+}

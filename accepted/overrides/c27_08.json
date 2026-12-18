@@ -1,0 +1,16 @@
+{
+  "w302802475": {"arch": "brick", "shops": true, "wall_color": "#d8cbb0"},
+  "w302802464": {"arch": "brick", "shops": true, "wall_color": "#cbb9a0"},
+  "w421884937": {"shops": true},
+  "w1489886691": {"insulated": 0.6},
+  "w166217500": {"shops": true},
+  "w302798757": {"shops": true},
+  "w302802469": {"wall_color": "#e4d9bd"},
+  "w302802460": {"wall_color": "#cfc4ad"},
+  "w302802450": {"wall_color": "#d6c3b0"},
+  "w302802467": {"wall_color": "#c9bda6"},
+  "w302802476": {"wall_color": "#d9c9a8"},
+  "w538355166": {"wall_color": "#c4c0b2"},
+  "w302802482": {"wall_color": "#d3b49c"},
+  "w302802477": {"wall_color": "#cbb08e"}
+}

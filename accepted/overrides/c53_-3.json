@@ -1,0 +1,6 @@
+{
+  "w167327235": {"arch": "panel", "wall_color": "#b6ae9f", "wall_color2": "#a79e8d", "roof": "flat", "roof_color": "#8e897e", "balcony": "mixed", "insulated": 0.35, "window": "brown", "style": "Druzhba 1, 1974 large-panel slab, weathered grey-beige, mixed open and glazed balconies"},
+  "w167327234": {"arch": "panel", "wall_color": "#cdc6b7", "wall_color2": "#b6ac9a", "roof": "flat", "roof_color": "#8e897e", "balcony": "glazed", "insulated": 0.8, "window": "brown", "style": "renovated panel block, clean insulation patches, glazed loggia balconies"},
+  "w167327041": {"arch": "panel", "wall_color": "#c0b9a8", "wall_color2": "#aca493", "roof": "flat", "roof_color": "#8e897e", "balcony": "open", "insulated": 0.0, "window": "white", "style": "bare 1973 panel block, open steel balconies, never insulated"},
+  "w315171463": {"arch": "retail", "shops": true, "wall_color": "#b4ab9b", "wall_color2": "#a09786", "roof": "flat", "roof_color": "#7c786f", "window": "brown", "style": "low market pavilion, faded paint, roller shutters at the side"}
+}

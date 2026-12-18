@@ -1,0 +1,32 @@
+{
+  "w406075509": {
+    "roof": "flat"
+  },
+  "w863394303": {
+    "roof": "flat"
+  },
+  "w431094189": {
+    "roof": "flat"
+  },
+  "w406075510": {
+    "style": "garage"
+  },
+  "w406075506": {
+    "style": "substation"
+  },
+  "m2060317521": {
+    "style": "shed",
+    "roof": "gable"
+  },
+  "w406078560": {
+    "accent": "#8b5e3c",
+    "window": "white"
+  },
+  "w166217206": {
+    "roof": "flat",
+    "wall_color": "#b8b2a6"
+  },
+  "w431094188": {
+    "balcony": "none"
+  }
+}

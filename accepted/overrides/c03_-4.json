@@ -1,0 +1,6 @@
+{
+  "w174752037": {"style": "curtain", "sign": "ММ ГРУП", "wall_color2": "#5d6c78"},
+  "w174751993": {"wall_color": "#ad6a52", "window": "white"},
+  "w428808488": {"arch": "utility", "style": "garage", "roof": "flat", "doors": true},
+  "w226679754": {"base": "stone", "wall_color": "#d2ccc0", "insulated": 0.2}
+}

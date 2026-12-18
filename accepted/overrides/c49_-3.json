@@ -1,0 +1,5 @@
+{
+  "r9265749": {"arch": "office", "style": "ribbon", "shops": false, "wall_color": "#c9c4b8"},
+  "w166109779": {"arch": "public", "wall_color": "#d0c6ae", "accent": "#a89c8c"},
+  "w166109922": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b0aca0", "roof_color": "#878c8d"}
+}

@@ -1,0 +1,6 @@
+{
+  "w219672725": {"arch": "retail", "style": "mall", "wall_color": "#d5cfc0", "accent": "#a04a38", "roof_color": "#8b8a86", "shops": true},
+  "w166197517": {"arch": "utility", "style": "hall", "wall_color": "#c8ccc7", "roof": "flat", "roof_color": "#8e9396", "doors": false},
+  "m2857616507": {"arch": "house", "wall_color": "#e6dcc4", "window": "white"},
+  "w672492986": {"arch": "house", "wall_color": "#ddd3ba", "window": "brown"}
+}

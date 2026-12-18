@@ -1,0 +1,12 @@
+{
+  "w58368122": {"arch": "panel", "wall_color": "#b5b0a4", "insulated": 0.55, "balcony": "mixed", "window": "white"},
+  "w553048189": {"arch": "modern", "shops": true, "window": "brown"},
+  "w1385598492": {"arch": "modern", "wall_color": "#e3d9c0", "window": "brown"},
+  "w553048190": {"arch": "modern", "shops": true, "wall_color": "#dfc389"},
+  "w481004282": {"arch": "brick", "wall_color": "#d9c9a4", "roof": "flat", "window": "white"},
+  "w590548445": {"arch": "brick", "wall_color": "#cfa38d", "roof": "flat", "window": "white"},
+  "w1385598491": {"arch": "retail", "style": "plain", "wall_color": "#cfc9b8"},
+  "w552601471": {"arch": "retail", "style": "eat", "wall_color": "#d8d0bc"},
+  "w481015118": {"arch": "office", "shops": true, "canopy": true},
+  "w350132542": {"arch": "office", "shops": true}
+}

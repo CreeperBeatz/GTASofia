@@ -1,0 +1,8 @@
+{
+  "w166111951": {"insulated": 1.0},
+  "w166111953": {"insulated": 0.3, "window": "brown"},
+  "w166111977": {"insulated": 0.6},
+  "w166111955": {"shops": true},
+  "m2778616829": {"arch": "utility", "style": "shed"},
+  "w166109920": {"style": "plain"}
+}

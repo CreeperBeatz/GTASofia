@@ -1,0 +1,9 @@
+{
+  "w166203513": {"arch": "public", "roof": "gabled", "roof_color": "#9a4f3a", "wall_color": "#d9d0b8"},
+  "w166204704": {"shops": true, "wall_color": "#c9c2b0"},
+  "w413188509": {"wall_color": "#d8cba8"},
+  "w413188520": {"wall_color": "#cbb894"},
+  "w413190408": {"wall_color": "#e0d6b8"},
+  "m2742120273": {"wall_color": "#d5cbb6"},
+  "w166204617": {"style": "hall", "wall_color": "#bcb7aa"}
+}

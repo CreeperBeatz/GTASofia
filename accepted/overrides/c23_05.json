@@ -1,0 +1,18 @@
+{
+  "w302158289": {"arch": "house", "roof": "hipped", "wall_color": "#e6dcc4"},
+  "w302158293": {"arch": "brick", "wall_color": "#cfc9bc", "roof": "flat", "window": "brown"},
+  "w302158294": {"arch": "brick", "wall_color": "#e0cfa0", "balcony": "open", "window": "brown"},
+  "w166217014": {"arch": "retail", "style": "block", "wall_color": "#cbc9bc"},
+  "w302158292": {"arch": "modern", "wall_color": "#e4d5b6"},
+  "w166216213": {"arch": "modern", "wall_color": "#f2efe7", "accent": "#565c61"},
+  "w166216180": {"arch": "brick", "wall_color": "#d9bd7c", "balcony": "mixed", "window": "brown"},
+  "w302158300": {"arch": "brick", "wall_color": "#c99a80", "roof": "flat", "window": "brown"},
+  "w302158298": {"arch": "house", "roof": "gabled", "wall_color": "#ece4d2"},
+  "w1346220611": {"arch": "office", "style": "curtain", "sign": "ЕНЕРГОПРОЕКТ"},
+  "w166218037": {"arch": "tower", "wall_color": "#b5b0a4", "balcony": "mixed", "window": "brown", "insulated": 0.2},
+  "w166213899": {"arch": "modern", "shops": true, "wall_color": "#e9dcc6", "base": "clinker"},
+  "w302233655": {"arch": "panel", "wall_color": "#c2bcae", "balcony": "mixed", "insulated": 0.3, "window": "brown"},
+  "w166217592": {"arch": "office", "style": "ribbon", "wall_color": "#cfc9bc"},
+  "w166214582": {"arch": "brick", "wall_color": "#e2c98a", "balcony": "mixed"},
+  "w302233657": {"arch": "brick", "shops": true, "wall_color": "#d8ad7e", "balcony": "mixed", "window": "brown"}
+}

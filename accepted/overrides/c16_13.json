@@ -1,0 +1,19 @@
+{
+  "w166215374": {"arch": "panel", "wall_color": "#b6ac96", "insulated": 0.35, "balcony": "mixed", "window": "brown", "roof": "flat"},
+  "w166219295": {"arch": "panel", "wall_color": "#e4ddcd", "accent": "#a4543e", "insulated": 0.6, "balcony": "mixed", "window": "white", "roof": "flat"},
+  "w166217151": {"arch": "panel", "wall_color": "#c3b9a3", "insulated": 0.3, "balcony": "mixed", "window": "brown", "roof": "flat"},
+  "w166217094": {"arch": "panel", "wall_color": "#b0a68f", "insulated": 0.5, "balcony": "glazed", "window": "white", "roof": "flat"},
+  "w272077941": {"arch": "panel", "wall_color": "#d9d3c3", "accent": "#5f7465", "insulated": 0.8, "balcony": "glazed", "window": "white", "roof": "flat"},
+  "w272077940": {"arch": "panel", "wall_color": "#bfb59e", "insulated": 0.3, "balcony": "open", "window": "brown", "roof": "flat"},
+  "w166216845": {"arch": "brick", "wall_color": "#ccb98f", "balcony": "mixed", "window": "brown", "roof": "flat"},
+  "w303020608": {"arch": "brick", "wall_color": "#d3c4a0", "shops": true, "balcony": "open", "window": "brown", "roof": "flat"},
+  "w303021267": {"arch": "brick", "wall_color": "#c9bda6", "shops": true, "balcony": "open", "window": "white"},
+  "w303020606": {"arch": "brick", "wall_color": "#d8cdb0", "shops": true, "balcony": "open", "window": "brown"},
+  "w303020597": {"arch": "brick", "wall_color": "#c4b697", "balcony": "mixed", "window": "white"},
+  "w303020611": {"arch": "brick", "wall_color": "#d2c3a1", "balcony": "open", "window": "dark"},
+  "w303017750": {"arch": "brick", "wall_color": "#ded2b4", "shops": true, "balcony": "open", "window": "white"},
+  "w303020599": {"arch": "brick", "wall_color": "#c8b493", "balcony": "mixed", "window": "brown", "roof": "flat"},
+  "w166217280": {"arch": "brick", "wall_color": "#d6c9a8", "balcony": "open", "window": "brown"},
+  "w1550381910": {"arch": "brick", "wall_color": "#cfc0a0", "balcony": "open", "window": "brown"},
+  "w303021268": {"arch": "house", "wall_color": "#e3d9c0", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"}
+}

@@ -1,0 +1,21 @@
+{
+  "_comment": "Hillside villas above Boyana. Стара Беловодска is the old village street (mixed lime-wash / bare brick); the 1992 four-storey at Беловодски 93 is a plastered block with a tile roof, not a house.",
+  "w169801265": {"arch": "brick", "wall_color": "#ddd3bd", "accent": "#c9b896", "roof_color": "#8c4636", "window": "white"},
+  "w494024883": {"wall_color": "#e8e2d2", "roof": "hipped", "roof_color": "#9a4f3a"},
+  "w494294597": {"wall_color": "#e4ddcb"},
+  "w494294612": {"wall_color": "#e0d6c0", "window": "brown"},
+  "w169801327": {"wall_color": "#e9e4d6"},
+  "w494294601": {"wall_color": "#e3cfb6"},
+  "w494294604": {"wall_color": "#e4e4de", "roof_color": "#9a4f3a"},
+  "w494294598": {"wall_color": "#e0d6c0"},
+  "w494294618": {"wall_color": "#e9e4d6", "roof": "hipped"},
+  "w517634207": {"wall_color": "#d9c5a4"},
+  "w494294610": {"wall_color": "#e3cfb6", "window": "brown"},
+  "w169801312": {"wall_color": "#e4e4de"},
+  "w494294603": {"wall_color": "#e0d6c0"},
+  "w494294616": {"wall_color": "#a87e64", "roof_color": "#8c4636"},
+  "w169801241": {"wall_color": "#e9e4d6"},
+  "w494294617": {"wall_color": "#e4ddcb"},
+  "w169801332": {"wall_color": "#d9c5a4", "window": "brown"},
+  "w494024939": {"wall_color": "#e0d6c0"}
+}

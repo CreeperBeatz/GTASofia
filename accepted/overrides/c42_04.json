@@ -1,0 +1,6 @@
+{
+  "w225073102": {"arch": "public", "wall_color": "#c6c2ba", "wall_color2": "#98938a", "roof_color": "#8a9296"},
+  "m2674219211": {"arch": "house", "wall_color": "#d9cdb2", "roof_color": "#a0563c"},
+  "m2676919238": {"arch": "house", "wall_color": "#cfc4ae", "wall_color2": "#b8ac96", "roof": "gable"},
+  "m2675719216": {"arch": "utility", "style": "shed", "wall_color": "#b9b5aa", "roof_color": "#6f7a76"}
+}

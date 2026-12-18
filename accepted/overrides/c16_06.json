@@ -1,0 +1,6 @@
+{
+  "w166217957": {"shops": true},
+  "w166218139": {"wall_color": "#d6cdb6", "accent": "#a4543e", "insulated": 0.3, "balcony": "mixed", "window": "white"},
+  "w166217891": {"wall_color": "#cfc8b8", "accent": "#5d7a8c", "insulated": 0.25, "balcony": "mixed", "window": "white"},
+  "w303554473": {"arch": "public"}
+}

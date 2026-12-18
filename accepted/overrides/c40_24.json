@@ -1,0 +1,11 @@
+{
+  "w315552573": {"arch": "brick", "balcony": "open", "window": "white"},
+  "w315552548": {"wall_color": "#d2c6ac", "style": "row"},
+  "w882141965": {"wall_color": "#c7c0ae"},
+  "w426138985": {"wall_color": "#a9705a"},
+  "w315552569": {"roof": "gabled"},
+  "w426138987": {"style": "stand"},
+  "w315552552": {"style": "shed"},
+  "w315552572": {"style": "shed"},
+  "w315552568": {"roof": "gabled"}
+}

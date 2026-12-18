@@ -1,0 +1,14 @@
+{
+  "w1261999692": {"arch": "retail", "style": "eat", "shops": true},
+  "w405206851": {"arch": "retail", "style": "plain", "shops": true},
+
+  "m2676613406": {"arch": "utility", "style": "shed"},
+  "w405206848": {"arch": "utility", "style": "garage"},
+  "w405206850": {"arch": "utility", "style": "garage"},
+  "w405206852": {"arch": "utility", "style": "shed"},
+
+  "w1340716333": {"wall_color": "#e8d9b8", "roof": "gabled"},
+  "w1340716334": {"wall_color": "#d3b49c", "roof": "hipped"},
+  "w1340716354": {"wall_color": "#ece4d2", "roof": "gabled"},
+  "w1340716355": {"wall_color": "#d9c9a8", "roof": "hipped"}
+}

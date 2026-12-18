@@ -1,0 +1,11 @@
+{
+  "w166928238": {"arch": "panel", "wall_color": "#e8dfc2", "wall_color2": "#a4543e", "insulated": 1, "window": "white", "balcony": "glazed", "roof_color": "#8b8a86"},
+  "w166928243": {"arch": "panel", "wall_color": "#b4aea1", "insulated": 0.3, "window": "white", "balcony": "mixed", "roof_color": "#87867f"},
+  "w166928348": {"arch": "panel", "wall_color": "#a9a79f", "insulated": 0.45, "window": "dark", "balcony": "mixed", "roof_color": "#7f7e78"},
+  "w166927473": {"arch": "brick", "roof": "flat", "wall_color": "#d9c9a4", "window": "white", "roof_color": "#8b8a86"},
+  "w166928963": {"arch": "brick", "roof": "flat", "wall_color": "#d3b8a4", "window": "brown", "roof_color": "#87867f"},
+  "w166930727": {"arch": "brick", "roof": "flat", "wall_color": "#e0d7bc", "window": "white", "roof_color": "#8b8a86"},
+  "w464065012": {"arch": "office", "style": "hotel", "sign": "НЕДОВИЖИМОСТИ", "wall_color": "#c8c0b0", "roof_color": "#84837d"},
+  "w464065015": {"arch": "office", "style": "hotel", "wall_color": "#d0c9ba", "roof_color": "#84837d"},
+  "w166924627": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#c9c2b2", "roof_color": "#807f79"}
+}

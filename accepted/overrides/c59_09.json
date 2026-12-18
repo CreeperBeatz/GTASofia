@@ -1,0 +1,16 @@
+{
+  "_comment": "c59_09 NPZ Iskar north: a warehouse/workshop yard of the 1970-80s with new sheds, a shop strip on the east and old village houses on the north lane. Dusty concrete and faded sheet colours; no clean white anywhere.",
+
+  "w221459587": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b0aca0", "roof_color": "#7d7466", "doors": true},
+  "m3010720221": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#bcb7aa", "roof_color": "#93989a", "doors": true},
+  "m3007520238": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#c9c2b2", "roof_color": "#878c8d", "doors": true},
+  "w221459603": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#9d9a92", "roof_color": "#6f7a76", "doors": true},
+  "w221459602": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof_color": "#6f7a76", "doors": true},
+  "m3003020268": {"arch": "utility", "style": "garage", "wall_color": "#b0aca0", "roof_color": "#878c8d", "doors": true},
+  "m3004120279": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#9aa3a5", "roof_color": "#71787a", "doors": true},
+  "m3008220303": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#bcb7aa", "roof_color": "#6f7a76", "doors": true},
+  "m3004720324": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#a8a49a", "roof_color": "#7d7466", "doors": true},
+  "m3008820352": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b3aea2", "roof_color": "#84705a", "doors": true},
+  "m3019820264": {"arch": "retail", "wall_color": "#cfc8b8", "roof_color": "#8a8f8c", "shops": true},
+  "m3000620345": {"arch": "retail", "style": "super", "wall_color": "#c9c2b2", "accent": "#8a9488", "shops": true}
+}

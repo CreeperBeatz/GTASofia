@@ -1,0 +1,12 @@
+{
+  "w166217949": {"arch": "brick"},
+  "w166219294": {"arch": "brick"},
+  "w166218874": {"shops": true, "insulated": 0.35, "wall_color": "#c8bfab"},
+  "w166215399": {"arch": "brick", "roof": "hipped", "wall_color": "#d7c69c"},
+  "w166218887": {"wall_color": "#c5bcaa", "insulated": 0.45, "balcony": "mixed"},
+  "w485426875": {"wall_color": "#d9d4c6", "accent": "#a8563e"},
+  "w302156583": {"wall_color": "#cfd4d2"},
+  "w1248159792": {"wall_color": "#d8cec0", "accent": "#7a8894"},
+  "w302156584": {"wall_color": "#e0dccd"},
+  "w166219038": {"wall_color": "#e4d9c2", "accent": "#c9a26a"}
+}

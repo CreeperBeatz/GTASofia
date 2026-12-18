@@ -1,0 +1,24 @@
+{
+ "w167326453": {
+  "style": "hall",
+  "roof_color": "#77706a",
+  "wall_color": "#b3aea2"
+ },
+ "m2973217242": {
+  "style": "shed",
+  "roof_color": "#8a5f43"
+ },
+ "m2975217234": {
+  "style": "shed",
+  "wall_color": "#bcb7aa"
+ },
+ "w1298952064": {
+  "wall_color": "#a9705c",
+  "balcony": "none",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w1027518029": {
+  "height": 0.05
+ }
+}

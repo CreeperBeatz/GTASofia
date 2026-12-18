@@ -1,0 +1,35 @@
+{
+  "_comment": "c20_22 Centre/Vazrazhdane-east edge: old 1910-50 village quarter west of bul. Hristo Botev, 1942-62 brick co-op rows on the boulevard, one 1988 panel slab on Sts Cyril & Methodius, post-2000 flats. Muted sun-faded plaster, shops on the boulevard.",
+
+  "w305417554": {"wall_color": "#d8c8a6", "window": "brown", "balcony": "mixed", "shops": true},
+  "w305417557": {"wall_color": "#cb9c82", "window": "brown", "balcony": "mixed", "shops": true},
+  "w305417558": {"wall_color": "#d6c9ab", "window": "white", "balcony": "glazed", "shops": true},
+  "w305418014": {"wall_color": "#c6bfae", "accent": "#a8b0a0", "balcony": "mixed", "shops": true, "insulated": 0.3, "window": "white", "style": "painted"},
+  "w1387466350": {"shops": true, "wall_color": "#cfc4ae"},
+  "w310574622": {"shops": true, "style": "pavilion", "wall_color": "#c9c2b2"},
+  "w305418032": {"wall_color": "#e0dcd2", "wall_color2": "#b0a894", "balcony": "glazed", "shops": true},
+  "w305418035": {"wall_color": "#d2b98c", "balcony": "mixed", "shops": true, "window": "white"},
+  "w305418034": {"style": "ribbon", "wall_color": "#b9b5a9", "canopy": true, "shops": true},
+  "w305418036": {"shops": true, "wall_color": "#e0d5b8"},
+  "w1346876380": {"shops": true, "wall_color": "#d7b6ad"},
+  "w305418038": {"wall_color": "#c3c4bd", "balcony": "glazed", "shops": true},
+  "w1204732548": {"wall_color": "#dcc98f", "balcony": "mixed", "shops": true, "window": "brown"},
+  "w1387746893": {"shops": true, "wall_color": "#cfc0a0", "balcony": "mixed"},
+  "w1387466351": {"wall_color": "#c9c2b2", "window": "brown"},
+
+  "w166218722": {"insulated": 0.25, "balcony": "mixed", "window": "white", "accent": "#9aa79a", "wall_color2": "#a8a49a"},
+  "w1175236907": {"arch": "brick", "wall_color": "#cfc0a0", "balcony": "mixed", "window": "brown"},
+  "w305418015": {"wall_color": "#d7b6ad", "window": "white"},
+  "w305418027": {"wall_color": "#d3b87f", "balcony": "mixed", "shops": true},
+  "w305418629": {"wall_color": "#e0d5b8", "shops": true},
+  "w305418630": {"wall_color": "#c9b896", "window": "brown"},
+  "w1204732547": {"wall_color": "#c2c3bd", "window": "white"},
+  "w166216387": {"wall_color": "#e3ded2", "wall_color2": "#9aa79a", "balcony": "glazed"},
+  "w1420232954": {"shops": true, "style": "eat", "wall_color": "#cfc8b8"},
+  "w310590238": {"shops": true, "wall_color": "#e2d9c0"},
+
+  "w310590216": {"wall_color": "#c8bca6", "balcony": "mixed", "window": "brown"},
+  "w166219039": {"wall_color": "#d6cdb2"},
+  "w310572217": {"style": "ribbon", "wall_color": "#b9b5a9"},
+  "w310590220": {"style": "substation", "wall_color": "#a8a49a"}
+}

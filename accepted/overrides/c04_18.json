@@ -1,0 +1,16 @@
+{
+  "w167325481": {"arch": "panel", "wall_color": "#c8c0ae", "insulated": 0.45, "balcony": "glazed"},
+  "w167325483": {"arch": "panel", "wall_color": "#b3a892", "insulated": 0.1, "balcony": "open"},
+  "w167325547": {"arch": "panel", "wall_color": "#d0cabb", "insulated": 0.75, "balcony": "mixed"},
+  "w167325548": {"arch": "panel", "wall_color": "#aab2a2", "insulated": 0.3, "balcony": "mixed"},
+  "w167325550": {"style": "bare"},
+  "w167325549": {"wall_color": "#c3bfb2", "insulated": 0.5, "balcony": "mixed"},
+  "w1250502621": {"style": "construction"},
+  "w409610631": {"style": "garage", "wall_color": "#b0aca0"},
+  "w409610597": {"roof_color": "#8a5a42"},
+  "w409610602": {"roof_color": "#7d7468"},
+  "w409610582": {"wall_color": "#e5e0d4", "roof_color": "#94614a"},
+  "w409610637": {"roof_color": "#6f7a76"},
+  "w409610583": {"roof_color": "#8a4f3d", "window": "brown"},
+  "w409610589": {"roof_color": "#7d6a54"}
+}

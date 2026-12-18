@@ -1,0 +1,48 @@
+{
+  "_note": "c14_21: old town block south of Pirinska. Blvd Todor Alexandrov = 1990s-2000s offices/hotel; inside = 1920-50s small houses and brick flats, a few 2007-08 infill blocks, 1970-80s 8-9 floor blocks on Dimitar Petkov/Pernik.",
+
+  "w196720791": {"arch": "office", "style": "hotel", "wall_color": "#d6ccb4", "wall_color2": "#b9ad92", "window": "dark", "roof_color": "#8f8b82"},
+  "w1274483855": {"arch": "office", "style": "ribbon", "wall_color": "#cfc8b6", "window": "dark"},
+  "w477575686":  {"arch": "office", "style": "ribbon", "wall_color": "#c6c2b4", "wall_color2": "#a8a496", "window": "dark", "shops": true},
+  "w167323970":  {"arch": "office", "style": "curtain", "wall_color": "#b8c0c2", "window": "dark"},
+  "w371853820":  {"arch": "retail", "style": "block", "shops": true, "wall_color": "#d8d2c2", "wall_color2": "#b5ad9c", "window": "dark"},
+  "w1274483856": {"arch": "utility", "style": "substation", "wall_color": "#b9b5aa"},
+
+  "w371852768": {"arch": "modern", "wall_color": "#e0d8c4", "wall_color2": "#a89878", "window": "brown", "balcony": "mixed", "base": "clinker"},
+  "w371852762": {"arch": "modern", "wall_color": "#ccd2d4", "wall_color2": "#8f9aa0", "window": "white", "balcony": "glazed"},
+  "w371852767": {"arch": "modern", "wall_color": "#dccca8", "wall_color2": "#9c7c5c", "window": "brown", "balcony": "mixed", "base": "stone"},
+  "w669578142": {"arch": "modern", "wall_color": "#e2ded2", "wall_color2": "#7d8a92", "window": "dark", "balcony": "glazed"},
+
+  "w839022662": {"arch": "tower", "wall_color": "#b5ac9c", "wall_color2": "#9a9184", "balcony": "glazed", "insulated": 0.4, "window": "brown"},
+  "w371853812": {"arch": "tower", "wall_color": "#c2b8a4", "wall_color2": "#a2988a", "balcony": "mixed", "insulated": 0.3, "window": "brown", "shops": true},
+  "w371853819": {"arch": "panel", "wall_color": "#b8b0a0", "wall_color2": "#9d9587", "balcony": "glazed", "insulated": 0.35, "window": "brown", "shops": true},
+  "w839026740": {"arch": "brick", "wall_color": "#c9a878", "window": "white"},
+
+  "w371853807": {"arch": "brick", "wall_color": "#bb8a66", "window": "white", "shops": true},
+  "w371852759": {"arch": "brick", "wall_color": "#b97c5e", "window": "white", "shops": true},
+  "w371852769": {"arch": "brick", "wall_color": "#d3bd94", "window": "white", "roof": "hipped"},
+  "w371853818": {"arch": "brick", "wall_color": "#c9b48c", "window": "white", "shops": true},
+  "w371852764": {"arch": "brick", "wall_color": "#d8c8a2", "window": "white", "shops": true},
+
+  "w371853815": {"arch": "retail", "shops": true, "wall_color": "#d2cbb8", "style": "pavilion"},
+  "w371853978": {"arch": "retail", "shops": true, "wall_color": "#cfc8b4", "style": "eat"},
+  "w540849861": {"arch": "retail", "shops": true, "style": "pavilion", "wall_color": "#d6cfae", "accent": "#b05a40"},
+  "w540849869": {"arch": "retail", "shops": true, "style": "pavilion", "wall_color": "#cfc6a8"},
+  "w371853808": {"arch": "retail", "shops": true, "style": "super", "wall_color": "#d8d4c8", "wall_color2": "#8a8578"},
+  "w854533060": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#c9c2ae"},
+  "w1204377637": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#d3cbb6"},
+  "w1204377638": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#c8c0aa"},
+  "w839035399": {"arch": "retail", "shops": true, "style": "pavilion", "wall_color": "#d6d0ba"},
+
+  "w371853814": {"arch": "house", "wall_color": "#e0d4b0", "roof_color": "#9a4f3a"},
+  "w371853810": {"arch": "house", "wall_color": "#d9c9a4", "roof_color": "#a05540"},
+  "w839035398": {"arch": "house", "wall_color": "#e4dcc4", "roof_color": "#96503c"},
+  "m2117822663": {"arch": "house", "wall_color": "#dccfa8", "roof_color": "#9a5240"},
+  "w371852760": {"arch": "house", "wall_color": "#d6c8a6"},
+  "w371852763": {"arch": "house", "wall_color": "#e2d8bc"},
+  "m2106722749": {"arch": "house", "wall_color": "#cfc6b2", "roof": "flat"},
+  "w371853817": {"arch": "house", "wall_color": "#d9cda9", "roof_color": "#9a4f3a"},
+  "m2112722653": {"arch": "house", "wall_color": "#e0d2ae"},
+  "w854823846": {"arch": "house", "wall_color": "#d8cba8"},
+  "w371853806": {"arch": "house", "wall_color": "#c9c4b0"}
+}

@@ -1,0 +1,30 @@
+{
+  "w203333239": {
+    "wall_color": "#b3ab9c",
+    "insulated": 0.4,
+    "balcony": "mixed"
+  },
+  "r7458895": {
+    "wall_color": "#dcc9a4",
+    "accent": "#c39a58"
+  },
+  "w166218034": {
+    "wall_color": "#d9cda6",
+    "accent": "#b06f58"
+  },
+  "w170658028": {
+    "wall_color": "#e6dfcd",
+    "accent": "#5c6165",
+    "shops": true
+  },
+  "w170658033": {
+    "wall_color": "#ddd3bf",
+    "accent": "#a85a44",
+    "shops": true
+  },
+  "w692078883": {
+    "wall_color": "#cfc3a6",
+    "accent": "#93a08e",
+    "shops": true
+  }
+}

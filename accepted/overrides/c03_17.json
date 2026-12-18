@@ -1,0 +1,42 @@
+{
+  "w425203325": {"arch": "brick", "roof": "gabled", "roof_color": "#8f5a48", "window": "white"},
+
+  "w167325126": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white", "wall_color": "#ded0b4"},
+  "w167325468": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white", "wall_color": "#ded0b4"},
+  "w167325624": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white", "wall_color": "#d8c8a8"},
+  "w167325850": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white", "wall_color": "#ded0b4"},
+  "w167325971": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white", "wall_color": "#d8c8a8"},
+  "w167326044": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white"},
+  "w167326139": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white"},
+  "w409610581": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white", "wall_color": "#ded0b4"},
+  "w425203268": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white"},
+
+  "w409610603": {"roof": "gabled", "roof_color": "#a05a44", "window": "brown"},
+  "w425203293": {"roof": "hipped", "roof_color": "#9c5a44"},
+  "w409610585": {"roof": "gabled", "roof_color": "#a35f47", "wall_color": "#e6dcc4"},
+  "w425203251": {"roof": "hipped", "roof_color": "#9c5a44"},
+  "w425203346": {"roof": "gabled", "roof_color": "#a05a44"},
+  "w425203310": {"roof": "gabled", "roof_color": "#96523f"},
+  "w425203238": {"roof": "gabled", "roof_color": "#a05a44", "window": "brown"},
+  "w425203285": {"roof": "hipped", "roof_color": "#9c5a44"},
+
+  "w425203354": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white"},
+  "w425203318": {"roof": "hipped", "roof_color": "#96523f", "window": "brown"},
+  "w425203286": {"roof": "gabled", "roof_color": "#a05a44"},
+  "w425203287": {"roof": "gabled", "roof_color": "#9c5a44", "window": "white"},
+  "w409610593": {"roof": "hipped", "roof_color": "#a05a44"},
+  "w425203261": {"roof": "gabled", "roof_color": "#96523f"},
+  "w425203283": {"roof": "hipped", "roof_color": "#9c5a44"},
+  "w409610617": {"roof": "gabled", "roof_color": "#a05a44", "window": "white"},
+  "w409610608": {"roof": "hipped", "roof_color": "#9c5a44"},
+  "w409610596": {"roof": "gabled", "roof_color": "#a35f47"},
+  "w409610592": {"roof": "hipped", "roof_color": "#96523f"},
+  "w409610642": {"roof": "gabled", "roof_color": "#9c5a44", "window": "brown"},
+
+  "w425203305": {"window": "white"},
+  "w425203297": {"window": "white"},
+  "w409610624": {"window": "white"},
+  "w409610623": {"window": "white"},
+  "w409610632": {"window": "white"},
+  "w409610578": {"window": "white"}
+}

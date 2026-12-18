@@ -1,0 +1,30 @@
+{
+  "_note": "c14_22: junction of the old west side and the big estates. Zona B-18 towers 1989-90 (bare concrete, half glazed), Sveta Troitsa panels 1978-82, 1950s brick co-op blocks, Dimitar Petkov market row with florists.",
+
+  "w316659014": {"arch": "tower", "wall_color": "#a8a094", "wall_color2": "#8f887c", "balcony": "glazed", "insulated": 0.3, "window": "dark"},
+  "w316659015": {"arch": "tower", "wall_color": "#b0a696", "wall_color2": "#968d7e", "balcony": "mixed", "insulated": 0.45, "window": "brown"},
+  "w316659009": {"arch": "tower", "wall_color": "#9d968a", "wall_color2": "#87807a", "balcony": "glazed", "insulated": 0.25, "window": "dark"},
+  "w316659011": {"arch": "tower", "wall_color": "#aca294", "wall_color2": "#928a7c", "balcony": "glazed", "insulated": 0.4, "window": "brown"},
+
+  "w167325756": {"arch": "panel", "wall_color": "#b6ac9c", "wall_color2": "#9c9284", "balcony": "mixed", "insulated": 0.4, "window": "brown"},
+  "w167325754": {"arch": "tower", "wall_color": "#b8b0a2", "wall_color2": "#9e968a", "balcony": "glazed", "insulated": 0.3, "window": "dark"},
+  "w167325758": {"arch": "panel", "wall_color": "#c0b6a4", "wall_color2": "#a49a8a", "balcony": "mixed", "insulated": 0.3, "window": "white", "shops": true},
+
+  "w167324654": {"arch": "brick", "wall_color": "#c4a274", "wall_color2": "#a98d64", "window": "white", "shops": true},
+  "w316527559": {"arch": "brick", "wall_color": "#c9a878", "window": "white"},
+  "w316661107": {"arch": "brick", "wall_color": "#d0b98e", "window": "white"},
+  "w1423236375": {"arch": "brick", "wall_color": "#c8b48c", "wall_color2": "#a89468", "window": "white", "shops": true},
+  "w540849867": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#d4c9ae"},
+
+  "w316661105": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#d2cab2", "accent": "#8a9a5c"},
+  "w540849870": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#d6d0ba"},
+  "w540849871": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#ccc4ac"},
+  "w540849868": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#d0c8b0"},
+  "w540849872": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#c9c2ae"},
+  "w540849863": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#d4ccb4"},
+  "w315992525": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#cfc7b0"},
+
+  "m2109222924": {"arch": "house", "wall_color": "#d8cbb0", "roof_color": "#9a5240"},
+  "w316661108": {"arch": "house", "wall_color": "#ded2b2"},
+  "m2109122906": {"arch": "house", "wall_color": "#cfc8b2"}
+}

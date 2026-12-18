@@ -1,0 +1,14 @@
+{
+  "_comment": "c54_-5: Druzhba 2 south + Prof. Tzvetan Lazarov blvd. Panel blocks 206-210 (1986-87, 206/208 re-registered 2007/2010 = insulated patchwork), retail rows on the blvd, two Orthodox churches, InsaOil fuel station (OSM outline is canopy+box; carport style beats the red brick box).",
+
+  "w167327065": {"arch": "panel", "wall_color": "#c4c9c6", "wall_color2": "#9fa5a3", "balcony": "mixed", "window": "white", "insulated": 0.7},
+  "w167327067": {"arch": "panel", "wall_color": "#b9bfc0", "wall_color2": "#98a0a2", "balcony": "mixed", "window": "white", "insulated": 0.6},
+  "w167327066": {"arch": "panel", "wall_color": "#cfc7b6", "wall_color2": "#aaa294", "balcony": "mixed", "window": "white", "insulated": 0.3},
+  "w167327068": {"arch": "panel", "wall_color": "#c9c0ae", "wall_color2": "#a8a094", "balcony": "mixed", "window": "white", "insulated": 0.3},
+  "w167327069": {"arch": "panel", "wall_color": "#d3c8b0", "wall_color2": "#b0a690", "balcony": "mixed", "window": "white", "insulated": 0.4},
+  "w441843100": {"arch": "utility", "style": "carport", "roof_color": "#c8cbcc"},
+  "w315771237": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#d6d2c6"},
+  "w167326849": {"arch": "retail", "shops": true, "wall_color": "#d2cec2"},
+  "w167326861": {"arch": "office", "style": "ribbon", "wall_color": "#c8cdd1"},
+  "w167326905": {"arch": "retail", "style": "eat", "shops": true, "wall_color": "#cfc4ae"}
+}

@@ -1,0 +1,6 @@
+{
+  "w395184116": {"arch": "house", "wall_color": "#d9cbb0", "window": "white"},
+  "w395184125": {"arch": "house", "wall_color": "#e0d6c2", "window": "brown"},
+  "w395184114": {"arch": "house", "wall_color": "#cfc0a8", "window": "white"},
+  "w221936172": {"arch": "modern", "base": "clinker", "wall_color": "#d9d2c0", "wall_color2": "#b9b0a0", "balcony": "glazed"}
+}

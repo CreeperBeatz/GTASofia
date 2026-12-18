@@ -1,0 +1,4 @@
+{
+  "w166204046": {"arch": "brick", "wall_color": "#c6b591", "roof": "flat", "balcony": "none", "window": "dark", "insulated": 0},
+  "w166203909": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#d6d3c8", "roof_color": "#909595"}
+}

@@ -1,0 +1,26 @@
+{
+  "w219514207": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#c9c3b2"
+  },
+  "m2951716110": {
+    "arch": "house",
+    "wall_color": "#d6c9a8",
+    "roof": "gabled",
+    "roof_color": "#9a4f3a"
+  },
+  "w364428536": {
+    "arch": "retail",
+    "shops": true
+  },
+  "w819357897": {
+    "arch": "utility",
+    "wall_color": "#bfc0b6"
+  },
+  "w1502394616": {
+    "arch": "brick",
+    "wall_color": "#c8b48f",
+    "roof": "flat"
+  }
+}

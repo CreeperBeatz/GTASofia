@@ -1,0 +1,9 @@
+{
+  "w1041277348": {"wall_color": "#b7aea2", "roof": "gable"},
+  "w442491659": {"wall_color": "#e3d9c2", "roof": "hipped"},
+  "w442498502": {"arch": "brick", "wall_color": "#c4a878", "wall_color2": "#e3ddca", "balcony": "open"},
+  "w442491596": {"wall_color": "#ddd2b6", "roof": "gabled"},
+  "w442491588": {"wall_color": "#e0d5b8", "roof": "hipped"},
+  "w442491606": {"wall_color": "#d8cdb2", "roof": "gabled"},
+  "w442491614": {"wall_color": "#cfc3a6", "roof": "flat"}
+}

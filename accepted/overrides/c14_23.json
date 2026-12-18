@@ -1,0 +1,21 @@
+{
+  "_note": "c14_23: Sveta Troitsa estate 1972-80 (8-9 floor panels, 14 floor tower) + Zona B-18 bl.1 (20 fl, 1986) + Tsaribrodska 1980 brick blocks.",
+
+  "w167325173": {"arch": "panel", "wall_color": "#b2a894", "wall_color2": "#98907e", "balcony": "mixed", "insulated": 0.35, "window": "brown"},
+  "w167325772": {"arch": "panel", "wall_color": "#bbb2a0", "wall_color2": "#a09884", "balcony": "mixed", "insulated": 0.45, "window": "white"},
+  "w167325771": {"arch": "panel", "wall_color": "#a8a090", "wall_color2": "#8e8678", "balcony": "glazed", "insulated": 0.3, "window": "brown", "shops": true},
+  "w167325762": {"arch": "panel", "wall_color": "#c2b8a6", "wall_color2": "#a69c8a", "balcony": "mixed", "insulated": 0.25, "window": "white"},
+  "w167325761": {"arch": "panel", "wall_color": "#b4aa98", "wall_color2": "#9a9080", "balcony": "glazed", "insulated": 0.4, "window": "brown", "shops": true},
+  "w167325748": {"arch": "panel", "wall_color": "#bcb2a0", "wall_color2": "#a29886", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w167325764": {"arch": "tower", "wall_color": "#a9a191", "wall_color2": "#8f887a", "balcony": "glazed", "insulated": 0.3, "window": "dark", "shops": true},
+  "w167325120": {"arch": "tower", "wall_color": "#9d9587", "wall_color2": "#847c70", "balcony": "glazed", "insulated": 0.3, "window": "dark"},
+
+  "w315992073": {"arch": "brick", "wall_color": "#c6a878", "window": "white"},
+  "w1236065839": {"arch": "brick", "wall_color": "#c2a172", "wall_color2": "#a5875e", "window": "white"},
+
+  "w315992080": {"arch": "house", "wall_color": "#ded9cb", "roof_color": "#8f8578"},
+  "w434932118": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2", "roof_color": "#7d7466", "doors": true},
+  "w315992074": {"arch": "retail", "shops": true, "style": "pavilion", "wall_color": "#d0c8b2"},
+  "m2108623173": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#ccc4ae"},
+  "w692737793": {"arch": "retail", "shops": true, "style": "kiosk", "wall_color": "#d2cab4"}
+}

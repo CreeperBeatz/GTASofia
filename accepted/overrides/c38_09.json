@@ -1,0 +1,22 @@
+{
+  "w445165755": {"arch": "panel", "wall_color": "#b7b2a6", "balcony": "mixed", "insulated": 0.4, "window": "white"},
+  "w601079557": {"arch": "panel", "wall_color": "#aeaaa0", "wall_color2": "#b5b0a4", "balcony": "open", "insulated": 0.2},
+  "w730118106": {"arch": "panel", "wall_color": "#c2bcae", "balcony": "glazed", "insulated": 0.5, "window": "brown"},
+  "w166204659": {"arch": "modern", "wall_color": "#f2efe7", "balcony": "glazed", "window": "dark"},
+  "w601079558": {"arch": "modern", "wall_color": "#e4d5b6", "balcony": "mixed", "window": "dark"},
+  "w111605503": {"arch": "modern", "wall_color": "#c9d4da", "balcony": "glazed", "window": "dark"},
+  "w234116755": {"arch": "modern", "wall_color": "#8c8f92", "balcony": "glazed", "window": "dark"},
+  "w166205217": {"arch": "tower", "wall_color": "#b5b5b0", "balcony": "open", "insulated": 0.4, "style": "bare"},
+  "w106700288": {"arch": "tower", "wall_color": "#c2bcae", "balcony": "mixed", "insulated": 0.6, "style": "renovated"},
+  "w106700328": {"arch": "public", "wall_color": "#e6dcc4", "accent": "#8c4636"},
+  "w106700277": {"arch": "retail", "style": "super", "wall_color": "#e6dcc4"},
+  "w306185061": {"arch": "brick", "wall_color": "#d9bd7c", "wall_color2": "#cdb377", "roof": "flat", "balcony": "open"},
+  "w306185062": {"arch": "brick", "wall_color": "#cfc9bc", "wall_color2": "#c0b9ab", "roof": "flat", "balcony": "none"},
+  "w306185064": {"arch": "modern", "wall_color": "#e9dcc6", "balcony": "open"},
+  "w306185066": {"arch": "house", "wall_color": "#ece6d6", "roof": "gabled", "roof_color": "#a65a41"},
+  "w306185069": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w306185070": {"arch": "house", "wall_color": "#d9bd7c", "roof": "hipped", "roof_color": "#8c4636"},
+  "w329445495": {"arch": "brick", "wall_color": "#d8ad7e", "roof": "flat", "balcony": "open"},
+  "w306185067": {"arch": "brick", "wall_color": "#cfc9bc", "roof": "flat", "balcony": "open"},
+  "w460247888": {"arch": "retail", "style": "kiosk"}
+}

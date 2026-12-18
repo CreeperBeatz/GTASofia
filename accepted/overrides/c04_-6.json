@@ -1,0 +1,5 @@
+{
+  "w498223884": {"arch": "brick", "wall_color": "#c9c5ba", "wall_color2": "#a9a59a", "roof": "flat", "balcony": "none", "window": "dark", "shops": false},
+  "w498223885": {"arch": "brick", "wall_color": "#c9c5ba", "wall_color2": "#a9a59a", "roof": "flat", "balcony": "none", "window": "dark", "shops": false},
+  "w498223864": {"arch": "utility", "style": "carport", "roof_color": "#84705a"}
+}

@@ -1,0 +1,15 @@
+{
+  "w362863022": {"arch": "utility", "style": "guard", "wall_color": "#c9c2b2", "roof_color": "#7d7466"},
+  "w398059420": {"wall_color": "#b3aea2", "roof_color": "#7c6a54", "doors": true},
+  "w398059414": {"wall_color": "#bcb7aa", "roof_color": "#7d7466", "doors": true},
+  "w362863023": {"wall_color": "#cfc9b8", "roof_color": "#909595"},
+  "w225240533": {"style": "ribbon", "wall_color": "#d3ccbc", "roof_color": "#878c8d"},
+  "w166203524": {"wall_color": "#d6cfc0", "roof_color": "#878c8d"},
+  "w225239853": {"wall_color": "#d9d3c4", "roof_color": "#909595"},
+  "w166203572": {"wall_color": "#c4c8c6", "roof_color": "#7a8285"},
+  "w166203443": {"style": "stone", "wall_color": "#c9c4b6", "roof_color": "#7a8285"},
+  "w362863003": {"wall_color": "#d8d0be", "roof_color": "#8b9092"},
+  "w305958349": {"roof": "gabled", "wall_color": "#e6dcc4", "roof_color": "#8a5f43"},
+  "w305958347": {"roof": "gabled", "wall_color": "#ece4d2", "roof_color": "#7c6a54"},
+  "m2593718796": {"wall_color": "#aca89e", "roof_color": "#6f7a76"}
+}

@@ -1,0 +1,10 @@
+{
+  "w1123183364": {"wall_color": "#e3dbc8"},
+  "w174749104": {"wall_color": "#ddd3bf"},
+  "w395454206": {"insulated": 0.3, "wall_color": "#d6cfbd"},
+  "w174749115": {"wall_color": "#e2d8c8", "balcony": "glazed"},
+  "w174749176": {"wall_color": "#cfc3a6"},
+  "w641002070": {"wall_color": "#d9d2c3", "window": "brown"},
+  "w641002071": {"wall_color": "#e6dfcd", "balcony": "open"},
+  "w1412115928": {"wall_color": "#d6c8ad"}
+}

@@ -1,0 +1,33 @@
+{
+  "w362477781": {
+    "arch": "brick",
+    "wall_color": "#d4aca0",
+    "wall_color2": "#e9dfc9",
+    "accent": "#e9dfc9",
+    "roof": "hipped",
+    "roof_color": "#8d4a37",
+    "balcony": "mixed",
+    "window": "brown",
+    "style": "salmon plaster, 1947 co-op block"
+  },
+  "w362477785": {
+    "arch": "brick",
+    "wall_color": "#d6bd93",
+    "wall_color2": "#e9dfc9",
+    "accent": "#e9dfc9",
+    "roof": "hipped",
+    "roof_color": "#8a4634",
+    "balcony": "mixed",
+    "window": "brown",
+    "style": "ochre plaster, 1947 co-op block"
+  },
+  "w166920118": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#c9c0ae",
+    "wall_color2": "#b3aa98",
+    "accent": "#8f887a",
+    "roof_color": "#8b8a84",
+    "window": "dark"
+  }
+}

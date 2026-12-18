@@ -1,0 +1,6 @@
+{
+  "w167327044": {"arch": "panel", "wall_color": "#c7bfae", "balcony": "mixed", "window": "white", "insulated": 0.2, "style": "painted"},
+  "w167327046": {"arch": "panel", "wall_color": "#eae3d2", "accent": "#a4543e", "balcony": "mixed", "window": "brown", "insulated": 1},
+  "w167326822": {"arch": "retail", "wall_color": "#ccd1cb", "shops": true},
+  "w1575712662": {"arch": "house", "wall_color": "#d3c8b0", "roof": "flat"}
+}

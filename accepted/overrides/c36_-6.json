@@ -1,0 +1,27 @@
+{
+  "w169383030": {
+    "arch": "public",
+    "wall_color": "#d9cfae",
+    "window": "brown",
+    "roof": "flat"
+  },
+  "w166109757": {
+    "arch": "public",
+    "wall_color": "#c9c5b6",
+    "window": "dark"
+  },
+  "w169382981": {
+    "arch": "public",
+    "wall_color": "#d7cdb4",
+    "window": "brown"
+  },
+  "w462674686": {
+    "arch": "public",
+    "wall_color": "#cec7ae"
+  },
+  "m2546117304": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#b9b5aa"
+  }
+}

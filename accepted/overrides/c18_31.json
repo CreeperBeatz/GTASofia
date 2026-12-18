@@ -1,0 +1,17 @@
+{
+  "w1279123185": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "flat",
+    "wall_color": "#b9b6ac",
+    "roof_color": "#7e8083"
+  },
+  "w259138526": {
+    "arch": "retail",
+    "style": "eat",
+    "shops": false,
+    "wall_color": "#d6c8ad",
+    "accent": "#8a4a3a",
+    "roof_color": "#8b8a86"
+  }
+}

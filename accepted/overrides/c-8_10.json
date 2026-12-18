@@ -1,0 +1,5 @@
+{
+  "w167325138": {"arch": "panel", "wall_color": "#b9b3a4", "balcony": "mixed", "window": "brown", "insulated": 0.2},
+  "w167325625": {"arch": "panel", "wall_color": "#e9e3d3", "accent": "#7d8b96", "balcony": "glazed", "window": "white", "insulated": 1.0},
+  "w167325859": {"arch": "panel", "wall_color": "#c8b998", "balcony": "open", "window": "white", "insulated": 0.1}
+}

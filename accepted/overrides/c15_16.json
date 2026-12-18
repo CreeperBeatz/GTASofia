@@ -1,0 +1,118 @@
+{
+  "w167323819": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#7d7466",
+    "wall_color": "#b5ae9e"
+  },
+  "w167324079": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#766d5f",
+    "wall_color": "#c2bbaa"
+  },
+  "w167324356": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#6f7a76",
+    "wall_color": "#aba694"
+  },
+  "w167323712": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#7d7466",
+    "wall_color": "#bfb8a6"
+  },
+  "w312217027": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#71787a",
+    "wall_color": "#b8b0a0"
+  },
+  "w312217030": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#786f61",
+    "wall_color": "#c6bfad"
+  },
+  "w312217039": {
+    "arch": "utility",
+    "style": "garage",
+    "roof": "flat",
+    "roof_color": "#6f7a76",
+    "wall_color": "#b3ac9c"
+  },
+  "w312217041": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#c9c2b0",
+    "wall_color2": "#a09987",
+    "roof_color": "#85796d"
+  },
+  "w312217028": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#7d7466",
+    "wall_color": "#b0aca0"
+  },
+  "w428088067": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "roof_color": "#786f61",
+    "wall_color": "#b8b3a6"
+  },
+  "w167324178": {
+    "arch": "retail",
+    "style": "block",
+    "shops": true,
+    "wall_color": "#c4bda9",
+    "roof_color": "#7c766a"
+  },
+  "w167323854": {
+    "arch": "retail",
+    "style": "pavilion",
+    "shops": true,
+    "wall_color": "#c9c2b0",
+    "roof_color": "#797367"
+  },
+  "w305128913": {
+    "arch": "house",
+    "roof": "gabled",
+    "roof_color": "#9a4f3a",
+    "wall_color": "#cfc4a8",
+    "window": "white"
+  },
+  "w428088064": {
+    "arch": "house",
+    "roof": "gabled",
+    "roof_color": "#93503b",
+    "wall_color": "#d6ccb2"
+  },
+  "w167324927": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#b9b4a6",
+    "wall_color2": "#8f8a7c",
+    "accent": "#6f6a5e",
+    "roof_color": "#7b776e"
+  },
+  "w427900398": {
+    "arch": "public",
+    "wall_color": "#c8c3b4",
+    "roof_color": "#7e7a70"
+  },
+  "w312217034": {
+    "arch": "utility",
+    "style": "shed",
+    "roof_color": "#6f7a76",
+    "wall_color": "#b9b5aa"
+  }
+}

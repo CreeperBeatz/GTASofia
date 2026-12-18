@@ -1,0 +1,9 @@
+{
+  "w563850966": {"arch": "panel", "shops": true, "balcony": "open", "wall_color": "#c6bdab", "wall_color2": "#8a97a0", "insulated": 0.5},
+  "w166204711": {"arch": "panel", "levels": 6, "wall_color": "#cbc2b2", "balcony": "mixed", "insulated": 0.3},
+  "w166205292": {"arch": "panel", "wall_color": "#d2cbba", "insulated": 0.6, "balcony": "glazed"},
+  "w166205289": {"arch": "brick", "shops": true, "wall_color": "#c9b9a0"},
+  "w225234579": {"roof": "gable", "wall_color": "#b5b1a5"},
+  "w432773045": {"roof_color": "#7d7466"},
+  "w631801949": {"arch": "utility", "style": "carport", "roof_color": "#4f70a2"}
+}

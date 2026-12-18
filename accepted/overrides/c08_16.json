@@ -1,0 +1,6 @@
+{
+  "_comment": "Стадион Септември: sports hall (white rendered, strip windows) and the tennis club pavilion - a club building, not a shop row.",
+
+  "w167324762": {"wall_color": "#e8e6de", "accent": "#b9c0b4", "roof_color": "#8f8f8b"},
+  "m1985821794": {"arch": "public", "style": "plain", "shops": false, "wall_color": "#d9d2c0", "roof_color": "#8b8a86", "accent": "#3c6e46", "window": "white"}
+}

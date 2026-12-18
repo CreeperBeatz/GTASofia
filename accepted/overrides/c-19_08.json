@@ -1,0 +1,6 @@
+{
+  "w441342222": {"wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "m1455720017": {"arch": "utility", "style": "shed", "wall_color": "#b0aca0", "roof_color": "#7d7466", "doors": true},
+  "w441342221": {"wall_color": "#ece4d2", "roof": "hipped", "window": "brown"},
+  "w441342219": {"wall_color": "#d9c9a8", "roof": "gabled", "window": "white"}
+}

@@ -1,0 +1,19 @@
+{
+  "_comment": "Lagera east: 1983 blk 62 slab, 1970s-80s shops on Smolyanska, 2000s flats on Mokrenski prohod and bul Geshev, garage co-op rows, two substations.",
+  "w167324408": {"arch": "brick", "wall_color": "#d3b98d", "accent": "#e6ddc8", "roof": "flat", "balcony": "mixed", "window": "brown", "shops": true, "insulated": 0.25},
+  "w167326099": {"arch": "panel", "wall_color": "#b7b2a6", "balcony": "mixed", "window": "brown", "insulated": 0.45},
+  "w428088053": {"arch": "modern", "wall_color": "#e2d8c8", "accent": "#b5523f", "balcony": "glazed", "window": "dark", "shops": true},
+  "w428088049": {"arch": "house", "wall_color": "#d8cdb4", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w428088065": {"arch": "brick", "wall_color": "#c9b896", "accent": "#ded5c0", "balcony": "glazed", "window": "white", "shops": true, "insulated": 0.3},
+  "w428088058": {"arch": "house", "wall_color": "#cfc3a6", "roof": "hipped", "roof_color": "#8c4636"},
+  "w1320169689": {"arch": "modern", "wall_color": "#d7c6bd", "balcony": "mixed", "window": "white"},
+  "w167324553": {"arch": "modern", "wall_color": "#ddd3bf", "wall_color2": "#8c8f92", "balcony": "glazed", "window": "dark"},
+  "w1560206372": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2", "roof_color": "#7d7466", "doors": true},
+  "w428088052": {"arch": "utility", "style": "garage", "wall_color": "#a8a49a", "roof_color": "#6f7a76", "doors": true},
+  "w231667543": {"arch": "tower", "wall_color": "#b5b5b0", "balcony": "glazed", "window": "dark"},
+  "w167323890": {"arch": "modern", "wall_color": "#ece9e1", "accent": "#5f6468", "balcony": "glazed", "window": "dark", "shops": true},
+  "w428088063": {"arch": "modern", "wall_color": "#ddd3bf", "accent": "#c98f5a", "balcony": "mixed", "window": "white"},
+  "w167324199": {"arch": "modern", "wall_color": "#e2d8c8", "accent": "#74624f", "balcony": "glazed", "window": "dark"},
+  "w167324123": {"arch": "modern", "wall_color": "#ece9e1", "accent": "#8c8f92", "balcony": "mixed", "window": "dark", "shops": true},
+  "w1330451701": {"arch": "utility", "style": "substation", "wall_color": "#9aa0a2", "roof_color": "#5f6a6e"}
+}

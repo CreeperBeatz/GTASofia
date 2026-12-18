@@ -1,0 +1,6 @@
+{
+ "w219670504": {"arch": "office", "style": "curtain", "wall_color": "#41484d", "wall_color2": "#2e4a52", "roof_color": "#66696c"},
+ "w166109627": {"arch": "office", "style": "ribbon", "wall_color": "#b6b2a5", "roof_color": "#6e7174"},
+ "w804309309": {"arch": "office", "style": "ribbon", "wall_color": "#c9c3b3", "roof_color": "#6e7174"},
+ "w166110701": {"arch": "retail", "style": "shop", "wall_color": "#b7a98f", "accent": "#31588c"}
+}

@@ -1,0 +1,26 @@
+{
+  "_comment": "c37_06 - Tsarigradsko shose front and Radoy Ralin square: 1962 seven-floor slab bl.10 with a full ground-floor shop row, 1980s 8-9 floor panels (Raiko Alekseev 13, bl.154), 17-floor bl.154A tower with offices above, Billa + pavilion retail on Joliot-Curie, 1960s small brick blocks (bl.9, bl.38) with tile roofs, kiosk row of the boulevard.",
+
+  "w207896552": {"arch": "brick", "wall_color": "#d2c4a4", "wall_color2": "#aa9c7c", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w1306301090": {"arch": "panel", "wall_color": "#b6b0a2", "wall_color2": "#98928a", "style": "bare", "roof": "flat", "balcony": "mixed", "insulated": 0.3, "window": "white"},
+  "w166205006": {"arch": "tower", "wall_color": "#b4b2a8", "wall_color2": "#96948c", "style": "renovated", "accent": "#8a9a9c", "roof": "flat", "balcony": "none", "window": "dark"},
+  "w166205003": {"arch": "panel", "wall_color": "#c0b8a6", "wall_color2": "#a09889", "style": "painted", "roof": "flat", "balcony": "mixed", "insulated": 0.2, "window": "white"},
+  "w166204520": {"arch": "retail", "wall_color": "#c4c0b0", "wall_color2": "#a09c8e", "shops": true, "style": "market", "roof_color": "#7d8486"},
+  "w207952361": {"arch": "brick", "wall_color": "#cbc2ac", "wall_color2": "#a49b87", "roof": "flat", "balcony": "open", "window": "white"},
+  "w207894375": {"arch": "retail", "wall_color": "#c9c2b0", "style": "kiosk", "roof_color": "#7d7466", "shops": true},
+  "w207952360": {"arch": "tower", "wall_color": "#b8b4a6", "wall_color2": "#9a968a", "style": "bare", "roof": "flat", "balcony": "mixed", "insulated": 0.2, "window": "white"},
+  "w313765405": {"arch": "retail", "wall_color": "#c8c6bc", "wall_color2": "#a4a298", "shops": true, "style": "block", "roof_color": "#8a908f"},
+  "w234538754": {"arch": "panel", "wall_color": "#b9b2a2", "wall_color2": "#9b9488", "style": "painted", "roof": "flat", "balcony": "glazed", "shops": true, "insulated": 0.5, "window": "white"},
+  "w166205463": {"arch": "brick", "wall_color": "#cfc4a8", "wall_color2": "#a79c80", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w166205457": {"arch": "panel", "wall_color": "#bcb6a6", "wall_color2": "#9e988a", "style": "bare", "roof": "flat", "balcony": "mixed", "insulated": 0.25, "window": "white"},
+  "w1231572974": {"arch": "retail", "wall_color": "#c9c7bd", "wall_color2": "#a5a399", "shops": true, "style": "kiosk"},
+  "w1207968484": {"arch": "utility", "style": "kiosk", "wall_color": "#c2bdaa", "roof_color": "#7d8486"},
+  "w1231572976": {"arch": "utility", "style": "kiosk", "wall_color": "#c6c1b0", "roof_color": "#7d7466"},
+  "w1231572977": {"arch": "retail", "wall_color": "#c9c2b0", "style": "kiosk", "shops": true},
+  "w1231572975": {"arch": "utility", "style": "kiosk", "wall_color": "#c0bbaa", "roof_color": "#7d8486"},
+  "w113522653": {"arch": "retail", "wall_color": "#c4bfae", "wall_color2": "#a09b8c", "shops": true, "style": "eat"},
+  "w113522652": {"arch": "retail", "wall_color": "#d6d4ca", "wall_color2": "#b0aea4", "shops": true, "style": "super", "roof_color": "#8a908f"},
+  "w166205966": {"arch": "brick", "wall_color": "#dccfae", "wall_color2": "#b2a583", "accent": "#94876a", "roof": "gabled", "roof_color": "#9a4f3a", "balcony": "open", "window": "brown"},
+  "w1207968483": {"arch": "utility", "style": "kiosk", "wall_color": "#c4bfae", "roof_color": "#7d7466"},
+  "w1207966787": {"arch": "utility", "style": "kiosk", "wall_color": "#c2bdaa", "roof_color": "#7d8486"}
+}

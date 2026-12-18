@@ -1,0 +1,8 @@
+{
+  "_comment": "c52_-5: north edge of Druzhba 2 along Obikolna. 4-9 floor blocks 624-640 (late 70s-80s brick/panel co-ops), 9-floor slip-form tower, 201B wing, a couple of 1-2 floor street shops. Colours muted, sun-faded.",
+
+  "w1137625215": {"arch": "brick", "wall_color": "#cfc0a0", "wall_color2": "#b3a688", "balcony": "mixed", "window": "brown", "roof": "flat"},
+  "w1137625216": {"arch": "brick", "wall_color": "#d8cbb0", "wall_color2": "#b8ab90", "balcony": "glazed", "window": "white", "roof": "flat", "insulated": 0.3},
+  "w1084296049": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#d3d0c6"},
+  "w1308402809": {"arch": "brick", "wall_color": "#d9cdb2", "roof": "flat", "balcony": "open", "window": "white"}
+}

@@ -1,0 +1,113 @@
+{
+  "w231065252": {
+    "style": "hall",
+    "wall_color": "#9d9990",
+    "window": "dark",
+    "roof": "mono",
+    "roof_color": "#6e6a61"
+  },
+  "w461992154": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#a8a49a",
+    "roof": "flat",
+    "roof_color": "#87837a",
+    "doors": true
+  },
+  "w461241726": {
+    "wall_color": "#a5a197",
+    "roof_color": "#8a867c"
+  },
+  "m2337816887": {
+    "wall_color": "#9d9990",
+    "roof": "gable",
+    "roof_color": "#82806f"
+  },
+  "w461992163": {
+    "wall_color": "#c8a06a",
+    "wall_color2": "#b08a56",
+    "insulated": 0.25,
+    "window": "white",
+    "roof": "flat",
+    "roof_color": "#8b877d"
+  },
+  "w330303166": {
+    "insulated": 0.3,
+    "wall_color": "#cfc0a2",
+    "window": "white",
+    "roof": "flat",
+    "roof_color": "#8b8a86"
+  },
+  "w330303157": {
+    "insulated": 0.2,
+    "wall_color": "#d6ccb4",
+    "window": "brown",
+    "roof": "flat",
+    "roof_color": "#8b8a86"
+  },
+  "w1136758459": {
+    "wall_color": "#d5cfc0",
+    "accent": "#8a9298",
+    "window": "white",
+    "roof": "flat",
+    "roof_color": "#8b877d"
+  },
+  "w1136758458": {
+    "insulated": 0.25,
+    "wall_color": "#c9b391",
+    "window": "white",
+    "roof": "flat",
+    "roof_color": "#8b8a86"
+  },
+  "w1136758457": {
+    "wall_color": "#cfc8b8",
+    "accent": "#c07a4a",
+    "window": "white",
+    "roof": "flat",
+    "roof_color": "#87837a"
+  },
+  "w226720556": {
+    "wall_color": "#d8cbaa",
+    "window": "brown",
+    "roof": "flat",
+    "roof_color": "#8b8a86"
+  },
+  "w905912358": {
+    "wall_color": "#ded9cb",
+    "accent": "#565c61",
+    "window": "dark",
+    "roof": "flat",
+    "roof_color": "#87837a"
+  },
+  "w330302868": {
+    "wall_color": "#d2cbb9",
+    "accent": "#a8483a",
+    "window": "white",
+    "roof": "flat",
+    "roof_color": "#8b877d"
+  },
+  "w330302995": {
+    "style": "shed",
+    "wall_color": "#aca89e",
+    "roof_color": "#7d7466"
+  },
+  "w1459340294": {
+    "style": "construction",
+    "wall_color": "#a09c92",
+    "roof_color": "#7c786f"
+  },
+  "w330303164": {
+    "wall_color": "#d8d3c2",
+    "accent": "#6b4a30",
+    "window": "white",
+    "roof": "gabled",
+    "roof_color": "#96402c"
+  },
+  "w330302978": {
+    "wall_color": "#e0d4b0",
+    "accent": "#7d5233",
+    "window": "white",
+    "roof": "gabled",
+    "roof_color": "#8f3f2c"
+  }
+}

@@ -1,0 +1,95 @@
+{
+ "w166219163": {
+  "arch": "brick",
+  "insulated": 0.45,
+  "balcony": "open"
+ },
+ "w223666940": {
+  "arch": "panel",
+  "shops": true,
+  "balcony": "mixed",
+  "insulated": 0.3
+ },
+ "w223666939": {
+  "arch": "panel",
+  "balcony": "mixed",
+  "insulated": 0.45
+ },
+ "w166219168": {
+  "arch": "panel",
+  "balcony": "mixed",
+  "insulated": 0.35
+ },
+ "w166219171": {
+  "arch": "brick",
+  "insulated": 0.4,
+  "balcony": "open"
+ },
+ "w516826509": {
+  "arch": "brick",
+  "balcony": "mixed",
+  "insulated": 0.45
+ },
+ "w516826510": {
+  "arch": "brick",
+  "balcony": "mixed",
+  "insulated": 0.45
+ },
+ "w166219250": {
+  "arch": "brick",
+  "balcony": "open",
+  "insulated": 0.3
+ },
+ "w313025355": {
+  "arch": "brick",
+  "shops": true
+ },
+ "w313025366": {
+  "arch": "retail",
+  "style": "eat",
+  "shops": true
+ },
+ "w313025378": {
+  "arch": "retail",
+  "style": "eat",
+  "shops": true
+ },
+ "w1328432917": {
+  "arch": "retail",
+  "style": "kiosk",
+  "shops": true
+ },
+ "w313024907": {
+  "arch": "retail",
+  "style": "eat",
+  "shops": true
+ },
+ "w313025372": {
+  "arch": "brick",
+  "roof": "flat"
+ },
+ "w313025361": {
+  "arch": "modern",
+  "shops": false
+ },
+ "m1803518666": {
+  "arch": "utility",
+  "style": "garage"
+ },
+ "w313024911": {
+  "arch": "utility",
+  "style": "garage"
+ },
+ "w516826508": {
+  "arch": "utility",
+  "style": "garage"
+ },
+ "w313025375": {
+  "arch": "public",
+  "style": "church"
+ },
+ "w313024979": {
+  "arch": "house",
+  "style": "plaster"
+ }
+}

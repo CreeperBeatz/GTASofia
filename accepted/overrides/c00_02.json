@@ -1,0 +1,14 @@
+{
+  "w1248910777": {"arch": "office", "style": "ribbon", "wall_color": "#c9c4b8"},
+  "w451564756": {"arch": "office", "style": "ribbon", "wall_color": "#c6c1b2"},
+  "w223667968": {"arch": "office", "style": "ribbon", "wall_color": "#bfc4c6"},
+  "w223667967": {"arch": "office", "style": "ribbon", "wall_color": "#c9c2b2"},
+  "w313002231": {"arch": "office", "style": "hotel", "wall_color": "#cbb9a0"},
+  "w1088365792": {"arch": "brick", "wall_color": "#c19a6f", "window": "brown", "shops": true},
+  "w313002254": {"arch": "house", "roof": "hipped", "wall_color": "#d6c9a8", "roof_color": "#9a4f3a"},
+  "w313002245": {"arch": "house", "roof": "hipped", "wall_color": "#cfc0a0"},
+  "w313002236": {"arch": "house", "roof": "gabled", "wall_color": "#d8ccb0"},
+  "w313004173": {"arch": "house", "roof": "hipped", "wall_color": "#d2c4a4"},
+  "w313002240": {"arch": "house", "roof": "gabled", "wall_color": "#c9b896"},
+  "w545646868": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2"}
+}

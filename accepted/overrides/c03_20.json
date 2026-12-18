@@ -1,0 +1,14 @@
+{
+  "w425426385": {"wall_color": "#e6dcc4", "roof": "gabled", "window": "white", "style": "lime-washed semi, steep tile roof"},
+  "w425426424": {"wall_color": "#e0cfa0", "roof": "gabled", "style": "long village house, ochre lime-wash"},
+  "w425426431": {"wall_color": "#ece4d2", "roof": "hipped", "window": "brown", "style": "faded white plaster, hipped roof"},
+  "w425426376": {"wall_color": "#d3b49c", "window": "brown", "style": "warm peach plaster"},
+  "w425426430": {"wall_color": "#f0ebdc", "roof": "gabled", "style": "white lime-wash"},
+  "w425426429": {"wall_color": "#d9c9a8", "roof": "hipped", "style": "sand-coloured plaster"},
+  "w425426381": {"wall_color": "#cbb08e", "window": "brown", "style": "old two-floor house, taupe plaster"},
+  "w425426428": {"wall_color": "#d6c3b0", "style": "pale plaster repaint"},
+  "w425426375": {"wall_color": "#ece4d2", "roof": "gabled", "window": "white", "style": "lime-washed two-floor house"},
+  "w167323372": {"wall_color": "#c8bca6", "shops": true, "style": "corner shop, stone-beige plaster"},
+  "w425426412": {"style": "garage row, weathered concrete", "wall_color": "#b3a78f"},
+  "m1887122446": {"style": "yard shed", "wall_color": "#b7b3ab"}
+}

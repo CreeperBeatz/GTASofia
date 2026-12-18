@@ -1,0 +1,11 @@
+{
+  "w221480296": {"arch": "office", "style": "ribbon", "wall_color": "#c9c2b2", "sign": "ПроМобил"},
+  "w167326915": {"arch": "office", "style": "ribbon", "wall_color": "#b8b2a2"},
+  "w167326422": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#a8a49a", "roof_color": "#8b8a86", "doors": true},
+  "w329684352": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#bcb7aa", "roof_color": "#6f7a76"},
+  "w167326580": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#b0aca0", "roof_color": "#7d7466"},
+  "m2901819305": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2", "roof_color": "#909595", "doors": true},
+  "w167326843": {"arch": "utility", "style": "shed", "wall_color": "#7c6a54", "roof_color": "#6f7a70"},
+  "m2904219378": {"arch": "utility", "style": "guard", "wall_color": "#c4bda9"},
+  "w167326495": {"arch": "brick", "wall_color": "#cfc0a0", "balcony": "none", "window": "white"}
+}

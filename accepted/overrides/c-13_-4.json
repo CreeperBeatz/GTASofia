@@ -1,0 +1,192 @@
+{
+ "w489158304": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#e6dcc4",
+  "window": "white"
+ },
+ "w489158307": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#d9c9a8"
+ },
+ "w176850609": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#f0ebdc",
+  "window": "white"
+ },
+ "w176850517": {
+  "arch": "house",
+  "roof": "gabled"
+ },
+ "w489158284": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#c4c0b2"
+ },
+ "w176850618": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#e2c98a"
+ },
+ "w176850642": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#cbb08e"
+ },
+ "w489158292": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#e8d9b8"
+ },
+ "w176850575": {
+  "arch": "house",
+  "roof": "hipped"
+ },
+ "w176850524": {
+  "arch": "house",
+  "roof": "gabled"
+ },
+ "w176928606": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#e0cfa0"
+ },
+ "w176928512": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#d9c9a8"
+ },
+ "w176850624": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#c4c0b2"
+ },
+ "w176928589": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#e8d9b8"
+ },
+ "w176928626": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#d8ad7e"
+ },
+ "w489158294": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#cfa98f"
+ },
+ "w489158301": {
+  "arch": "house",
+  "roof": "hipped"
+ },
+ "w176850543": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#f0ebdc"
+ },
+ "w176928629": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#d9bd7c"
+ },
+ "w176928523": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#f0ebdc"
+ },
+ "w176928552": {
+  "arch": "office",
+  "style": "hotel",
+  "wall_color": "#e6dcc4",
+  "sign": "АМФОРА",
+  "canopy": true
+ },
+ "w176928522": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#d3b49c"
+ },
+ "w489158293": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#e0cfa0"
+ },
+ "w176928634": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#e2c98a"
+ },
+ "w444664438": {
+  "arch": "retail",
+  "style": "eat",
+  "wall_color": "#d6c8ad",
+  "shops": true
+ },
+ "w176928594": {
+  "arch": "retail",
+  "style": "pavilion",
+  "wall_color": "#d6c8ad",
+  "shops": true
+ },
+ "w489158290": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#c4c0b2"
+ },
+ "w1516451086": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#d9c9a8"
+ },
+ "w489158287": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#e6dcc4"
+ },
+ "w489158299": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#cbb08e"
+ },
+ "w176928652": {
+  "arch": "retail",
+  "style": "pavilion",
+  "wall_color": "#d9d2c0",
+  "shops": true
+ },
+ "w489158300": {
+  "arch": "retail",
+  "style": "eat",
+  "wall_color": "#cbc9bc",
+  "shops": true
+ },
+ "w444664447": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#e8d9b8"
+ },
+ "w176928542": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#e6dcc4"
+ },
+ "w1253893523": {
+  "arch": "utility",
+  "style": "shed",
+  "wall_color": "#bcb7aa",
+  "roof": "gable"
+ },
+ "w176928499": {
+  "arch": "house",
+  "roof": "hipped",
+  "wall_color": "#d9bd7c"
+ },
+ "w176928635": {
+  "arch": "house",
+  "roof": "gabled",
+  "wall_color": "#e0cfa0"
+ }
+}

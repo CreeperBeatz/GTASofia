@@ -1,0 +1,20 @@
+{
+  "w166218038": {"arch": "public", "wall_color": "#d9cda6", "wall_color2": "#c9bda0", "roof_color": "#8f8a80"},
+  "w491284849": {"arch": "panel", "wall_color": "#c8bfa8", "style": "bare", "window": "white", "balcony": "mixed"},
+  "w166218046": {"arch": "panel", "wall_color": "#d2c9b4", "style": "painted", "window": "white", "balcony": "open"},
+  "w166213867": {"arch": "public", "wall_color": "#ccd0ca", "accent": "#8f9498", "roof_color": "#8a8a84"},
+  "w449279213": {"arch": "public", "wall_color": "#d6c9ae", "roof_color": "#8f8a80"},
+  "w449279214": {"arch": "panel", "wall_color": "#cfc7b2", "style": "bare", "window": "brown", "balcony": "mixed"},
+  "w302499897": {"arch": "public", "wall_color": "#e0d3ae", "accent": "#6d8f72", "roof_color": "#9a5f48"},
+  "w1121478133": {"arch": "public", "wall_color": "#cfc7b5", "wall_color2": "#c2b9a6", "roof_color": "#8a867c"},
+  "w166217896": {"arch": "brick", "wall_color": "#d0b98f", "roof": "flat", "window": "white", "balcony": "open"},
+  "w166217582": {"arch": "brick", "wall_color": "#c8ae87", "roof": "flat", "window": "brown", "balcony": "none"},
+  "w166216729": {"arch": "brick", "wall_color": "#d6c8a8", "roof": "flat", "window": "white", "balcony": "mixed"},
+  "w166215537": {"arch": "brick", "wall_color": "#c4ad8d", "roof": "flat", "window": "white", "balcony": "open"},
+  "w302161833": {"arch": "brick", "wall_color": "#d2bb95", "roof": "flat", "window": "brown", "balcony": "none"},
+  "w166216761": {"arch": "brick", "wall_color": "#cbb894", "roof": "flat", "window": "white", "balcony": "mixed"},
+  "w302499901": {"arch": "brick", "wall_color": "#d4c09c", "roof": "flat", "window": "white", "balcony": "open"},
+  "w166214382": {"arch": "brick", "wall_color": "#c6b292", "roof": "flat", "window": "brown", "balcony": "open"},
+  "w692697813": {"arch": "house", "wall_color": "#e2d8c0", "roof": "gabled", "roof_color": "#8a5a46", "window": "white"},
+  "w302499902": {"arch": "house", "wall_color": "#e6dcc2", "roof": "gabled", "roof_color": "#7d5142", "window": "brown"}
+}

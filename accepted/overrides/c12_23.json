@@ -1,0 +1,7 @@
+{
+  "w167324682": {"arch": "modern", "shops": true, "wall_color": "#e2d2b0", "window": "brown"},
+  "w167325729": {"arch": "tower", "wall_color": "#b1aca0", "style": "bare", "insulated": 0.15, "window": "white"},
+  "w167325730": {"arch": "tower", "wall_color": "#a8a49a", "style": "bare", "insulated": 0.25, "window": "white"},
+  "w167326015": {"arch": "public", "wall_color": "#e7dfc6"},
+  "w167326018": {"arch": "public", "wall_color": "#e3d9bd"}
+}

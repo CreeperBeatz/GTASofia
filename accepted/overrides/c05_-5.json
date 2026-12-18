@@ -1,0 +1,7 @@
+{
+  "w428804120": {"arch": "panel", "insulated": 0.45, "balcony": "mixed", "window": "brown", "wall_color": "#b7b2a6"},
+  "w254167355": {"arch": "office", "style": "stone", "sign": "leisure=fitness_centre", "shops": true},
+  "w174752023": {"arch": "house", "wall_color": "#e6dcc4", "roof": "hipped", "roof_color": "#8c4636"},
+  "w174751971": {"arch": "house", "wall_color": "#ece4d2"},
+  "w1446567360": {"arch": "utility", "style": "carport", "wall_color": "#bcb7aa"}
+}

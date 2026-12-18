@@ -1,0 +1,37 @@
+{
+ "r2264042": {
+  "arch": "public",
+  "wall_color": "#c9c0ab",
+  "wall_color2": "#b4aa94",
+  "roof_color": "#98958c",
+  "window": "dark"
+ },
+ "w170132173": {
+  "arch": "brick",
+  "wall_color": "#c8a289",
+  "wall_color2": "#e6ddcf",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "white",
+  "balcony": "open"
+ },
+ "w1060590206": {
+  "arch": "panel",
+  "wall_color": "#bfb8a9",
+  "wall_color2": "#7a8894",
+  "balcony": "mixed",
+  "window": "brown",
+  "shops": true,
+  "insulated": 0.35,
+  "style": "painted"
+ },
+ "w1060590207": {
+  "arch": "brick",
+  "wall_color": "#c49b80",
+  "wall_color2": "#e9dfcc",
+  "roof": "hipped",
+  "roof_color": "#9a4f3a",
+  "window": "white",
+  "balcony": "open"
+ }
+}

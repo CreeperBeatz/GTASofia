@@ -1,0 +1,9 @@
+{
+  "w23055018": {"style": "bare", "balcony": "glazed", "window": "dark"},
+  "w23055060": {"style": "renovated", "wall_color": "#dfe4e6", "wall_color2": "#b9c4ae", "balcony": "mixed", "window": "white"},
+  "w312154539": {"roof": "flat", "insulated": 0.25, "window": "white"},
+  "w312152141": {"style": "ribbon", "wall_color": "#cfc8b8"},
+  "w23056392": {"shops": true, "wall_color": "#d3b87f"},
+  "w1274511713": {"shops": true, "style": "eat"},
+  "r4183550": {"wall_color": "#d9cda6"}
+}

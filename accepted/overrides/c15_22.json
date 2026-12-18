@@ -1,0 +1,26 @@
+{
+  "_note": "a3_4 Centre/Vazrazhdane. ж.к. Зона Б-18 towers bl.8-10: bare slip-form concrete row (1989), mixed stacked balconies. Одрин/Инж.Иван Иванов 1995-2011 flats: two-tone plaster + accent, mixed balconies, shops only where the street is wide. Одрин 115 was 'panel' but stands in the 2005 row -> modern. Two 1-fl 'houses' inside the garage co-op rows -> utility.",
+
+  "w316659010": {"arch": "tower", "style": "bare", "wall_color": "#8d8172", "balcony": "mixed"},
+  "w316659013": {"arch": "tower", "style": "bare", "wall_color": "#999080", "balcony": "mixed"},
+  "w316659012": {"arch": "tower", "style": "bare", "wall_color": "#857a6b", "balcony": "mixed"},
+
+  "w317869931": {"wall_color": "#e6dfcd", "accent": "#a85a44", "balcony": "mixed", "window": "white"},
+  "w317869927": {"wall_color": "#ddd3bf", "accent": "#93a08e", "balcony": "mixed"},
+  "w317869930": {"wall_color": "#ece9e1", "accent": "#b5825a", "balcony": "mixed"},
+  "w1186206707": {"wall_color": "#d9d2c3", "accent": "#84878a", "balcony": "mixed"},
+  "w317872574": {"wall_color": "#cfc3a6", "accent": "#a85a44", "balcony": "mixed"},
+  "w640999948": {"wall_color": "#e2d8c8", "accent": "#5c6165", "balcony": "mixed", "shops": true},
+  "w317872572": {"wall_color": "#ddd3bf", "accent": "#9c5348", "balcony": "mixed"},
+  "w317872829": {"arch": "modern", "wall_color": "#ddd3bf", "accent": "#c2a878", "balcony": "mixed"},
+  "w317308310": {"wall_color": "#ece9e1", "accent": "#a85a44", "balcony": "mixed"},
+
+  "w317510798": {"wall_color": "#a0604a", "balcony": "mixed"},
+  "w317510809": {"wall_color": "#9c6350", "balcony": "mixed"},
+
+  "w317510786": {"style": "ribbon", "wall_color": "#cfc8b8"},
+  "w317872832": {"wall_color": "#d8d2c2"},
+
+  "w1186206711": {"arch": "utility"},
+  "w1186206705": {"arch": "utility"}
+}

@@ -1,0 +1,16 @@
+{
+  "r8295175": {"arch": "office", "style": "curtain", "wall_color": "#ccd0d0", "wall_color2": "#5e7a89", "sign": "автобусна спирка", "levels": 5},
+  "w362479251": {"style": "garage", "wall_color": "#b9b4a8", "roof_color": "#8d9491"},
+  "w362479254": {"style": "garage", "wall_color": "#c2bbaa", "roof_color": "#7d8480"},
+  "w362479256": {"style": "garage", "wall_color": "#ada89c", "roof_color": "#969c98"},
+  "w362479257": {"style": "garage", "wall_color": "#c7c0b0", "roof_color": "#848b87"},
+  "w362479258": {"style": "garage", "wall_color": "#b5aea0", "roof_color": "#8f9591"},
+  "w431570908": {"style": "garage", "wall_color": "#c0b9a9", "roof_color": "#7f8682"},
+  "w431570911": {"style": "garage", "wall_color": "#a9a498", "roof_color": "#949a96"},
+  "w431570913": {"style": "garage", "wall_color": "#beb7a7", "roof_color": "#878e8a"},
+  "w362479252": {"style": "shed", "roof": "gable", "roof_color": "#7c8280", "wall_color": "#b3ac9e"},
+  "w166921727": {"style": "shed", "roof": "gable", "roof_color": "#6f7a76", "wall_color": "#c0b9a8"},
+  "w431570915": {"arch": "office", "style": "ribbon", "levels": 2, "wall_color": "#c8c1b0"},
+  "m2296423729": {"arch": "office", "style": "ribbon", "levels": 4, "wall_color": "#c9c2b2"},
+  "m2284423779": {"arch": "utility", "style": "shed", "roof": "gable", "roof_color": "#7a736a", "wall_color": "#b8b1a2"}
+}

@@ -1,0 +1,18 @@
+{
+  "w651724646": {"style": "garage"},
+  "w651724632": {"style": "shed"},
+  "w651724645": {"style": "garage"},
+  "w651724644": {"style": "shed", "wall_color": "#8a5f43"},
+  "w651724636": {"style": "garage"},
+  "w651724635": {"style": "hall", "roof": "gable", "roof_color": "#7d7466"},
+  "w651724631": {"style": "hall", "roof": "flat"},
+  "w651724637": {"style": "shed"},
+  "w651724630": {"style": "garage"},
+  "w651724628": {"style": "shed"},
+  "w651724643": {"style": "hall", "roof": "gable"},
+  "w651724642": {"style": "hall", "roof": "flat", "roof_color": "#909595"},
+  "w651724602": {"style": "garage"},
+  "w651724603": {"style": "hall", "roof": "gable", "roof_color": "#84705a"},
+  "w651724647": {"shops": true, "accent": "#31588c"},
+  "w651724629": {"shops": true}
+}

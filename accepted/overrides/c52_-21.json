@@ -1,0 +1,39 @@
+{
+    "m2875014287": {
+        "arch": "utility",
+        "style": "garage",
+        "wall_color": "#b5b0a4"
+    },
+    "m2878414289": {
+        "arch": "utility",
+        "style": "garage",
+        "wall_color": "#ada89c"
+    },
+    "m2875714290": {
+        "arch": "utility",
+        "style": "garage",
+        "wall_color": "#b8b3a6"
+    },
+    "m2874414298": {
+        "arch": "utility",
+        "style": "garage",
+        "wall_color": "#b1aca0"
+    },
+    "m2879914300": {
+        "arch": "house",
+        "wall_color": "#d3c4a4",
+        "roof": "gabled",
+        "roof_color": "#8f5a44",
+        "window": "white"
+    },
+    "m2876614313": {
+        "arch": "office",
+        "wall_color": "#c9c1af",
+        "wall_color2": "#9a968c"
+    },
+    "m2874014322": {
+        "arch": "utility",
+        "style": "shed",
+        "wall_color": "#a8a294"
+    }
+}

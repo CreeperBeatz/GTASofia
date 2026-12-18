@@ -1,0 +1,7 @@
+{
+  "r8848965": {"wall_color": "#d6d6ce"},
+  "w166110396": {"wall_color": "#d2d6d2", "accent": "#8a2f2f"},
+  "w224198204": {"shops": true, "wall_color": "#d5cfc0"},
+  "w258688739": {"arch": "house", "wall_color": "#e3dcc8", "roof": "gabled", "roof_color": "#a0523d"},
+  "m2684718101": {"wall_color": "#c9c7bd", "roof": "flat", "roof_color": "#918f88"}
+}

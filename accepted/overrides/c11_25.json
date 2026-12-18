@@ -1,0 +1,8 @@
+{
+  "w167325316": {"insulated": 0.2, "wall_color": "#b5b5b0", "window": "white", "balcony": "mixed"},
+  "w167325314": {"insulated": 0.35, "wall_color": "#c2bcae", "window": "brown", "balcony": "glazed"},
+  "w167325315": {"insulated": 0.5, "wall_color": "#c8bda6", "style": "painted", "window": "white", "balcony": "open"},
+  "w315990255": {"arch": "utility", "style": "garage"},
+  "w540519278": {"style": "ribbon", "shops": true},
+  "w539742479": {"style": "mall", "wall_color": "#d6d2c6", "accent": "#9c6b4a"}
+}

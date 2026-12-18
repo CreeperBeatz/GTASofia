@@ -1,0 +1,13 @@
+{
+  "w167327051": {"wall_color": "#c9bfa8", "wall_color2": "#bfb59e", "balcony": "mixed", "window": "white"},
+  "w167327052": {"wall_color": "#c7a99a", "balcony": "open", "window": "brown"},
+  "w167327053": {"wall_color": "#b9b7ad", "balcony": "glazed", "window": "white"},
+  "w167327054": {"wall_color": "#d3ccbc", "balcony": "mixed", "window": "white", "insulated": 0.8},
+  "w167327055": {"wall_color": "#cfc4ae", "balcony": "open", "window": "white", "insulated": 0.3},
+  "w468559611": {"shops": true, "wall_color": "#c9c2b2"},
+  "w468559617": {"shops": true},
+  "w468559619": {"shops": true, "wall_color": "#c4bda9"},
+  "w1458015619": {"shops": true},
+  "w167326480": {"style": "ribbon", "wall_color": "#cfc8b8", "sign": "Амстердам 11"},
+  "w468559597": {"style": "ribbon", "wall_color": "#c9c4b8"}
+}

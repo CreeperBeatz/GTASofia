@@ -1,0 +1,5 @@
+{
+  "w166929257": {"arch": "panel", "wall_color": "#c2bcaa", "balcony": "mixed", "window": "brown", "insulated": 0.35, "style": "painted"},
+  "m2122123975": {"arch": "house", "wall_color": "#d8d0bc", "roof": "gabled", "roof_color": "#93503a"},
+  "m2128823976": {"arch": "house", "wall_color": "#cfc6ae", "roof": "hipped", "roof_color": "#8d4632"}
+}

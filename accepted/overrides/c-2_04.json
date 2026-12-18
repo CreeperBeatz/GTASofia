@@ -1,0 +1,20 @@
+{
+  "w167324398": {"arch": "panel", "wall_color": "#b9b4a6", "wall_color2": "#a9a496", "balcony": "glazed", "insulated": 0.2, "window": "brown", "roof": "flat"},
+  "w167325124": {"arch": "panel", "wall_color": "#c6c0b0", "wall_color2": "#b5af9f", "balcony": "mixed", "insulated": 0.45, "window": "white", "roof": "flat"},
+  "w167325431": {"arch": "panel", "wall_color": "#b3ab9c", "wall_color2": "#c9c2b0", "balcony": "glazed", "insulated": 0.1, "window": "dark", "roof": "flat"},
+  "w167325616": {"arch": "panel", "wall_color": "#c9c2b0", "wall_color2": "#b8b0a0", "balcony": "mixed", "insulated": 0.0, "window": "dark", "roof": "flat", "style": "bare"},
+  "w167326269": {"arch": "panel", "wall_color": "#c2bca8", "wall_color2": "#b0aa98", "balcony": "glazed", "insulated": 0.55, "window": "brown", "roof": "flat"},
+  "w167325223": {"arch": "panel", "wall_color": "#b8b2a2", "wall_color2": "#c8c2b2", "balcony": "mixed", "insulated": 0.3, "window": "white", "roof": "flat"},
+  "w167325159": {"arch": "panel", "wall_color": "#c4bca8", "wall_color2": "#aca494", "accent": "#b06f58", "balcony": "mixed", "shops": true, "insulated": 0.35, "window": "brown", "roof": "flat"},
+  "w518864401": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "roof_color": "#9a4f3a", "window": "white"},
+  "w518864400": {"arch": "house", "wall_color": "#d9c9a8", "roof": "hipped", "roof_color": "#a05540", "window": "brown"},
+  "w1205872457": {"arch": "house", "wall_color": "#cbb08e", "roof": "gabled", "roof_color": "#96503c", "window": "white"},
+  "w518864396": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2", "roof": "flat", "doors": true},
+  "w437504473": {"arch": "utility", "style": "garage", "wall_color": "#a8a49a", "roof": "flat", "doors": true},
+  "w437504465": {"arch": "utility", "style": "garage", "wall_color": "#bcb7aa", "roof": "flat"},
+  "w437504479": {"arch": "utility", "style": "garage", "wall_color": "#b0aca0", "roof": "flat", "doors": true},
+  "w437504464": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof": "gable", "roof_color": "#71787a"},
+  "w437504457": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a", "roof": "gable", "roof_color": "#6f7a76"},
+  "w437504483": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa", "roof": "mono", "roof_color": "#84705a"},
+  "w1205872460": {"arch": "utility", "style": "construction", "wall_color": "#b0644a"}
+}

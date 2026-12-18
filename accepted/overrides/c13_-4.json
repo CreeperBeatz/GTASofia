@@ -1,0 +1,16 @@
+{
+  "w753635329": {"roof": "flat"},
+  "w1201797506": {"roof": "flat"},
+  "w1201797510": {"roof": "flat"},
+  "w174728509": {"roof": "flat"},
+  "w753635328": {"style": "cream"},
+  "w174728500": {"arch": "brick", "style": "ochre", "roof": "flat", "window": "white"},
+  "w174734719": {"roof": "flat", "wall_color": "#e6dcc4", "window": "white"},
+  "m2093217650": {"style": "shed", "roof": "gable"},
+  "w406075528": {"style": "garage"},
+  "w406075515": {"style": "garage"},
+  "m2090517711": {"style": "garage"},
+  "w174728430": {"wall_color": "#e0cfa0", "window": "white"},
+  "w174728527": {"accent": "#7d8288"},
+  "w913967765": {"roof": "gabled", "window": "brown"}
+}

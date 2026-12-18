@@ -1,0 +1,7 @@
+{
+  "w494512321": {"style": "carport", "roof_color": "#a9adad"},
+  "w26669211": {"shops": true, "style": "pavilion", "wall_color": "#b5ab98", "accent": "#7c7464"},
+  "w425628487": {"roof": "gabled", "roof_color": "#8a4e3b", "wall_color": "#c7bda7", "window": "white"},
+  "w425628483": {"roof": "gabled", "roof_color": "#7c4737", "wall_color": "#bfb7a4", "window": "white"},
+  "w425628490": {"roof": "hipped", "roof_color": "#8b8577", "wall_color": "#cabfa9", "window": "brown"}
+}

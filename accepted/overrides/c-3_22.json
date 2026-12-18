@@ -1,0 +1,16 @@
+{
+  "w429862236": {
+    "arch": "house",
+    "levels": 2,
+    "roof": "gabled",
+    "roof_color": "#8a4a3a",
+    "wall_color": "#9e755c",
+    "window": "dark"
+  },
+  "w429862239": {
+    "style": "shed",
+    "roof": "gable",
+    "roof_color": "#6f7a76",
+    "wall_color": "#a08871"
+  }
+}

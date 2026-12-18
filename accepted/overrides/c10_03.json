@@ -1,0 +1,7 @@
+{
+  "w313320293": {"arch": "tower", "wall_color": "#a3968a", "wall_color2": "#8d8172", "balcony": "glazed", "window": "dark", "shops": true},
+  "w283398265": {"arch": "tower", "wall_color": "#c6b699", "balcony": "mixed", "window": "white", "shops": true},
+  "w166214678": {"arch": "office", "style": "ribbon", "wall_color": "#ddd6c6", "sign": "Кухня Лозенец"},
+  "w166217306": {"arch": "brick", "window": "white", "shops": true},
+  "w313322469": {"arch": "modern", "shops": true, "wall_color": "#d8d2c0", "wall_color2": "#8a9184", "window": "white"}
+}

@@ -1,0 +1,90 @@
+{
+ "_comment": "Centre/Oborishte SE east: the Yanko Sakuzov boulevard row gets flat roofs + muted plaster + shops at the pavement; the LDS meetinghouse must not get an Orthodox dome (house archetype, plain cream); one panel-classified 1930s block back to brick; the 1960-70s rows along Asen Zlatarov get their era greys.",
+ "w344885250": {
+  "wall_color": "#e2c98a",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344885248": {
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344885238": {
+  "wall_color": "#e6dcc4",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344885240": {
+  "wall_color": "#cfc9bc",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w438657266": {
+  "wall_color": "#b9c2b0",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w344885253": {
+  "wall_color": "#e0cfa0",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w344885246": {
+  "arch": "brick",
+  "wall_color": "#e2c98a",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344885242": {
+  "wall_color": "#aeaba2",
+  "roof": "flat",
+  "balcony": "mixed",
+  "insulated": 0.3,
+  "shops": true
+ },
+ "w303662961": {
+  "arch": "brick",
+  "wall_color": "#e6dcc4",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w303662964": {
+  "wall_color": "#e2c98a",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w303662966": {
+  "arch": "brick",
+  "wall_color": "#cfc9bc",
+  "balcony": "mixed"
+ },
+ "w303662971": {
+  "arch": "brick",
+  "wall_color": "#ece6d6",
+  "roof": "flat",
+  "balcony": "none",
+  "window": "dark"
+ },
+ "w301689435": {
+  "wall_color": "#b7c7a8",
+  "balcony": "mixed"
+ },
+ "w301689434": {
+  "wall_color": "#aeaba2",
+  "balcony": "mixed",
+  "insulated": 0.3
+ },
+ "w303662962": {
+  "wall_color": "#e0d5b8",
+  "roof": "hipped"
+ },
+ "w303662968": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled"
+ }
+}

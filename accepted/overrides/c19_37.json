@@ -1,0 +1,11 @@
+{
+  "w166927157": {"style": "market", "wall_color": "#cfc8b8", "accent": "#8a8578", "shops": true},
+  "w438211137": {"style": "ribbon", "wall_color": "#c2c3bd", "accent": "#7a8894"},
+  "w438211135": {"wall_color": "#d9cbb0", "shops": true},
+  "w438211133": {"wall_color": "#c9c2b2", "shops": true},
+  "m2204425826": {"wall_color": "#b9b5aa", "shops": true},
+  "w438211098": {"style": "eat", "wall_color": "#d9bd7c"},
+  "w438211033": {"wall_color": "#e0d5b8", "roof_color": "#9a4f3a"},
+  "w438211124": {"wall_color": "#e6dcc4", "roof_color": "#8c4636"},
+  "w438211120": {"wall_color": "#d8ad7e"}
+}

@@ -1,0 +1,31 @@
+{
+  "_comment": "old Serdika outskirts: 1956-58 garden houses on Mladezhka Iskra / Osvobozhdenie, 1930s brick rows on Samodivsko izvorche, post-2000 flats by Vazkreisenie; clinic + fuel station + restaurants at the crossroads",
+
+  "w167325078": {"arch": "public", "wall_color": "#e2e5e0", "accent": "#7d8a94"},
+  "w167324979": {"arch": "office", "style": "ribbon", "wall_color": "#ccd1d2"},
+
+  "w371794420": {"shops": true, "style": "eat"},
+  "w371794422": {"arch": "retail", "style": "eat", "shops": true},
+  "w371794427": {"arch": "retail", "style": "eat", "shops": true},
+
+  "w371794424": {"arch": "house", "wall_color": "#e7e0d0", "roof": "hipped", "window": "white"},
+  "w371794421": {"arch": "house", "wall_color": "#d9c9a6", "roof": "gabled", "window": "brown"},
+  "w371794423": {"arch": "house", "wall_color": "#cbb491", "window": "white"},
+  "w371794418": {"arch": "house", "wall_color": "#e3d9c4", "roof": "gabled"},
+  "w371794425": {"arch": "house", "wall_color": "#d6c3ab", "window": "brown"},
+  "w371795323": {"arch": "house", "wall_color": "#e8e1d1", "window": "white"},
+  "w371795284": {"arch": "house", "wall_color": "#c9b391", "roof": "hipped"},
+
+  "w371794415": {"arch": "house", "wall_color": "#e0d3b8", "window": "white"},
+  "w371794426": {"arch": "house", "wall_color": "#d8ccb4", "roof": "hipped"},
+
+  "w371794416": {"arch": "house", "wall_color": "#e6dcc6", "window": "white"},
+  "w371795327": {"arch": "house", "wall_color": "#cfbfa2", "window": "brown"},
+  "w371795306": {"arch": "house", "wall_color": "#e2d8c2", "window": "white"},
+
+  "w391467061": {"arch": "house", "wall_color": "#e9e2d2", "roof": "gabled"},
+  "w391467066": {"arch": "brick", "wall_color": "#d8c8a8", "roof": "flat", "window": "white"},
+  "w391467071": {"arch": "brick", "wall_color": "#cbb08a", "roof": "flat", "window": "brown"},
+  "w391467063": {"arch": "modern", "wall_color": "#e8e2d4", "accent": "#b0563c", "balcony": "mixed"},
+  "w391467056": {"arch": "brick", "wall_color": "#d09078", "accent": "#e6d9bc", "window": "white"}
+}

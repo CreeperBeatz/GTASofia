@@ -1,0 +1,6 @@
+{
+  "m12": {"arch": "utility", "style": "shed", "wall_color": "#7c6a54", "roof_color": "#6f7a76"},
+  "m13": {"style": "hall", "wall_color": "#b3aea2", "roof_color": "#7d7466", "roof": "gable"},
+  "m248": {"style": "shed", "wall_color": "#6e7d84", "roof_color": "#5f6a6e"},
+  "w312245600": {"style": "hall", "wall_color": "#bcb7aa", "roof_color": "#5f6a6e", "roof": "gable"}
+}

@@ -1,0 +1,15 @@
+{
+  "w332205628": {
+    "style": "hall",
+    "wall_color": "#a9a79d",
+    "roof_color": "#8b8d87",
+    "roof": "flat",
+    "doors": true
+  },
+  "m1842317085": {
+    "wall_color": "#d6cdb9",
+    "roof_color": "#9a4f3a",
+    "window": "brown",
+    "roof": "gabled"
+  }
+}

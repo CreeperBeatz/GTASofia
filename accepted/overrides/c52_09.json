@@ -1,0 +1,18 @@
+{
+  "w167326940": {
+    "arch": "utility",
+    "style": "hall",
+    "wall_color": "#c3c6c4",
+    "roof_color": "#82888b"
+  },
+  "w306132247": {
+    "arch": "office",
+    "style": "ribbon",
+    "wall_color": "#cfc6ad"
+  },
+  "w1239899018": {
+    "arch": "retail",
+    "wall_color": "#d9d2c0",
+    "shops": true
+  }
+}

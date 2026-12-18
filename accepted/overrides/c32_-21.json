@@ -1,0 +1,7 @@
+{
+ "w392355178": {"arch": "house", "wall_color": "#e0cfa0", "window": "brown", "roof": "gabled"},
+ "w172249314": {"arch": "house", "wall_color": "#ece6d6", "roof": "hipped", "window": "white"},
+ "w172249317": {"arch": "house", "wall_color": "#e6dcc4", "window": "white"},
+ "w392355181": {"arch": "utility", "style": "construction"},
+ "w392355168": {"arch": "utility", "style": "shed"}
+}

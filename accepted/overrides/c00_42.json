@@ -1,0 +1,29 @@
+{
+  "_comment": "Obelya-1 old village, cell c00_42. Defaults are already right for most houses; these hints break up the two long identical rows along 25-ta street and settle the two shops. All colours are muted village plaster tones.",
+
+  "w546687452": {"shops": true},
+  "w547326781": {"shops": true},
+
+  "w424260546": {"wall_color": "#ddd3bd", "window": "brown"},
+  "w424260551": {"wall_color": "#c8ccc3"},
+  "w424260553": {"wall_color": "#e0d6c0", "window": "white"},
+  "w424260556": {"wall_color": "#d3c6ad", "roof_color": "#96584a"},
+  "w424260562": {"window": "dark"},
+  "w546687438": {"wall_color": "#cbb894"},
+
+  "w546687393": {"wall_color": "#d9cdb4"},
+  "w546687471": {"wall_color": "#c6c9c6", "window": "dark"},
+  "w546687454": {"wall_color": "#d6c8ae"},
+
+  "w546687406": {"wall_color": "#e4dcc8"},
+  "w546687387": {"wall_color": "#d8c9a4", "window": "brown"},
+  "w546687409": {"wall_color": "#cfc4ae"},
+  "w546687399": {"wall_color": "#e0d2b2"},
+  "w546687420": {"wall_color": "#d9cfba"},
+  "w546687447": {"wall_color": "#e6ddca"},
+  "w546687461": {"window": "brown"},
+  "w546687476": {"wall_color": "#dccfae"},
+  "w546687372": {"wall_color": "#d2c5a8"},
+  "w546687374": {"window": "white"},
+  "w546687445": {"wall_color": "#e2d8c2"}
+}

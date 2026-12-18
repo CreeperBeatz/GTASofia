@@ -1,0 +1,18 @@
+{
+  "w166111592": {
+    "arch": "tower",
+    "style": "bare",
+    "wall_color": "#9a8f7e",
+    "insulated": 0.25,
+    "balcony": "mixed",
+    "window": "brown"
+  },
+  "w166111594": {
+    "arch": "tower",
+    "style": "bare",
+    "wall_color": "#8f8474",
+    "insulated": 0.35,
+    "balcony": "glazed",
+    "window": "dark"
+  }
+}

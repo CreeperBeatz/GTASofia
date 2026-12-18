@@ -1,0 +1,7 @@
+{
+  "w146815966": {"wall_color": "#bfb9ab", "insulated": 0.2},
+  "w147855296": {"wall_color": "#b7b2a6", "insulated": 0},
+  "w147855289": {"wall_color": "#c5beb3", "insulated": 0.3, "window": "brown"},
+  "w147855287": {"wall_color": "#b7b2a6", "insulated": 0.15, "shops": true},
+  "w780108289": {"style": "eat"}
+}

@@ -1,0 +1,12 @@
+{
+  "w45544447": {"arch": "tower", "wall_color": "#b2aea4", "balcony": "mixed", "window": "dark", "insulated": 0.2},
+  "w495962997": {"arch": "utility", "style": "substation"},
+  "w1505630537": {"arch": "utility", "style": "garage", "wall_color": "#b0aca2"},
+  "w1505630538": {"arch": "utility", "style": "garage", "wall_color": "#b5b1a6"},
+  "w1505630539": {"arch": "utility", "style": "garage", "wall_color": "#aaa69c"},
+  "w1505630540": {"arch": "utility", "style": "garage", "wall_color": "#b3afa4"},
+  "w1343499351": {"arch": "office", "style": "curtain", "sign": "Ред Епъл"},
+  "w303554470": {"arch": "house", "wall_color": "#ded5bf", "roof": "gabled", "roof_color": "#9a4f3a"},
+  "w166217854": {"arch": "tower", "wall_color": "#b9b2a4", "balcony": "glazed", "window": "brown", "insulated": 0.3},
+  "w166219079": {"arch": "panel", "wall_color": "#c6bda9", "balcony": "mixed", "window": "brown", "insulated": 0.35}
+}

@@ -1,0 +1,4 @@
+{
+  "w16298965": {"arch": "brick", "wall_color": "#c99a80", "wall_color2": "#e8e2d2", "roof": "hipped", "roof_color": "#8c4636", "balcony": "open", "window": "white", "shops": true, "style": "salmon plaster, corner shop"},
+  "w167326818": {"arch": "retail", "style": "eat", "wall_color": "#d6c8ad", "roof": "flat", "shops": true}
+}

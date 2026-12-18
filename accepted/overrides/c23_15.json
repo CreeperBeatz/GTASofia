@@ -1,0 +1,42 @@
+{
+  "_comment": "c23_15: old central Sofia (Centre/Triaditsa). Mostly 1912-1955 masonry apartment blocks in sun-faded plaster over the Rakovski / Gladstone / Han Krum / Strumica streets, shops on the ground floor along Georgi S. Rakovski and Gladstone; a few 1966-69 and post-1995 buildings. Colours muted, rows varied so no two neighbours match.",
+
+  "w289864617": {"arch": "office", "style": "ribbon", "wall_color": "#c9c2b0", "window": "dark"},
+  "w289864624": {"wall_color": "#e0d5b8", "balcony": "mixed", "window": "white"},
+  "w289864618": {"wall_color": "#d7b6ad", "roof": "gabled", "window": "white"},
+  "w296767797": {"wall_color": "#dcc98f", "window": "white"},
+  "w296767794": {"wall_color": "#cfc6b1", "window": "brown"},
+  "w296769879": {"wall_color": "#c2c3bd", "insulated": 0.35, "window": "white"},
+  "w296769872": {"wall_color": "#e0d5b8", "window": "brown"},
+  "w296767798": {"wall_color": "#d3b87f", "balcony": "mixed"},
+  "w296765814": {"wall_color": "#c8bca6", "insulated": 0.2},
+  "w296763208": {"wall_color": "#e4ded2", "balcony": "mixed", "window": "white"},
+
+  "w289941689": {"wall_color": "#e6dcc4", "roof": "gabled", "window": "brown", "balcony": "open"},
+  "w289942284": {"wall_color": "#d7b6ad", "roof": "hipped"},
+  "w289942282": {"wall_color": "#e4ded2"},
+  "w296763211": {"wall_color": "#dcc98f", "window": "white"},
+  "w296763206": {"wall_color": "#d3b87f", "balcony": "open"},
+  "w289941696": {"arch": "brick", "wall_color": "#b7ab94", "balcony": "none", "window": "dark"},
+  "w289942285": {"wall_color": "#d8cdb4"},
+  "w166212876": {"arch": "house", "wall_color": "#e4ded2", "roof": "gabled", "window": "brown"},
+
+  "w296763209": {"wall_color": "#c2c3bd"},
+  "w296763204": {"wall_color": "#d7b6ad"},
+  "w296767793": {"wall_color": "#e0d5b8", "window": "white"},
+  "w296769880": {"wall_color": "#e4ded2"},
+  "w296769869": {"wall_color": "#dcc98f", "roof": "gabled"},
+  "w296768251": {"wall_color": "#d7b6ad"},
+  "w296768242": {"wall_color": "#e6dcc4"},
+  "w296767795": {"wall_color": "#aeaba2"},
+  "w65170732": {"wall_color": "#c2c3bd", "window": "brown"},
+  "w65170717": {"wall_color": "#c99a80"},
+
+  "w65170729": {"wall_color": "#d3b87f"},
+  "w65170733": {"wall_color": "#e0d5b8"},
+
+  "w296763213": {"wall_color": "#cfc6b1", "window": "white"},
+  "w289864614": {"wall_color": "#dcc98f"},
+  "w289864619": {"wall_color": "#d7b6ad", "roof": "gabled"},
+  "w289864623": {"wall_color": "#b9c2b0"}
+}

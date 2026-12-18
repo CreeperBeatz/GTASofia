@@ -1,0 +1,15 @@
+{
+  "w166219207": {"insulated": 0.25, "balcony": "mixed"},
+  "w166219205": {"insulated": 0.3, "balcony": "mixed"},
+  "w166219209": {"insulated": 0.55, "balcony": "glazed"},
+  "w166216218": {"insulated": 0.15, "balcony": "open", "style": "bare"},
+  "w166219170": {"shops": false, "balcony": "glazed", "style": "bare"},
+  "w166218062": {"window": "dark"},
+  "w303550720": {"window": "dark"},
+  "w166217954": {"insulated": 0.4, "balcony": "glazed"},
+  "w1324235418": {"insulated": 0.2},
+  "w681488121": {"style": "kiosk"},
+  "w166217889": {"style": "ribbon"},
+  "w1551342406": {"style": "ribbon"},
+  "w303546740": {"style": "stone"}
+}

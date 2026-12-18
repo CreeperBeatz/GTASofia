@@ -1,0 +1,20 @@
+{
+  "w111605485": {
+    "wall_color": "#d8a37c",
+    "accent": "#efe4cc",
+    "roof_color": "#9a4f3a"
+  },
+  "w111605501": {
+    "style": "ribbon",
+    "wall_color": "#d3d5cd",
+    "shops": false
+  },
+  "w111605525": {
+    "wall_color": "#d5cebd"
+  },
+  "w106700298": {
+    "style": "ribbon",
+    "wall_color": "#c8c2b0",
+    "roof_color": "#a5a096"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "_comment": "c43_11: the 1980 EPKS estate along Slartitska (blocks 19-22, 46, 46A). Vary the panel colours: some bare aggregate, some patchwork-insulated, two renovated; loggias mixed/glazed.",
+  "w166205056": {"wall_color": "#b6ad9d", "balcony": "mixed", "window": "white", "insulated": 0.1},
+  "w166205083": {"wall_color": "#c5bcaa", "balcony": "mixed", "window": "brown", "insulated": 0.35},
+  "w166205142": {"wall_color": "#aaa192", "balcony": "glazed", "window": "white", "insulated": 0.0},
+  "w166205184": {"wall_color": "#c9c2b2", "insulated": 0.6, "window": "white", "balcony": "mixed"},
+  "w166205605": {"wall_color": "#bfb6a6", "balcony": "mixed", "window": "brown", "insulated": 0.15},
+  "w166205593": {"wall_color": "#c8c1b1", "wall_color2": "#8a94a0", "balcony": "glazed", "window": "white", "insulated": 0.25}
+}

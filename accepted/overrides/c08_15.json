@@ -1,0 +1,8 @@
+{
+  "_comment": "Workshops and garages by the canal, old village houses turned into workshops: tall one-floor plaster houses with tile roofs, a market row of shops, concrete garage and warehouse sheds.",
+  "w392868346": {"arch": "house", "wall_color": "#e8d9b8", "roof": "gabled", "window": "brown"},
+  "w392868344": {"arch": "house", "wall_color": "#d9c9a8", "roof": "hipped", "window": "white"},
+  "w392868328": {"arch": "retail", "wall_color": "#cbc9bc"},
+  "w167324831": {"arch": "utility", "style": "garage"},
+  "w392868334": {"arch": "utility", "style": "hall"}
+}

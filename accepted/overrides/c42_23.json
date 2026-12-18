@@ -1,0 +1,21 @@
+{
+  "w166931056": {"arch": "panel", "wall_color": "#c3bcac", "wall_color2": "#b8b1a1", "balcony": "mixed", "window": "brown", "insulated": 0.35, "roof": "flat", "style": " Suhata reka slab 1974, big panels, half of the loggias glazed"},
+  "w166931057": {"arch": "panel", "wall_color": "#cbc4b4", "wall_color2": "#c0b9a9", "balcony": "mixed", "window": "dark", "insulated": 0.15, "roof": "flat", "style": " Suhata reka slab 1974, painted beige, few patches"},
+  "w166931148": {"arch": "panel", "wall_color": "#b9b3a5", "wall_color2": "#ada799", "balcony": "mixed", "window": "brown", "insulated": 0.5, "roof": "flat", "style": "1969 slab, renovated flats in patches"},
+  "w166931171": {"arch": "panel", "wall_color": "#c6bfae", "wall_color2": "#bcb5a4", "balcony": "open", "window": "white", "insulated": 0.2, "roof": "flat", "style": "1969 slab, open balconies"},
+  "w166931205": {"arch": "panel", "wall_color": "#c0b9a9", "wall_color2": "#b6afa0", "balcony": "mixed", "window": "dark", "insulated": 0.4, "roof": "flat", "style": "1970 slab by the river"},
+  "w166931201": {"arch": "tower", "wall_color": "#b5afa2", "wall_color2": "#aaa498", "balcony": "glazed", "window": "dark", "insulated": 0.1, "roof": "flat", "style": "14-floor point block 1975 by Vitinya"},
+  "w253223456": {"arch": "retail", "shops": true, "wall_color": "#d6d2c6", "roof": "flat", "window": "dark", "style": "small food shop on the block corner"},
+  "w253223433": {"arch": "house", "wall_color": "#ddc9a0", "roof": "gabled", "window": "white", "style": "1952 villa, ochre plaster"},
+  "w178267329": {"arch": "house", "wall_color": "#d8ccb0", "roof": "hipped", "window": "white", "style": "1968 house on Letostruy"},
+  "w178267399": {"arch": "house", "wall_color": "#e2d8c0", "roof": "hipped", "window": "white", "style": "1954 single-storey house"},
+  "w253223457": {"arch": "house", "wall_color": "#ccd0bc", "roof": "gabled", "window": "brown", "style": "old house no. 98, pale green-grey plaster"},
+  "w301549212": {"arch": "house", "wall_color": "#e3d2a8", "roof": "gabled", "window": "white", "style": "1951 house"},
+  "w448576232": {"arch": "house", "wall_color": "#d9bc92", "roof": "hipped", "window": "white", "style": "two-storey house, warm plaster"},
+  "w301549214": {"arch": "house", "wall_color": "#d5c9ae", "roof": "gabled", "window": "white", "style": "house on Vitinya"},
+  "w178267398": {"arch": "house", "wall_color": "#ded4ba", "roof": "gabled", "window": "brown", "style": "house by Drushlyavitsa"},
+  "w448576228": {"arch": "house", "wall_color": "#d9d0b6", "roof": "hipped", "window": "white", "style": "small house"},
+  "w301549213": {"arch": "house", "wall_color": "#e0d2ae", "roof": "gabled", "window": "white", "style": "small house"},
+  "w407068822": {"arch": "utility", "wall_color": "#b7b3a8", "roof": "flat", "style": "yard shed"},
+  "w448576223": {"arch": "utility", "wall_color": "#b2aea3", "roof": "flat", "style": "garage / shed"}
+}

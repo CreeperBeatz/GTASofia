@@ -1,0 +1,12 @@
+"""Packs the impostor views: kit_impatlas.py VIEWDIR OUTDIR CW CH  -> impostors.webp (albedo, alpha), impostors_n.webp, impostors.json"""
+import sys, json, glob, os, numpy as np; from PIL import Image; from scipy import ndimage as nd
+vd, out, cw, ch = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]); L = sorted(glob.glob(vd + "/*.json")); W = 4096; per = W // cw; n = len(L) * 16; H = 2048 if -(-n // per) * ch <= 2048 else 4096; A = np.zeros((H, W, 4), "u1"); N = np.full((H, W, 3), 128, "u1"); N[..., 2] = 255; J = {}; k = 0; GAIN = np.array([1.17, 1.14, 1.15])      # measured with kit_treecmp.py: the picture of a crown is darker than the crown, light does not scatter in it
+for f in L:
+    name = os.path.basename(f)[:-5]; I = json.load(open(f)); it = dict(w=round(I["side"]["w"], 3), h=round(I["side"]["h"], 3), z=round(I["side"]["z"], 3), topw=round(I["top"]["w"], 3), toph=round(I["top"]["h"], 3), topz=round(I["top"]["z"], 3), views=[], top=[])
+    for t in "st":
+        for v in range(8):
+            D = np.load(f"{f[:-5]}_{t}{v}.px.npz"); c, nn = D["c"].astype(float), D["n"].astype(float); m = c[..., 3] > 60; i = nd.distance_transform_edt(~m, return_distances=False, return_indices=True); rgb = c[..., :3][i[0], i[1]]; nn = nn[i[0], i[1]]; nn = np.where(m[..., None], nn, nd.gaussian_filter(nn, (5, 5, 0))); rgb = np.where(m[..., None], rgb, nd.gaussian_filter(rgb, (2, 2, 0))); x, y = k % per * cw, k // per * ch
+            rgb = rgb * GAIN; A[y:y + ch, x:x + cw] = np.dstack([rgb, np.clip(c[..., 3] * 1.15, 0, 255)]).astype("u1"); N[y:y + ch, x:x + cw] = np.clip(nn + 128, 0, 255).astype("u1"); e = .5; it["views" if t == "s" else "top"].append([round((x + e) / W, 6), round((y + ch - e) / H, 6), round((x + cw - e) / W, 6), round((y + e) / H, 6)]); k += 1
+    J["trees/" + name] = it
+Image.fromarray(A, "RGBA").save(out + "/kit_impostors.webp", quality=84, alpha_quality=85, exact=True, method=5); Image.fromarray(N).save(out + "/kit_impostors_n.webp", quality=72, method=5)
+json.dump(dict(tex="kit_impostors.webp", normal="kit_impostors_n.webp", size=[W, H], note="rect = [u0, v0 (lower edge), u1, v1 (upper edge)], v counted from the top; normals in the picture's frame: r right, g up, b to the viewer; w h z for 'views', topw toph topz for 'top' (45 deg)", items=J), open(out + "/impostors.json", "w"), indent=0); print(len(J), "items", W, H, "rows", -(-k // per))

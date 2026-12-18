@@ -1,0 +1,6 @@
+{
+  "w167324687": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#d6cfc0"},
+  "w167323700": {"arch": "retail", "style": "block", "shops": true, "wall_color": "#cbc9bc"},
+  "w167323457": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2", "wall_color2": "#9d9a92"},
+  "w443476672": {"arch": "house", "roof": "gabled", "wall_color": "#cfc4ae"}
+}

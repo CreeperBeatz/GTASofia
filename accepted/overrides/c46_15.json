@@ -1,0 +1,143 @@
+{
+ "w473892871": {
+  "arch": "brick",
+  "roof": "flat",
+  "wall_color": "#d9cdae",
+  "window": "brown"
+ },
+ "w473892916": {
+  "arch": "modern",
+  "roof": "flat",
+  "wall_color": "#d8d4c8",
+  "wall_color2": "#b8c0c2",
+  "window": "dark"
+ },
+ "w473892908": {
+  "roof": "gabled",
+  "wall_color": "#d8c7a4"
+ },
+ "w473896885": {
+  "wall_color": "#e8dab6",
+  "roof_color": "#9c5a41"
+ },
+ "w473892872": {
+  "wall_color": "#eee3c4",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w473892920": {
+  "wall_color": "#ddcea8"
+ },
+ "w473896826": {
+  "wall_color": "#e4d7ba",
+  "window": "white"
+ },
+ "w473896843": {
+  "wall_color": "#cfc8b4"
+ },
+ "w473892956": {
+  "wall_color": "#d9c6a2"
+ },
+ "w473896868": {
+  "wall_color": "#d4c5a6"
+ },
+ "w473896866": {
+  "wall_color": "#e0d2b0"
+ },
+ "w473892941": {
+  "wall_color": "#d6c9ae"
+ },
+ "w473896862": {
+  "wall_color": "#c9c2b0"
+ },
+ "w473893013": {
+  "wall_color": "#e6dcc2",
+  "roof": "flat"
+ },
+ "w473896837": {
+  "wall_color": "#e2d6b8"
+ },
+ "w473892947": {
+  "wall_color": "#ded0b2"
+ },
+ "w473892886": {
+  "wall_color": "#e8e0cc",
+  "window": "white"
+ },
+ "w473892976": {
+  "wall_color": "#e4ded0"
+ },
+ "w473896857": {
+  "wall_color": "#e0d8c4"
+ },
+ "w473896828": {
+  "wall_color": "#e6dcc6"
+ },
+ "w473896858": {
+  "wall_color": "#cfc7b2"
+ },
+ "w473892891": {
+  "wall_color": "#e9dfc6",
+  "window": "brown"
+ },
+ "w473892870": {
+  "wall_color": "#dccfae"
+ },
+ "w473892936": {
+  "wall_color": "#e3d4b0"
+ },
+ "w473892985": {
+  "wall_color": "#d9c9a4"
+ },
+ "w473893006": {
+  "wall_color": "#e0d0ac"
+ },
+ "w473892925": {
+  "wall_color": "#d8c8a8"
+ },
+ "w473892962": {
+  "wall_color": "#e2d2ae"
+ },
+ "w473896884": {
+  "wall_color": "#e6dabb"
+ },
+ "w473896894": {
+  "wall_color": "#dccca8"
+ },
+ "w473892895": {
+  "wall_color": "#d7c7a2"
+ },
+ "w473896893": {
+  "wall_color": "#e0d6ba"
+ },
+ "w473896891": {
+  "wall_color": "#d9cba6"
+ },
+ "w473896863": {
+  "wall_color": "#d4c6a8"
+ },
+ "w473892986": {
+  "wall_color": "#e4d8b8"
+ },
+ "w473892935": {
+  "wall_color": "#ddcea9"
+ },
+ "w473892992": {
+  "wall_color": "#e2d4b2"
+ },
+ "w473892937": {
+  "wall_color": "#d8c9a6"
+ },
+ "w473892921": {
+  "wall_color": "#e0d2b0"
+ },
+ "w473892923": {
+  "wall_color": "#d9caa8"
+ },
+ "w473892926": {
+  "wall_color": "#e4d6b4"
+ },
+ "w473896864": {
+  "wall_color": "#ded2b4"
+ }
+}

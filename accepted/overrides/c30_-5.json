@@ -1,0 +1,18 @@
+{
+  "w794840299": {"arch": "brick", "wall_color": "#cf9d86", "wall_color2": "#e8e2d2", "roof": "flat", "balcony": "mixed", "window": "white", "insulated": 0.3},
+  "w226081807": {"arch": "retail", "shops": true, "wall_color": "#d9d2c3", "roof": "flat", "window": "dark"},
+  "w166110040": {"arch": "modern", "shops": true, "wall_color": "#e6dfcd", "accent": "#84878a", "balcony": "mixed", "window": "brown"},
+  "w1135224897": {"arch": "brick", "wall_color": "#d7b6ad", "roof": "flat", "balcony": "open", "window": "white"},
+  "w166109939": {"arch": "modern", "shops": true, "wall_color": "#e2d8c8", "accent": "#a85a44", "balcony": "mixed", "window": "white"},
+  "w1473070051": {"arch": "brick", "wall_color": "#d3b87f", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1473070052": {"arch": "brick", "wall_color": "#c9b896", "roof": "flat", "balcony": "mixed", "window": "brown"},
+  "w166110773": {"arch": "brick", "wall_color": "#b9c4ae", "roof": "flat", "balcony": "open", "window": "white"},
+  "w166110439": {"arch": "brick", "shops": true, "wall_color": "#dcc98f", "wall_color2": "#e8e2d2", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1473079093": {"arch": "retail", "shops": true, "wall_color": "#e4d5b6", "roof": "flat", "window": "dark"},
+  "w77731480": {"arch": "modern", "shops": true, "wall_color": "#e0d5b8", "accent": "#93a08e", "balcony": "mixed", "window": "white"},
+  "w1473070053": {"arch": "brick", "shops": true, "wall_color": "#e0cfa0", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1473079094": {"arch": "retail", "shops": true, "wall_color": "#d8ad7e", "roof": "flat", "window": "dark"},
+  "w166110352": {"arch": "modern", "shops": true, "wall_color": "#ece9e1", "accent": "#b5825a", "balcony": "glazed", "window": "brown"},
+  "w226079884": {"arch": "modern", "shops": true, "wall_color": "#d9d2c3", "accent": "#8c8f92", "balcony": "mixed", "window": "white"},
+  "w794840301": {"arch": "brick", "wall_color": "#d8ad7e", "wall_color2": "#e8e2d2", "roof": "flat", "balcony": "open", "window": "white"}
+}

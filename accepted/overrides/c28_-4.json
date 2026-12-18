@@ -1,0 +1,10 @@
+{
+  "w260076706": {"style": "ribbon", "wall_color": "#cfc8b8", "window": "dark"},
+  "w1071261000": {"shops": true},
+  "w360069703": {"shops": true},
+  "w450022965": {"shops": true},
+  "w461225676": {"roof": "flat", "wall_color": "#a3a099"},
+  "w461225664": {"roof": "flat", "wall_color": "#9b988f"},
+  "w819777465": {"balcony": "open"},
+  "w819777466": {"balcony": "mixed"}
+}

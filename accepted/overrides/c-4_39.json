@@ -1,0 +1,7 @@
+{
+  "w166921327": {"arch": "utility", "style": "hall", "wall_colors": ["#b3aea2", "#aba69a"]},
+  "w318153413": {"arch": "utility", "style": "hall", "wall_colors": ["#bfb9ab", "#b7b1a3"]},
+  "w26669447": {"arch": "utility", "style": "shed", "wall_colors": ["#b5a994"]},
+  "w1240856265": {"arch": "house", "wall_color": "#d0c3a4", "roof": "gabled", "roof_color": "#96493a", "window": "white"},
+  "w1240856266": {"arch": "house", "wall_color": "#c9b896", "roof": "gabled", "roof_color": "#8d4634", "window": "brown", "levels": 2}
+}

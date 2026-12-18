@@ -1,0 +1,7 @@
+{
+  "w1058968189": {"arch": "office", "style": "curtain", "sign": "СОФАРМА БИЗНЕС ТАУЪРС"},
+  "w40843913": {"arch": "modern", "shops": true, "balcony": "glazed", "window": "brown", "wall_color": "#cfc4ae", "wall_color2": "#b0a48c"},
+  "w1548714949": {"arch": "modern", "shops": true, "balcony": "glazed", "window": "brown", "wall_color": "#c9bda6", "wall_color2": "#9d927c"},
+  "w208111951": {"arch": "public", "wall_color": "#d6d0be", "roof": "flat"},
+  "w531609570": {"arch": "utility", "style": "construction", "wall_color": "#b3aea2", "roof": "flat"}
+}

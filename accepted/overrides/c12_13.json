@@ -1,0 +1,18 @@
+{
+  "_comment": "Zh.k. Lagera: 1980s slab blocks 52-57 along the diagonal service road, two 1990s towers (59, 60) at the east end, 1970s-80s brick blocks and 2000s flats on Piers O'Mahony / Evstati Pelagonijski / Troyan prohod, old houses on Troyan prohod 12-14.",
+  "w167326006": {"arch": "panel", "wall_color": "#aeaaa0", "balcony": "mixed", "window": "brown", "insulated": 0.35},
+  "w1312119679": {"arch": "tower", "wall_color": "#c2bcae", "balcony": "mixed", "window": "dark", "shops": true},
+  "w167326016": {"arch": "panel", "wall_color": "#b7b2a6", "balcony": "glazed", "window": "brown", "insulated": 0.6},
+  "w167326058": {"arch": "tower", "wall_color": "#a9a79f", "balcony": "mixed", "window": "dark"},
+  "w312433164": {"arch": "panel", "wall_color": "#c5beb3", "balcony": "mixed", "window": "white", "shops": true, "insulated": 0.3},
+  "w312433111": {"arch": "brick", "wall_color": "#dcc98f", "accent": "#e8e2d2", "balcony": "open", "window": "white", "shops": true, "insulated": 0.2},
+  "w312433095": {"arch": "brick", "wall_color": "#c8b59a", "accent": "#e0d8c6", "balcony": "glazed", "window": "brown", "shops": true},
+  "w167326026": {"arch": "panel", "wall_color": "#b5b5b0", "balcony": "mixed", "window": "brown", "insulated": 0.4},
+  "w167324005": {"arch": "brick", "wall_color": "#d9d2c3", "accent": "#c9bfa8", "balcony": "open", "window": "white", "insulated": 0.2},
+  "w312433113": {"arch": "modern", "wall_color": "#ece9e1", "accent": "#b5523f", "balcony": "mixed", "window": "dark", "shops": true},
+  "w312433090": {"arch": "brick", "wall_color": "#cfc3a6", "accent": "#e3ddca", "balcony": "open", "window": "white", "shops": true},
+  "w167326030": {"arch": "panel", "wall_color": "#c2bcae", "balcony": "glazed", "window": "brown", "insulated": 0.5},
+  "w312433103": {"arch": "modern", "wall_color": "#e2d8c8", "accent": "#5f6468", "balcony": "glazed", "window": "dark", "shops": true},
+  "w428090662": {"arch": "brick", "wall_color": "#d6bfa0", "accent": "#e6ddc8", "balcony": "mixed", "window": "brown"},
+  "w1337350086": {"arch": "tower", "wall_color": "#b0aca2", "balcony": "glazed", "window": "dark"}
+}

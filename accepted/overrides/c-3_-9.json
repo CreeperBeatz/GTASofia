@@ -1,0 +1,129 @@
+{
+ "w483771290": {
+  "wall_color": "#c4c0b2",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w483771289": {
+  "wall_color": "#ece4d2",
+  "window": "brown"
+ },
+ "w483771275": {
+  "wall_color": "#ece4d2",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w170730440": {
+  "wall_color": "#cfc9bc",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w484364205": {
+  "wall_color": "#e8d9b8",
+  "wall_color2": "#9db28c",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w483771270": {
+  "wall_color": "#ece4d2",
+  "roof": "flat",
+  "window": "brown"
+ },
+ "w483771277": {
+  "wall_color": "#d3b49c",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w170730277": {
+  "wall_color": "#ece4d2",
+  "window": "brown"
+ },
+ "w483771283": {
+  "wall_color": "#c4c0b2",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w170730329": {
+  "wall_color": "#cbb08e",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w483771266": {
+  "wall_color": "#ece6d6",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w1458466779": {
+  "wall_color": "#e0cfa0",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w170730361": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w1458466782": {
+  "wall_color": "#d8c9a8",
+  "window": "white"
+ },
+ "w1458466781": {
+  "wall_color": "#ece4d2",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w170730289": {
+  "wall_color": "#cbb08e",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w170730284": {
+  "wall_color": "#d3b49c",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w170730360": {
+  "wall_color": "#cbb08e",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w484353540": {
+  "wall_color": "#e8d9b8"
+ },
+ "w1458466780": {
+  "wall_color": "#e8d9b8",
+  "window": "white"
+ },
+ "w484353544": {
+  "wall_color": "#e6dcc4",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w170730278": {
+  "wall_color": "#d9bd7c",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w170730354": {
+  "roof_color": "#9a4f3a",
+  "accent2": "#5d9484"
+ },
+ "w484364163": {
+  "wall_color": "#e8d9b8",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w170730309": {
+  "wall_color": "#d9bd7c",
+  "window": "white"
+ },
+ "w170730407": {
+  "wall_color": "#e6dcc4",
+  "window": "brown"
+ },
+ "w170718689": {
+  "wall_color": "#cfc9bc",
+  "roof": "gabled",
+  "window": "white"
+ }
+}

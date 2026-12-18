@@ -1,0 +1,18 @@
+{
+  "w166204041": {"arch": "utility", "style": "garage", "wall_color": "#b9b5aa", "roof_color": "#7d7466", "doors": true},
+  "w391985107": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2", "roof_color": "#6f7a76"},
+  "w391985064": {"arch": "utility", "style": "shed", "wall_color": "#c9c2b2", "roof_color": "#84705a"},
+  "m2703121913": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa", "roof_color": "#71787a"},
+  "m2710021898": {"style": "substation"},
+  "m2706821837": {"wall_color": "#9d9a92", "roof_color": "#7d7466"},
+  "w166204516": {"wall_color": "#a8a49a", "roof_color": "#6f7a76"},
+  "w166204549": {"wall_color": "#b0aca0", "roof_color": "#71787a"},
+  "w391985048": {"wall_color": "#a8a49a", "roof_color": "#6f7a76"},
+  "w391985080": {"wall_color": "#9d9a92", "roof_color": "#7d7466"},
+  "w391985070": {"wall_color": "#bcb7aa", "roof_color": "#84705a"},
+  "m2700621861": {"wall_color": "#c4bda9", "roof_color": "#7d7466"},
+  "w391985034": {"wall_color": "#e6dcc4"},
+  "w391985092": {"wall_color": "#d8ad7e"},
+  "w391985099": {"wall_color": "#e8d9b8"},
+  "w473889636": {"wall_color": "#e0cfa0"}
+}

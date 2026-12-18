@@ -1,0 +1,6 @@
+{
+  "r2232264": {"arch": "panel", "style": "painted", "wall_color": "#cfcabe", "wall_color2": "#b8b2a4", "window": "dark", "balcony": "none", "roof_color": "#8d8a82"},
+  "w414725037": {"arch": "panel", "style": "painted", "wall_color": "#d6d0c2", "wall_color2": "#c0baab", "window": "dark", "balcony": "none"},
+  "r6182063": {"arch": "panel", "style": "bare", "wall_color": "#c6c1b6", "wall_color2": "#b1aca1", "balcony": "open", "window": "dark", "insulated": 0.3},
+  "w414725760": {"wall_color": "#d5d2c8", "roof_color": "#8d4a38"}
+}

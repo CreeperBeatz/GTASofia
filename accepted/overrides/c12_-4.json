@@ -1,0 +1,8 @@
+{
+  "w174734730": {"wall_color": "#b1aca2", "roof_color": "#8b8a86", "roof": "flat"},
+  "w174734747": {"roof": "hipped", "window": "white"},
+  "w1075793337": {"accent": "#8b5e3c", "window": "white"},
+  "w1209127728": {"wall_color": "#e6dcc4", "window": "brown"},
+  "w174734739": {"wall_color2": "#9d968c", "window": "brown"},
+  "m2079817649": {"roof": "gabled", "window": "white"}
+}

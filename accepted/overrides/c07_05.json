@@ -1,0 +1,21 @@
+{
+  "w166216434": {"arch": "brick", "wall_color": "#d8cdb4", "window": "brown", "balcony": "mixed"},
+  "w166217116": {"arch": "brick", "wall_color": "#d7c6bd", "window": "white", "balcony": "open"},
+  "w313318118": {"arch": "brick", "wall_color": "#cfc3a6", "window": "white", "balcony": "glazed", "shops": true},
+  "w313318119": {"arch": "brick", "wall_color": "#d6bfa0", "window": "white", "balcony": "mixed", "shops": true},
+  "w313318120": {"arch": "brick", "wall_color": "#d9d2c3", "window": "white", "balcony": "mixed", "shops": true},
+  "w313318135": {"arch": "brick", "wall_color": "#bfc3bd", "window": "white", "balcony": "open", "insulated": 0.3},
+  "w313318139": {"arch": "brick", "wall_color": "#dccfa8", "window": "brown", "balcony": "mixed", "shops": true},
+  "w313318141": {"arch": "brick", "wall_color": "#c7cdd0", "window": "white", "balcony": "mixed", "shops": true},
+  "w313318143": {"arch": "brick", "wall_color": "#cdb3a0", "window": "white", "balcony": "open"},
+  "w313318151": {"arch": "brick", "wall_color": "#c8b59a", "window": "brown", "balcony": "glazed", "insulated": 0.3},
+  "w313321449": {"arch": "brick", "wall_color": "#d8cdb4", "window": "white", "balcony": "mixed", "shops": true},
+  "w313321450": {"arch": "panel", "wall_color": "#b7b2a6", "window": "white", "balcony": "mixed", "shops": true, "insulated": 0.25},
+  "w313321458": {"arch": "brick", "wall_color": "#c9c4b8", "window": "dark", "balcony": "open"},
+  "w445780990": {"arch": "brick", "wall_color": "#d5cbb6", "window": "white", "balcony": "mixed", "insulated": 0.35},
+  "w1051081206": {"arch": "brick", "wall_color": "#b9b4a9", "window": "white", "balcony": "open", "insulated": 0.3},
+  "w1150095201": {"arch": "brick", "wall_color": "#cfc3a6", "window": "brown", "balcony": "mixed", "shops": true},
+  "w1209737460": {"arch": "brick", "wall_color": "#c2bcae", "window": "white", "balcony": "glazed", "shops": true},
+  "w1238116990": {"arch": "brick", "wall_color": "#c9b896", "window": "white", "balcony": "mixed", "shops": true},
+  "w1476178346": {"arch": "brick", "wall_color": "#cfc8b8", "window": "white", "balcony": "open"}
+}

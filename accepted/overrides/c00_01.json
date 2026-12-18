@@ -1,0 +1,32 @@
+{
+  "_comment": "c00_01 Bükston north: 1990s blocks south, 1950-70s village houses on Krasna Kitka, garage/warehouse colony NW, 9-floor block 64 + park + pitch on the west",
+
+  "w166219018": {"arch": "modern", "wall_color": "#c9bfa8", "wall_color2": "#a39a89", "base": "clinker", "roof": "flat", "balcony": "mixed", "window": "brown"},
+  "w166219045": {"arch": "modern", "wall_color": "#b7bdba", "wall_color2": "#8d9491", "base": "none", "roof": "flat", "balcony": "glazed", "window": "white"},
+  "w166219036": {"arch": "brick", "wall_color": "#d2c4a6", "wall_color2": "#b0a488", "accent": "#8f8468", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w223669662": {"arch": "brick", "wall_color": "#a86048", "wall_color2": "#cfc4ae", "roof": "flat", "balcony": "glazed", "window": "white"},
+  "w166219026": {"arch": "brick", "wall_color": "#c2c1b0", "wall_color2": "#9aa096", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w1295420146": {"arch": "modern", "wall_color": "#d3c9b4", "wall_color2": "#a8a294", "roof": "flat", "balcony": "glazed", "window": "dark"},
+  "w166216863": {"arch": "modern", "wall_color": "#c6c9c4", "accent": "#7c888c", "base": "clinker", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w312999626": {"arch": "modern", "wall_color": "#cdb69b", "wall_color2": "#a5947c", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w271997558": {"arch": "modern", "wall_color": "#d0c6b0", "wall_color2": "#a89e8a", "roof": "flat", "balcony": "glazed", "window": "brown", "levels": 5},
+  "w1201195265": {"arch": "brick", "wall_color": "#c9a86a", "wall_color2": "#8f7a52", "accent": "#7d6a4e", "roof": "flat", "balcony": "open", "window": "white"},
+  "w312999621": {"arch": "brick", "wall_color": "#d3b49c", "wall_color2": "#ab9078", "roof": "flat", "balcony": "mixed", "window": "brown", "shops": true},
+  "w535020275": {"arch": "brick", "wall_color": "#b6ae9e", "wall_color2": "#948c7c", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w166219159": {"arch": "tower", "shops": true, "wall_color": "#b7b5ab", "wall_color2": "#9d9b91", "insulated": 0.3, "balcony": "mixed", "window": "white"},
+
+  "w313002251": {"arch": "house", "wall_color": "#e3ddcb", "roof": "gabled", "roof_color": "#9a4f3a", "window": "brown"},
+  "w312999613": {"arch": "house", "wall_color": "#d9d2c0", "roof": "hipped", "window": "brown"},
+  "w312999631": {"arch": "house", "wall_color": "#cbb08e", "roof": "gabled", "window": "white"},
+  "w271997563": {"arch": "house", "wall_color": "#cfc8b8", "roof": "gabled", "window": "brown"},
+  "w271997560": {"arch": "house", "wall_color": "#d6c3b0", "roof": "hipped", "window": "white"},
+
+  "w223666941": {"arch": "utility", "style": "hall", "roof": "gable", "wall_color": "#a8a49a", "roof_color": "#7d7466", "doors": true},
+  "w535020269": {"arch": "utility", "style": "hall", "roof": "mono", "wall_color": "#b0aca0", "roof_color": "#84705a"},
+  "w312999623": {"arch": "utility", "style": "garage", "wall_color": "#b3aea2"},
+  "w535020232": {"arch": "utility", "style": "garage", "wall_color": "#bcb7aa"},
+  "w535020229": {"arch": "utility", "style": "shed", "wall_color": "#9d9a92"},
+  "w1342730762": {"arch": "utility", "style": "substation", "wall_color": "#a8a49a"},
+
+  "w1030419188": {"arch": "retail", "style": "super"}
+}

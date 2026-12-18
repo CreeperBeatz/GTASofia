@@ -1,0 +1,18 @@
+{
+  "w96887941": {
+    "arch": "utility",
+    "style": "hall",
+    "roof": "gable",
+    "wall_color": "#b2ada1",
+    "roof_color": "#6f7a76",
+    "doors": true
+  },
+  "w96941098": {
+    "arch": "utility",
+    "style": "garage",
+    "roof": "flat",
+    "wall_color": "#b9b5aa",
+    "roof_color": "#7d7466",
+    "doors": true
+  }
+}

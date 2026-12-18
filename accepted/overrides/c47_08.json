@@ -1,0 +1,9 @@
+{
+  "w166203610": {"arch": "public", "wall_color": "#c7bfae", "wall_color2": "#b0a794", "roof_color": "#8e9390"},
+  "w225064486": {"arch": "retail", "shops": true, "wall_color": "#c9c3b2", "accent": "#7d6c50"},
+  "m2775920009": {"shops": true, "wall_color": "#c4bda9"},
+  "w166204104": {"style": "garage", "wall_color": "#b3aea2"},
+  "w166204255": {"style": "garage", "wall_color": "#a8a49a"},
+  "w413190414": {"style": "shed", "wall_color": "#8a7a64"},
+  "w363230369": {"wall_color": "#d9cfae"}
+}

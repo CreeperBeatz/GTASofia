@@ -1,0 +1,28 @@
+{
+  "_comment": "кв. Сердика: west = panel estate blk.7/8/9 (1971-84, glazed loggias, patchwork insulation), east = old Serdika along bul Geshov: 1930-77 plaster houses, garages, shop pavilions",
+
+  "w167326141": {"arch": "panel", "wall_color": "#b4a891", "balcony": "mixed", "insulated": 0.3, "window": "white", "style": "bare"},
+  "w167326228": {"arch": "tower", "wall_color": "#c2bbae", "balcony": "glazed", "insulated": 0.1, "window": "brown"},
+  "w231668155": {"arch": "panel", "wall_color": "#c8bda6", "balcony": "glazed", "insulated": 0.55, "window": "white"},
+
+  "w589637033": {"arch": "brick", "wall_color": "#d2b98d", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w312229353": {"arch": "office", "style": "ribbon", "wall_color": "#c7c3b6"},
+  "w312229357": {"arch": "office", "style": "hotel", "wall_color": "#c0c5c6", "shops": false},
+
+  "w871842223": {"shops": true},
+  "w626449295": {"shops": true},
+  "w626449296": {"shops": true},
+  "w312224801": {"shops": true},
+  "w312217403": {"arch": "retail", "style": "eat", "shops": true},
+  "w312217404": {"arch": "utility", "style": "hall", "wall_color": "#b3ada1"},
+
+  "w312215628": {"arch": "house", "wall_color": "#e4dbc6", "roof": "hipped", "window": "white"},
+  "w312223244": {"arch": "house", "wall_color": "#d9cdb2", "roof": "gabled", "window": "brown"},
+
+  "w312217412": {"arch": "utility", "style": "garage", "roof": "gable"},
+  "w312217402": {"arch": "utility", "style": "garage", "roof": "gable"},
+  "w427891340": {"arch": "utility", "style": "garage", "roof": "gable"},
+
+  "w167325209": {"wall_color": "#e8e2d2", "accent": "#c8763c"},
+  "w427891315": {"wall_color": "#e6e0d0", "accent": "#b0563c"}
+}

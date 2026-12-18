@@ -1,0 +1,6 @@
+{
+  "w1245876285": {"arch": "brick", "wall_color": "#c8b799", "wall_color2": "#b2a184", "roof": "flat", "roof_color": "#8a857b", "window": "brown", "shops": true, "balcony": "none", "style": "plastered-over brick U-block, pharmacy and shops on the boulevard"},
+  "w1153492341": {"arch": "panel", "wall_color": "#b8b0a0", "wall_color2": "#a89f8e", "roof": "flat", "roof_color": "#8e897e", "balcony": "mixed", "insulated": 0.3, "window": "brown", "style": "1970s panel block, mixed open and glazed balconies"},
+  "w804297017": {"arch": "modern", "shops": true, "wall_color": "#d2cdc1", "wall_color2": "#bab5a8", "roof": "flat", "roof_color": "#8a857b", "window": "dark", "style": "four-floor modern block, fitness club and shops at street level"},
+  "w992218075": {"arch": "brick", "shops": true, "wall_color": "#c6bfad", "wall_color2": "#b0a897", "roof": "flat", "roof_color": "#7c786f", "window": "brown", "style": "two-floor Avigeya commercial block, bakery and cafe under a plain fascia"}
+}

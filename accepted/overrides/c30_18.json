@@ -1,0 +1,123 @@
+{
+ "_comment": "Centre/Oborishte SE: the Yanko Sakuzov boulevard row gets flat roofs + muted plaster + shops at the pavement; quiet Marin Drinov / San Stefano rows keep their random era colours except where the data was wrong (arch) or a building needs age-appropriate grey. Villas get proper tile roofs; the park cafe gets an eat style.",
+ "w303665239": {
+  "wall_color": "#e6dcc4",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344883369": {
+  "wall_color": "#dcc98f",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w344883364": {
+  "wall_color": "#e0cfa0",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w301687738": {
+  "arch": "brick",
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344883358": {
+  "wall_color": "#cfc9bc",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344883361": {
+  "wall_color": "#e0d5b8",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344883355": {
+  "wall_color": "#b9c2b0",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344883351": {
+  "wall_color": "#e2c98a",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w344883363": {
+  "wall_color": "#e6dcc4",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w344883368": {
+  "wall_color": "#d8ad7e",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w344883366": {
+  "wall_color": "#b7c7a8",
+  "roof": "flat",
+  "balcony": "mixed",
+  "shops": true
+ },
+ "w303663005": {
+  "arch": "brick",
+  "wall_color": "#ece6d6",
+  "roof": "flat",
+  "balcony": "mixed"
+ },
+ "w303662985": {
+  "arch": "brick",
+  "wall_color": "#cfc9bc",
+  "balcony": "mixed"
+ },
+ "w344883353": {
+  "arch": "brick",
+  "wall_color": "#b9c2b0",
+  "balcony": "mixed",
+  "insulated": 0.3
+ },
+ "w303663002": {
+  "wall_color": "#aeaba2",
+  "balcony": "mixed",
+  "insulated": 0.4
+ },
+ "w453851020": {
+  "wall_color": "#dcc98f",
+  "balcony": "mixed"
+ },
+ "w303662987": {
+  "wall_color": "#e0d5b8",
+  "roof": "hipped"
+ },
+ "w303662992": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled"
+ },
+ "w303662993": {
+  "wall_color": "#e2c98a",
+  "roof": "hipped"
+ },
+ "w303663003": {
+  "wall_color": "#e0cfa0",
+  "roof": "gabled"
+ },
+ "w303662994": {
+  "wall_color": "#ece6d6",
+  "roof": "hipped"
+ },
+ "w303662989": {
+  "wall_color": "#ece6d6",
+  "roof": "hipped",
+  "window": "dark"
+ },
+ "w464705989": {
+  "style": "eat",
+  "wall_color": "#e6dcc4",
+  "roof_color": "#8c4636"
+ }
+}

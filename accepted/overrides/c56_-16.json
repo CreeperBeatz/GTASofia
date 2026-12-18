@@ -1,0 +1,19 @@
+{
+  "w317817233": {"arch": "fallback", "wall_color": "#ddd0b2", "window": "white"},
+  "w317817218": {"arch": "fallback", "wall_color": "#d7b6ad", "window": "brown"},
+  "w317817223": {"arch": "fallback", "wall_color": "#cfc6b4", "window": "white"},
+  "w317817215": {"arch": "fallback", "wall_color": "#e0d5b8", "window": "white"},
+  "w317817206": {"arch": "fallback", "wall_color": "#d3b87f", "window": "white"},
+  "w317817234": {"arch": "fallback", "wall_color": "#c9c2b2", "window": "white"},
+  "w317817230": {"arch": "fallback", "wall_color": "#ddd0b2", "window": "white"},
+  "w317817231": {"arch": "fallback", "wall_color": "#d8c9a8", "window": "brown"},
+  "w317817226": {"arch": "fallback", "wall_color": "#c9b896", "window": "white"},
+  "w317817220": {"arch": "fallback", "wall_color": "#d7b6ad", "window": "white"},
+  "w317817219": {"arch": "fallback", "wall_color": "#e0d5b8", "window": "white"},
+  "w317817235": {"arch": "fallback", "wall_color": "#c9c2b2", "window": "brown"},
+  "w317813068": {"arch": "fallback", "wall_color": "#ddd0b2", "window": "white"},
+  "w317813063": {"arch": "fallback", "wall_color": "#d3b87f", "window": "brown"},
+  "w317813058": {"arch": "fallback", "wall_color": "#cfc6b4", "window": "white"},
+  "w317813060": {"arch": "fallback", "wall_color": "#e0d5b8", "window": "white"},
+  "w167326890": {"arch": "utility", "roof": "gable", "wall_color": "#b9b4a8"}
+}

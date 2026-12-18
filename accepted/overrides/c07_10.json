@@ -1,0 +1,15 @@
+{
+  "w117089509": {"arch": "panel", "wall_color": "#b7b2a6", "wall_color2": "#a8a297", "accent": "#948f85", "balcony": "mixed", "insulated": 0.3, "window": "white", "style": "painted"},
+  "w167325452": {"arch": "panel", "wall_color": "#c2bcae", "wall_color2": "#b1aa9d", "balcony": "glazed", "insulated": 0.35, "window": "white", "style": "painted"},
+  "w117089511": {"arch": "panel", "wall_color": "#aeaaa0", "wall_color2": "#9e9a90", "balcony": "open", "insulated": 0.2, "window": "white", "style": "bare"},
+  "w167326223": {"arch": "panel", "wall_color": "#bfb9ab", "wall_color2": "#aea89a", "accent": "#9a9488", "balcony": "mixed", "insulated": 0.3, "window": "brown", "style": "painted"},
+  "w1206991538": {"arch": "panel", "wall_color": "#cfc8b8", "wall_color2": "#bdb6a6", "balcony": "mixed", "insulated": 0.4, "shops": true, "window": "white", "style": "painted"},
+  "w117089503": {"arch": "brick", "wall_color": "#d3c8b0", "accent": "#e6dfcd", "window": "brown", "style": "painted"},
+  "w312426174": {"arch": "brick", "wall_color": "#d3b87f", "accent": "#e8ddc4", "roof": "flat", "roof_color": "#9a938a", "shops": true, "window": "white"},
+  "w312426175": {"arch": "modern", "wall_color": "#d8d2c4", "wall_color2": "#bcb2a0", "accent": "#847c70", "shops": true, "balcony": "mixed", "window": "white"},
+  "w167324188": {"arch": "modern", "wall_color": "#c4bcac", "wall_color2": "#a89e8e", "accent": "#7e766a", "shops": true, "balcony": "open", "window": "white"},
+  "w1320157117": {"arch": "brick", "wall_color": "#c8bca6", "accent": "#e0d8c4", "shops": true, "window": "white", "style": "painted"},
+  "w167323539": {"arch": "brick", "wall_color": "#c2c3bd", "accent": "#d8d8d0", "roof": "flat", "roof_color": "#98938a", "window": "white"},
+  "w167323908": {"arch": "brick", "wall_color": "#cbbfa8", "accent": "#e2dac8", "window": "white", "style": "painted"},
+  "w167324014": {"arch": "modern", "wall_color": "#e9dcd2", "wall_color2": "#c9b9ac", "accent": "#8c8178", "balcony": "glazed", "window": "dark"}
+}

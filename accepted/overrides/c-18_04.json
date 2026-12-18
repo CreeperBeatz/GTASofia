@@ -1,0 +1,127 @@
+{
+ "w441314689": {
+  "style": "garage"
+ },
+ "w176130126": {
+  "wall_color": "#e8e0d0",
+  "roof": "hipped",
+  "window": "white",
+  "insulated": 0.3
+ },
+ "w441314681": {
+  "wall_color": "#e0cfa0",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w176145912": {
+  "wall_color": "#eee9dc",
+  "roof": "flat",
+  "window": "white"
+ },
+ "w176145908": {
+  "wall_color": "#d8d2c4",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w176130112": {
+  "wall_color": "#d9c9a8",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w176145879": {
+  "wall_color": "#e3ddd0",
+  "roof": "flat",
+  "window": "white"
+ },
+ "w176145845": {
+  "wall_color": "#cfcabd",
+  "roof": "gabled",
+  "window": "white"
+ },
+ "w441314688": {
+  "wall_color": "#d3b49c",
+  "roof": "gabled"
+ },
+ "w441314683": {
+  "wall_color": "#c9b795",
+  "roof": "gabled"
+ },
+ "w176145945": {
+  "wall_color": "#e6dcc4",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "m1472519254": {
+  "wall_color": "#e3ddd0",
+  "roof": "flat",
+  "window": "white"
+ },
+ "w176146014": {
+  "wall_color": "#d9c9a8",
+  "roof": "hipped"
+ },
+ "w176146002": {
+  "wall_color": "#cbb08e",
+  "roof": "gabled",
+  "insulated": 0.3
+ },
+ "w176145837": {
+  "wall_color": "#e8e0d0",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w176145865": {
+  "wall_color": "#cfa98f",
+  "roof": "gabled",
+  "insulated": 0.3
+ },
+ "w441314695": {
+  "wall_color": "#a87e64",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "m1466719327": {
+  "wall_color": "#d3b49c",
+  "roof": "hipped"
+ },
+ "w176145863": {
+  "wall_color": "#e3ddd0",
+  "roof": "hipped",
+  "window": "white",
+  "insulated": 0.3
+ },
+ "w441314704": {
+  "wall_color": "#d9bd7c",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w176145849": {
+  "wall_color": "#e6dcc4",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w176145904": {
+  "wall_color": "#b8ab97",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w176146043": {
+  "wall_color": "#cbb08e",
+  "roof": "hipped",
+  "insulated": 0.35
+ },
+ "w441314694": {
+  "wall_color": "#b98d6f",
+  "roof": "gabled"
+ },
+ "w441314712": {
+  "wall_color": "#d8d2c4",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w441314700": {
+  "wall_color": "#eee9dc",
+  "roof": "gabled",
+  "window": "white"
+ }
+}

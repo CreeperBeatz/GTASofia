@@ -1,0 +1,64 @@
+{
+  "w166928635": {
+    "wall_color": "#b7b2a6",
+    "balcony": "mixed",
+    "insulated": 0.3,
+    "window": "white"
+  },
+  "w196975522": {
+    "wall_color": "#c5beb3",
+    "balcony": "glazed",
+    "insulated": 0.25,
+    "window": "white"
+  },
+  "w196975525": {
+    "wall_color": "#aeaaa0",
+    "balcony": "open",
+    "insulated": 0.1,
+    "window": "brown"
+  },
+  "w166930129": {
+    "insulated": 1,
+    "wall_color": "#f0ece1",
+    "accent": "#7a8894",
+    "balcony": "glazed",
+    "window": "white"
+  },
+  "w166930103": {
+    "wall_color": "#cfc8b8",
+    "balcony": "mixed",
+    "insulated": 0.5,
+    "window": "white"
+  },
+  "w166930107": {
+    "wall_color": "#bfb9ab",
+    "balcony": "mixed",
+    "insulated": 0.2,
+    "window": "dark"
+  },
+  "w196975520": {
+    "style": "bare",
+    "wall_color": "#999080",
+    "balcony": "glazed",
+    "window": "white"
+  },
+  "w166930083": {
+    "wall_color": "#cfd8dc",
+    "balcony": "mixed",
+    "insulated": 0.3,
+    "window": "white"
+  },
+  "w315975088": {
+    "style": "ribbon",
+    "sign": "ЛОЗАНА",
+    "wall_color": "#d8d2c4"
+  },
+  "w540281274": { "style": "kiosk", "wall_color": "#c9c2b2" },
+  "w315975079": { "style": "pavilion", "wall_color": "#cfc8b8", "accent": "#8a5a44" },
+  "w540281281": { "style": "garage", "roof_color": "#6f7a76" },
+  "w540281276": { "style": "garage", "roof_color": "#6f7a76" },
+  "w540281284": { "wall_color": "#e6dcc4", "roof_color": "#9a4f3a", "window": "white" },
+  "w315975080": { "style": "shed" },
+  "w540281270": { "style": "substation" },
+  "w478161030": { "style": "garage" }
+}

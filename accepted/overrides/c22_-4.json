@@ -1,0 +1,6 @@
+{
+  "w563285122": {"wall_color": "#e9e6dc", "roof_color": "#b7b3aa"},
+  "w1146015626": {"balcony": "mixed", "window": "dark", "insulated": 0.3},
+  "w690991807": {"shops": true, "window": "dark", "wall_color": "#d4d6d2"},
+  "w1218883302": {"style": "kiosk", "wall_color": "#c9c3b4"}
+}

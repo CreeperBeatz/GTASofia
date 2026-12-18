@@ -1,0 +1,6 @@
+{
+  "w117070886": {"wall_color": "#b06a4e", "accent": "#d8cdb4", "roof": "hipped", "roof_color": "#8a4a34", "balcony": "none", "window": "white", "style": "1950s red brick coop block"},
+  "w117070893": {"wall_color": "#d3c09a", "accent": "#e0d6bc", "roof": "hipped", "roof_color": "#9a5a40", "balcony": "open", "window": "white"},
+  "w117070889": {"wall_color": "#e0d3ae", "roof": "hipped", "roof_color": "#9a4f3a", "accent": "#c9b98f"},
+  "w117065731": {"wall_color": "#dcc9a4", "roof": "hipped", "roof_color": "#8a4a34", "accent": "#c4b28c"}
+}

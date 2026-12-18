@@ -1,0 +1,14 @@
+{
+  "w106644764": {"window": "dark", "balcony": "none", "shops": false},
+  "w166924599": {"arch": "utility", "style": "hall"},
+  "w431572989": {"arch": "utility", "style": "garage"},
+  "m2313523400": {"arch": "utility", "style": "shed"},
+  "w431572985": {"arch": "retail", "style": "pavilion"},
+  "w431570917": {"arch": "retail", "style": "pavilion"},
+  "w166921890": {"arch": "utility", "style": "hall"},
+  "w431572987": {"style": "hall"},
+  "w166920983": {"style": "super"},
+  "w166921018": {"roof": "gable"},
+  "w166923217": {"roof": "flat"},
+  "w166920150": {"roof": "gable"}
+}

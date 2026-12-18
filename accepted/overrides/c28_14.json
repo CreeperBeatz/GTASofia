@@ -1,0 +1,20 @@
+{
+ "w219696617": {
+  "shops": true,
+  "wall_color": "#d6c8ad",
+  "roof_color": "#8b8a86"
+ },
+ "w1460972882": {
+  "wall_color": "#e6dcc4",
+  "window": "white",
+  "roof": "gabled",
+  "roof_color": "#8d4a38"
+ },
+ "w219696376": {
+  "style": "pavilion",
+  "wall_color": "#d3d6cd",
+  "wall_color2": "#bfc6cb",
+  "roof_color": "#adb1b2",
+  "shops": true
+ }
+}

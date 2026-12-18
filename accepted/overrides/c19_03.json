@@ -1,0 +1,10 @@
+{
+  "w502183159": {"style": "super"},
+  "w166217715": {"shops": true},
+  "w166215520": {"shops": true},
+  "w166217070": {"shops": true},
+  "w449001461": {"shops": true, "roof": "flat", "window": "white"},
+  "w166219160": {"insulated": 0.35},
+  "w166219157": {"insulated": 0.5},
+  "w166219155": {"insulated": 0.25}
+}

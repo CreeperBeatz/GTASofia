@@ -1,0 +1,29 @@
+{
+ "w441314708": {
+  "wall_color": "#a8a49a",
+  "roof_color": "#84705a",
+  "style": "shed"
+ },
+ "w176145983": {
+  "wall_color": "#bfb8a6",
+  "roof": "hipped",
+  "window": "white"
+ },
+ "w441302827": {
+  "wall_color": "#dcc9a2",
+  "roof": "hipped",
+  "window": "brown"
+ },
+ "w176145989": {
+  "wall_color": "#c4bfae",
+  "roof": "gabled",
+  "window": "brown"
+ },
+ "w441314690": {
+  "wall_color": "#dcc9a2",
+  "wall_color2": "#cbb08e",
+  "roof": "gabled",
+  "roof_color": "#6f7a80",
+  "window": "brown"
+ }
+}

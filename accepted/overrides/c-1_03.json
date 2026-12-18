@@ -1,0 +1,19 @@
+{
+  "w48680999": {"arch": "office", "style": "curtain", "wall_color": "#9fb4bd", "window": "dark"},
+  "w167324987": {"arch": "public", "wall_color": "#d5cbb2", "accent": "#cbb894", "roof": "flat"},
+  "w167324726": {"arch": "office", "style": "ribbon", "wall_color": "#c9c3b2", "window": "brown", "roof": "flat"},
+  "w167324060": {"arch": "office", "style": "ribbon", "wall_color": "#c4bcaa", "window": "brown", "roof": "flat"},
+  "w1069850572": {"arch": "brick", "wall_color": "#d8c49a", "accent": "#e8e2d2", "roof": "gable", "roof_color": "#9a4f3a", "balcony": "open", "window": "white"},
+  "w1069850571": {"arch": "brick", "wall_color": "#c9b48e", "accent": "#e3ddca", "roof": "flat", "balcony": "glazed", "window": "brown"},
+  "w1123184773": {"arch": "brick", "wall_color": "#d9cbb0", "accent": "#e8e2d2", "roof": "gable", "roof_color": "#a05540", "balcony": "open", "window": "white"},
+  "w1123184774": {"arch": "brick", "wall_color": "#c2b393", "accent": "#ddd6c2", "roof": "flat", "balcony": "mixed", "window": "brown"},
+  "w167323776": {"arch": "office", "style": "plain", "wall_color": "#cfc8b6", "window": "brown", "roof": "flat"},
+  "w1123184772": {"arch": "retail", "style": "pavilion", "wall_color": "#d6cdb8", "shops": true, "roof": "flat"},
+  "w1200051594": {"arch": "brick", "wall_color": "#d7b6ad", "accent": "#e4ded2", "roof": "flat", "window": "white", "shops": false},
+  "w167324234": {"arch": "utility", "style": "hall", "wall_color": "#b3aea2", "roof": "gable", "roof_color": "#7d7466"},
+  "m1801419173": {"arch": "utility", "style": "hall", "wall_color": "#a8a49a", "roof": "gable", "roof_color": "#6f7a76"},
+  "m1800319066": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa", "roof": "gable", "roof_color": "#71787a"},
+  "w1123184775": {"arch": "utility", "style": "shed", "wall_color": "#b0aca0", "roof": "mono", "roof_color": "#84705a"},
+  "w437504488": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gable", "roof_color": "#9a4f3a", "window": "brown"},
+  "w1198108696": {"arch": "utility", "style": "construction", "wall_color": "#b0644a"}
+}

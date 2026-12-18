@@ -1,0 +1,13 @@
+{
+  "w167327056": {"arch": "panel", "wall_color": "#c6c0b2", "accent": "#8a8f94", "balcony": "mixed", "insulated": 0.45, "window": "brown"},
+  "w167326970": {"arch": "office", "wall_color": "#c9ccc6", "window": "dark"},
+  "w224200767": {"arch": "utility", "style": "carport"},
+  "w468559622": {"arch": "retail", "style": "pavilion", "shops": true, "wall_color": "#d8d0bd", "accent": "#8a4a3a"},
+  "w1420327205": {"arch": "brick", "wall_color": "#d9c9a8", "roof_color": "#8c4636", "window": "white"},
+  "w1420327214": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#b3aea2", "roof_color": "#84705a"},
+  "w474478832": {"arch": "utility", "style": "shed", "roof": "mono", "wall_color": "#a8a49a"},
+  "w1420327213": {"arch": "utility", "style": "shed", "wall_color": "#bcb7aa", "roof_color": "#7d7466"},
+  "w468559615": {"arch": "utility", "style": "hall", "wall_color": "#9d9a92"},
+  "m2968917694": {"arch": "utility", "style": "shed", "wall_color": "#b0aca0", "roof_color": "#6f7a76"},
+  "w167326947": {"arch": "utility", "style": "hall", "roof": "flat", "wall_color": "#a8a49a"}
+}

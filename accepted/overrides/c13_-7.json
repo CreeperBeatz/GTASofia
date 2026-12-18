@@ -1,0 +1,17 @@
+{
+  "w174614412": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "white"},
+  "w174614438": {"arch": "house", "wall_color": "#d3b49c", "roof": "gabled", "window": "brown"},
+  "w1312670847": {"arch": "house", "wall_color": "#e0d5b8", "roof": "gabled", "window": "white"},
+  "w431096006": {"arch": "house", "wall_color": "#c4c0b2", "roof": "hipped", "window": "white"},
+  "w174614422": {"arch": "house", "wall_color": "#cbb08e", "roof": "gabled", "window": "brown"},
+  "w431096041": {"arch": "house", "wall_color": "#d9c9a8", "roof": "gabled", "window": "white"},
+  "w171198078": {"arch": "house", "wall_color": "#c8c2b4", "roof": "gabled", "window": "white"},
+  "w171198076": {"arch": "house", "wall_color": "#b8ab97", "roof": "hipped", "window": "brown"},
+  "w174614428": {"arch": "house", "wall_color": "#e2d8c8", "roof": "flat", "window": "white", "insulated": 0.0},
+  "w1254969900": {"arch": "house", "wall_color": "#d6c3b0", "roof": "hipped", "window": "brown"},
+  "w174614426": {"arch": "house", "wall_color": "#e0cfa0", "roof": "gabled", "window": "white"},
+  "w1254969899": {"arch": "house", "wall_color": "#d3b49c", "roof": "gabled", "window": "brown"},
+  "w174614419": {"arch": "utility", "style": "garage", "roof": "gable", "roof_color": "#6f7a76"},
+  "w1419406281": {"arch": "utility", "style": "construction", "levels": 2},
+  "w431096016": {"arch": "utility", "style": "hall", "roof": "gable", "roof_color": "#71787a"}
+}

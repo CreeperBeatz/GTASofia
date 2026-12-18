@@ -1,0 +1,22 @@
+{
+  "w385182444": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#c4beb0",
+    "roof_color": "#7f8486",
+    "doors": true
+  },
+  "w385182446": {
+    "arch": "utility",
+    "style": "garage",
+    "wall_color": "#b5b0a4",
+    "roof_color": "#8a8f90",
+    "doors": true
+  },
+  "w385182438": {
+    "arch": "utility",
+    "style": "shed",
+    "wall_color": "#a9a599",
+    "roof_color": "#6f7a76"
+  }
+}

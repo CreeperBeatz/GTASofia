@@ -1,0 +1,48 @@
+{
+  "_comment": "Suhata reka SE: village-origin quarter. 1950s low blocks get painted plaster (not bare brick), industry along the service road reads as workshops, 1941 longhouses stay houses.",
+
+  "w245185768": {"arch": "brick", "wall_color": "#d9b48e", "wall_color2": "#e8e2d2", "roof": "flat", "balcony": "mixed", "window": "white"},
+  "w245185767": {"arch": "brick", "wall_color": "#c9a98c", "wall_color2": "#e3ddca", "roof": "flat", "balcony": "open", "window": "brown"},
+  "w414267006": {"arch": "brick", "wall_color": "#c2c3bd", "wall_color2": "#ddd6c2", "roof": "flat", "balcony": "open", "window": "white"},
+
+  "w245186520": {"arch": "brick", "wall_color": "#e0d5b8", "wall_color2": "#e8e2d2", "roof": "gabled", "balcony": "none", "window": "white"},
+  "w245185807": {"arch": "brick", "wall_color": "#d7b6ad", "wall_color2": "#e3ddca", "roof": "hipped", "balcony": "none", "window": "brown"},
+  "w245185766": {"arch": "brick", "wall_color": "#dcc98f", "wall_color2": "#e8e2d2", "roof": "gabled", "balcony": "none", "window": "white"},
+  "w245186524": {"arch": "brick", "wall_color": "#b9c4ae", "wall_color2": "#e0d8c6", "roof": "hipped", "balcony": "none", "window": "white"},
+  "w245185692": {"arch": "brick", "wall_color": "#cfc9bc", "wall_color2": "#ddd6c2", "roof": "flat", "balcony": "none", "window": "dark"},
+  "w245185691": {"arch": "brick", "wall_color": "#d3b87f", "wall_color2": "#e8e2d2", "roof": "gabled", "balcony": "none", "window": "white"},
+
+  "w414267010": {"arch": "utility", "style": "shed", "wall_color": "#b9b5aa", "roof": "mono"},
+  "w414266996": {"arch": "utility", "style": "shed", "roof": "mono"},
+  "w414266997": {"arch": "utility", "style": "shed", "roof": "gable"},
+  "m2674122036": {"arch": "utility", "style": "shed", "roof": "mono"},
+  "w414267704": {"arch": "utility", "style": "shed", "wall_color": "#c9c2b2", "roof": "mono"},
+  "w414267001": {"arch": "utility", "style": "garage", "roof": "flat"},
+  "w414267005": {"arch": "utility", "style": "garage", "roof": "flat"},
+  "w414267685": {"arch": "utility", "style": "shed", "roof": "gable"},
+
+  "w245646136": {"arch": "utility", "style": "hall", "wall_color": "#b0aca0", "roof_color": "#7d7466", "roof": "flat"},
+  "w245646125": {"arch": "utility", "style": "shed", "wall_color": "#c9c2b2", "roof": "mono"},
+  "w245646132": {"arch": "utility", "style": "shed", "wall_color": "#aca89e", "roof": "gable"},
+
+  "w245646139": {"arch": "house", "wall_color": "#e6dcc4", "roof": "gabled", "window": "brown"},
+  "w414267019": {"arch": "house", "wall_color": "#ece6d6", "roof": "gabled", "window": "white"},
+  "w245646130": {"arch": "house", "wall_color": "#d8ad7e", "roof": "gabled"},
+  "w414266995": {"arch": "house", "roof": "hipped"},
+  "w414267003": {"arch": "house", "roof": "gabled"},
+  "w414267698": {"arch": "house", "wall_color": "#e0cfa0", "roof": "hipped"},
+  "w245187042": {"arch": "house", "roof": "gabled", "window": "brown"},
+
+  "w245185762": {"arch": "house", "roof": "hipped"},
+  "w245185763": {"arch": "house", "roof": "gabled"},
+  "w245185804": {"arch": "house", "roof": "hipped", "window": "brown"},
+  "w245185764": {"arch": "house", "roof": "gabled"},
+  "w245185682": {"arch": "house", "roof": "hipped"},
+  "w245186516": {"arch": "house", "roof": "gabled", "wall_color": "#e6dcc4"},
+  "w245185806": {"arch": "house", "roof": "flat"},
+  "w245186522": {"arch": "house", "roof": "gabled"},
+  "w245186510": {"arch": "house", "roof": "hipped"},
+  "w245185689": {"arch": "house", "roof": "gabled"},
+
+  "w414267695": {"arch": "office", "style": "stone", "wall_color": "#d3c9b0"}
+}

@@ -1,0 +1,13 @@
+{
+  "w167326433": {"style": "ribbon", "wall_color": "#c2c0b6", "sign": "Хидроизомат", "canopy": true},
+  "w1420327208": {"style": "hall", "roof_color": "#7d7466"},
+  "w167326529": {"shops": true, "wall_color": "#c9c2b2"},
+  "w474478853": {"style": "shed"},
+  "w474478859": {"style": "shed"},
+  "w474478849": {"style": "shed"},
+  "w474478869": {"style": "shed"},
+  "w474478839": {"style": "shed"},
+  "m2974117947": {"style": "shed"},
+  "w474478828": {"style": "shed"},
+  "w167326520": {"style": "hall", "roof_color": "#6f7a76"}
+}

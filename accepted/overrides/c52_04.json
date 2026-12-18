@@ -1,0 +1,6 @@
+{
+  "w16299774": {"arch": "tower", "style": "bare", "wall_color": "#b2aa99", "balcony": "glazed", "window": "dark", "insulated": 0.2},
+  "w16299795": {"arch": "tower", "style": "renovated", "wall_color": "#c8bfae", "accent": "#8a5a44", "balcony": "mixed", "window": "brown", "insulated": 0.5},
+  "m2866319314": {"arch": "brick", "wall_color": "#c8b28f", "roof": "flat", "balcony": "none", "shops": true, "window": "brown"},
+  "w463682098": {"arch": "office", "style": "stone", "wall_color": "#cfc8ba", "shops": true, "sign": "ЕВРОПА", "canopy": true}
+}
